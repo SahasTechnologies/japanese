@@ -4,12 +4,28 @@
   "type": "module",
   "description": "Japanese study app — JLPT N5 (Kana, Kanji, Vocab, Grammar, Reading, Listening) plus personal coursework units",
   "scripts": {
-    "dev": "node scripts/fetch-kanjivg.js && node scripts/fetch-pitch.js && vite",
-    "build": "node scripts/fetch-kanjivg.js && node scripts/fetch-pitch.js && vite build",
-    "preview": "vite preview"
+    "dev": "node scripts/fetch-kanjivg.js && node scripts/fetch-pitch.js && node scripts/vendor-ionicons.js && vite",
+    "build": "npm run check && node scripts/fetch-kanjivg.js && node scripts/fetch-pitch.js && node scripts/vendor-ionicons.js && vite build",
+    "preview": "vite preview",
+    "bundle": "node scripts/bundle-report.js",
+    "coursework:report": "node scripts/coursework-report.js",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run lint && npm run typecheck",
+    "test": "vitest run",
+    "verify": "npm run check && npm run test"
   },
   "devDependencies": {
-    "vite": "^5.4.0"
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.13.0",
+    "ionicons": "^7.1.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^3.2.7"
   },
   "dependencies": {
     "wanakana": "^5.3.1"

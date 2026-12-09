@@ -2,7 +2,7 @@
  * Shared utility helpers.
  */
 
-/** Fisher-Yates shuffle — returns new array */
+/** Fisher-Yates shuffle, returns new array */
 export function shuffle(arr) {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {
@@ -29,9 +29,9 @@ export function ring(pct, color) {
 /** Score-based feedback message */
 export function msgFor(pct) {
   if (pct === 100) return 'Perfect! 満点!';
-  if (pct >= 80)   return 'Excellent — よくできました!';
-  if (pct >= 60)   return 'Good — keep going!';
-  if (pct >= 40)   return 'Getting there — try again.';
+  if (pct >= 80)   return 'Excellent, よくできました!';
+  if (pct >= 60)   return 'Good, keep going!';
+  if (pct >= 40)   return 'Getting there, try again.';
   if (pct > 0)     return 'Keep practicing!';
   return 'Try watching the lessons first.';
 }
@@ -40,30 +40,6 @@ export function msgFor(pct) {
 export function fmtTime(s) {
   const m = Math.floor(s / 60), r = s % 60;
   return `${m}:${r < 10 ? '0' : ''}${r}`;
-}
-
-/** Godan verbs ending in る (N5 set) — their ます stem ends in り, not い */
-const GODAN_RU = new Set([
-  '帰る', '入る', '切る', '知る', '走る', '要る', '降る', '貼る', '作る', '取る', '乗る', '座る', '売る',
-  '分かる', '終わる', '変わる', '困る', '散歩する',
-  'かえる', 'はいる', 'きる', 'しる', 'はしる', 'ふる', 'はる', 'つくる', 'とる', 'のる', 'すわる', 'うる',
-  'わかる', 'おわる', 'かわる', 'こまる', 'ある', 'のぼる', 'ねる', 'もらう',
-]);
-const I_ROW = { う: 'い', く: 'き', ぐ: 'ぎ', す: 'し', つ: 'ち', ぬ: 'に', ぶ: 'び', む: 'み', る: 'り' };
-
-/**
- * Stem of a verb in ます form (食べる → 食べ, 行く → 行き, する → し).
- * Accepts dictionary or ます form; a ます form is returned without its ます.
- */
-export function masuStem(verb) {
-  const w = String(verb || '').replace(/\s+/g, '');
-  if (!w) return '';
-  if (w.endsWith('ます')) return w.slice(0, -2);
-  if (w.endsWith('する')) return w.slice(0, -2) + 'し';
-  const last = w.slice(-1);
-  if (last === 'る') return w.slice(0, -1) + (GODAN_RU.has(w) ? 'り' : '');
-  if (I_ROW[last]) return w.slice(0, -1) + I_ROW[last];
-  return w;
 }
 
 /** Number → Japanese numeral (一, 二, … 十二, … 99). Falls back to String(). */

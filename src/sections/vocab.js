@@ -1,7 +1,8 @@
 import VOCAB from '../data/vocab.json' with { type: 'json' };
 const ALLVOCAB = Object.values(VOCAB).flat();
 import { runFullQuiz } from '../utils/fullQuiz.js';
-import { shuffle, masuStem } from '../utils/helpers.js';
+import { shuffle } from '../utils/helpers.js';
+import { masuStems } from '../utils/verbs.js';
 import { speakWithBtn } from '../utils/tts.js';
 import {
   updateBest, getState,
@@ -35,13 +36,15 @@ export function exampleSentences(expr, reading, meaning) {
   const examples = [];
 
   // Prefer natural patterns by rough POS
-  if (/^to\s/.test(m) || m.includes('(v.') || m.includes('verb')) {
+  // verbs get ます examples only when the verb's conjugation group is known
+  const verbStem = masuStems(w, r)?.kanji;
+  if (verbStem && (/^to\s/.test(m) || m.includes('(v.') || m.includes('verb'))) {
     examples.push({
-      jp: `${masuStem(w)}ます。`,
+      jp: `${verbStem}ます。`,
       en: `I / someone ${m.replace(/^to\s+/, '')}.`,
     });
     examples.push({
-      jp: `毎日、${masuStem(w)}ます。`,
+      jp: `毎日、${verbStem}ます。`,
       en: `I ${m.replace(/^to\s+/, '')} every day.`,
     });
   } else if (m.includes('i-adj') || /(い)$/.test(r) && /(big|small|new|old|good|bad|hot|cold|high|long|short|interesting|busy|beautiful|delicious|difficult|easy|expensive|cheap|early|late|young|old)/.test(m)) {
@@ -130,8 +133,8 @@ export function renderVocab() {
       · Kanji unlock after you mark them Can read</div>
 
     <div class="btnrow" style="justify-content:flex-start;margin-bottom:12px;flex-wrap:wrap;align-items:center;gap:10px">
-      <button class="btn primary" id="vq-btn">Quiz — ${vcat}</button>
-      <button class="btn" id="vqa-btn">Quiz — all</button>
+      <button class="btn primary" id="vq-btn">Quiz, ${vcat}</button>
+      <button class="btn" id="vqa-btn">Quiz, all</button>
       <button class="btn" id="vql-btn" ${learnedCount < 4 ? 'disabled title="Mark at least 4 words as learned"' : ''}>
         Learned quiz (${learnedCount})
       </button>
@@ -167,7 +170,7 @@ export function renderVocab() {
     };
   });
   document.getElementById('furi-toggle').onchange = e => {
-    setShowFurigana(e.target.checked);
+    setShowFurigana(/** @type {HTMLInputElement} */ (e.target).checked);
     renderVocab();
   };
 
@@ -190,7 +193,7 @@ export function renderVocab() {
   if (srsBtn) {
     srsBtn.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${sc.due + sc.fresh}</b>`;
     srsBtn.onclick = () => mountSrsReview({
-      title: 'Vocabulary — spaced repetition',
+      title: 'Vocabulary, spaced repetition',
       cards: srsCards,
       queue: srsQueue(srsIds),
       onExit: renderVocab,

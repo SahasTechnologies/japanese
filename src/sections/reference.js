@@ -16,7 +16,7 @@ const TOC = [
   { id: 'go-writing', label: '→ Writing practice', section: 'writing' },
   { id: 'go-reading', label: '→ Reading practice', section: 'reading' },
   { id: 'go-listening', label: '→ Listening practice', section: 'listening' },
-  { id: 'go-flash', label: '→ Flashcards', section: 'flash' },
+  { id: 'go-srs', label: '→ SRS', section: 'srs' },
   { id: 'go-mock', label: '→ Mock test', section: 'mock' },
   { id: 'go-placement', label: '→ Placement test', section: 'placement' },
   { id: 'go-coursework', label: '→ Coursework', section: 'coursework' },
@@ -34,7 +34,7 @@ export function renderRef(navigateTo) {
 
   let html = `
     <div class="sec-title">Reference</div>
-    <div class="sec-sub">Everything covered in this app — jump to a table or open a study section.</div>
+    <div class="sec-sub">Everything covered in this app, jump to a table or open a study section.</div>
 
     <nav class="ref-toc card" aria-label="Reference contents">
       <div class="ref-toc-title">Contents</div>
@@ -113,17 +113,17 @@ export function renderRef(navigateTo) {
     'ref-coverage',
     'What this app covers',
     `<ul class="ref-coverage">
-      <li><button type="button" class="ref-jump" data-go="kana"><strong>Kana</strong> — full hiragana & katakana charts + quizzes</button></li>
-      <li><button type="button" class="ref-jump" data-go="kanji"><strong>Kanji</strong> — ${N5_KANJI} N5 characters, stroke order, trace, can-read / can-write</button></li>
-      <li><button type="button" class="ref-jump" data-go="vocab"><strong>Vocabulary</strong> — 700+ N5 words, example sentences, kana/kanji modes</button></li>
-      <li><button type="button" class="ref-jump" data-go="grammar"><strong>Grammar</strong> — core patterns and particle drills</button></li>
-      <li><button type="button" class="ref-jump" data-go="writing"><strong>Writing</strong> — type rōmaji, watch it become kana, kanji accepted too</button></li>
-      <li><button type="button" class="ref-jump" data-go="reading"><strong>Reading</strong> — 60+ passages, 120+ questions</button></li>
-      <li><button type="button" class="ref-jump" data-go="listening"><strong>Listening</strong> — word quizzes + scripted dialogues (TTS)</button></li>
-      <li><button type="button" class="ref-jump" data-go="flash"><strong>Flashcards</strong> — vocab, kanji, kana with know / don’t-know piles</button></li>
-      <li><button type="button" class="ref-jump" data-go="mock"><strong>Mock test</strong> — multimodal timed exam (~65 questions)</button></li>
-      <li><button type="button" class="ref-jump" data-go="placement"><strong>Placement test</strong> — optional diagnostic to mark what you already know</button></li>
-      <li><button type="button" class="ref-jump" data-go="coursework"><strong>Coursework</strong> — your class units, with kanji, sentences, grammar Q&amp;A, and vocabulary</button></li>
+      <li><button type="button" class="ref-jump" data-go="kana"><strong>Kana</strong>, full hiragana & katakana charts + quizzes</button></li>
+      <li><button type="button" class="ref-jump" data-go="kanji"><strong>Kanji</strong>, ${N5_KANJI} N5 characters, stroke order, trace, can-read / can-write</button></li>
+      <li><button type="button" class="ref-jump" data-go="vocab"><strong>Vocabulary</strong>, 700+ N5 words, example sentences, kana/kanji modes</button></li>
+      <li><button type="button" class="ref-jump" data-go="grammar"><strong>Grammar</strong>, core patterns and particle drills</button></li>
+      <li><button type="button" class="ref-jump" data-go="writing"><strong>Writing</strong>, type rōmaji, watch it become kana, kanji accepted too</button></li>
+      <li><button type="button" class="ref-jump" data-go="reading"><strong>Reading</strong>, 60+ passages, 120+ questions</button></li>
+      <li><button type="button" class="ref-jump" data-go="listening"><strong>Listening</strong>, word quizzes + scripted dialogues (TTS)</button></li>
+      <li><button type="button" class="ref-jump" data-go="srs"><strong>SRS</strong>, spaced repetition for vocab, kanji and kana</button></li>
+      <li><button type="button" class="ref-jump" data-go="mock"><strong>Mock test</strong>, multimodal timed exam (~65 questions)</button></li>
+      <li><button type="button" class="ref-jump" data-go="placement"><strong>Placement test</strong>, optional diagnostic to mark what you already know</button></li>
+      <li><button type="button" class="ref-jump" data-go="coursework"><strong>Coursework</strong>, your class units, with kanji, sentences, grammar Q&amp;A, and vocabulary</button></li>
     </ul>`
   );
 

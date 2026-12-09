@@ -500,7 +500,7 @@
       ]
     },
     {
-      "group": "う-verbs (Godan / Group 1) — ending く",
+      "group": "う-verbs (Godan / Group 1), ending く",
       "rule": "く → いて (exception: 行く → 行って)",
       "examples": [
         [
@@ -514,7 +514,7 @@
       ]
     },
     {
-      "group": "う-verbs — ending ぐ",
+      "group": "う-verbs, ending ぐ",
       "rule": "ぐ → いで",
       "examples": [
         [
@@ -524,7 +524,7 @@
       ]
     },
     {
-      "group": "う-verbs — ending す",
+      "group": "う-verbs, ending す",
       "rule": "す → して",
       "examples": [
         [
@@ -538,7 +538,7 @@
       ]
     },
     {
-      "group": "う-verbs — ending つ / る / う",
+      "group": "う-verbs, ending つ / る / う",
       "rule": "つ/る/う → って",
       "examples": [
         [
@@ -556,7 +556,7 @@
       ]
     },
     {
-      "group": "う-verbs — ending ぬ / ぶ / む",
+      "group": "う-verbs, ending ぬ / ぶ / む",
       "rule": "ぬ/ぶ/む → んで",
       "examples": [
         [

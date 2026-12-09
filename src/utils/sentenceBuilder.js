@@ -1,5 +1,5 @@
 /**
- * Sentence-building drill — the JLPT "sentence composition" style.
+ * Sentence-building drill, the JLPT "sentence composition" style.
  *
  * A Japanese sentence is split into tokens (particles + word chunks), shown
  * scrambled with furigana; the user taps them in the right order. Works with
@@ -149,7 +149,7 @@ export function runSentenceDrill(container, items, opts = {}) {
         setTimeout(() => { i++; show(); }, 900);
       } else {
         wrongOnce = true;
-        fb.innerHTML = 'Not quite — check the order and the particles.';
+        fb.innerHTML = 'Not quite, check the order and the particles.';
         fb.className = 'sb-fb err';
         container.querySelector('.sb-card').classList.remove('shake');
         void container.querySelector('.sb-card').offsetWidth;

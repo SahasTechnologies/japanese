@@ -1,5 +1,5 @@
 /**
- * Reusable spaced-repetition review session — a full-page card flipper with
+ * Reusable spaced-repetition review session, a full-page card flipper with
  * Again / Hard / Good / Easy grading. Takes over #main like the quiz engine.
  *
  * mountSrsReview({
@@ -27,6 +27,7 @@ export function mountSrsReview(opts) {
   // per card), so you leave the review only once it sticks
   const repeats = {};
   const REQUEUE_MAX = 3;
+  let srsKeyHandler = null;
 
   main.innerHTML = `
     <button class="btn qz-exit-btn" id="srs-exit"><ion-icon name="arrow-back-outline"></ion-icon> ${opts.backLabel || 'Back'}</button>
@@ -35,7 +36,10 @@ export function mountSrsReview(opts) {
       <span class="mono" id="srs-count"></span></div>
     <div id="srs-stage" style="margin-top:18px"></div>`;
 
-  const exit = () => opts.onExit?.();
+  const stopKeys = () => {
+    if (srsKeyHandler) { window.removeEventListener('keydown', srsKeyHandler); srsKeyHandler = null; }
+  };
+  const exit = () => { stopKeys(); opts.onExit?.(); };
   document.getElementById('srs-exit').onclick = exit;
 
   const stage = () => document.getElementById('srs-stage');
@@ -63,7 +67,11 @@ export function mountSrsReview(opts) {
     const reveal = document.createElement('button');
     reveal.className = 'btn primary';
     reveal.innerHTML = '<ion-icon name="eye-outline"></ion-icon> Show answer';
-    reveal.onclick = () => {
+    let revealed = false;
+    const rateButtons = [];
+    const showAnswer = () => {
+      if (revealed) return;
+      revealed = true;
       back.style.display = '';
       reveal.remove();
       RATINGS.forEach(r => {
@@ -80,9 +88,23 @@ export function mountSrsReview(opts) {
           }
           showCard();
         };
+        rateButtons.push(b);
         actions.appendChild(b);
       });
     };
+    reveal.onclick = showAnswer;
+    const cardEl = document.getElementById('srs-card');
+    if (cardEl) cardEl.onclick = showAnswer;
+
+    // Space or Enter flips the card; 1-4 then grades it.
+    if (srsKeyHandler) window.removeEventListener('keydown', srsKeyHandler);
+    srsKeyHandler = e => {
+      if (!document.getElementById('srs-card')) return;
+      if (e.target && e.target.matches && e.target.matches('input, textarea, select')) return;
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); showAnswer(); return; }
+      if (revealed && /^[1-4]$/.test(e.key)) { e.preventDefault(); rateButtons[Number(e.key) - 1]?.click(); }
+    };
+    window.addEventListener('keydown', srsKeyHandler);
     actions.appendChild(reveal);
 
     if (card.speak) {
@@ -97,6 +119,7 @@ export function mountSrsReview(opts) {
   }
 
   function finish() {
+    stopKeys();
     document.getElementById('srs-bar').style.width = '100%';
     document.getElementById('srs-count').textContent = `${queue.length} / ${queue.length}`;
     const total = queue.length;

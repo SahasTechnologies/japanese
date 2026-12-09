@@ -1,0 +1,622 @@
+{
+  "id": 3,
+  "title": "Unit 3",
+  "subtitle": "わたしの学校 · School life, subjects & comparisons",
+  "kanji": [
+    {
+      "glyph": "年",
+      "sentences": [
+        {
+          "kanji": "一年",
+          "kana": "いちねん",
+          "en": "one year"
+        },
+        {
+          "kanji": "二年半",
+          "kana": "にねんはん",
+          "en": "two and a half years"
+        },
+        {
+          "kanji": "何年生",
+          "kana": "なんねんせい",
+          "en": "what school grade?"
+        },
+        {
+          "kanji": "九年生",
+          "kana": "きゅうねんせい",
+          "en": "year 9"
+        }
+      ]
+    },
+    {
+      "glyph": "生",
+      "sentences": [
+        {
+          "kanji": "何年生",
+          "kana": "なんねんせい",
+          "en": "what school grade?"
+        },
+        {
+          "kanji": "中学生",
+          "kana": "ちゅうがくせい",
+          "en": "junior high school student"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "en": "teacher"
+        },
+        {
+          "kanji": "田中さんは 大学生です。",
+          "kana": "たなかさんは だいがくせいです。",
+          "en": "Tanaka is a university student."
+        },
+        {
+          "kanji": "先生の 話を よく 聞きます。",
+          "kana": "せんせいの はなしを よく ききます。",
+          "en": "I listen carefully to the teacher."
+        }
+      ]
+    },
+    {
+      "glyph": "学",
+      "sentences": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "en": "school"
+        },
+        {
+          "kanji": "小学校",
+          "kana": "しょうがっこう",
+          "en": "primary school"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "en": "university"
+        },
+        {
+          "kanji": "毎日 大学へ 行きます。",
+          "kana": "まいにち だいがくへ いきます。",
+          "en": "I go to university every day."
+        },
+        {
+          "kanji": "日本語を 学びたいです。",
+          "kana": "にほんごを まなびたいです。",
+          "en": "I want to learn Japanese."
+        }
+      ]
+    },
+    {
+      "glyph": "校",
+      "sentences": [
+        {
+          "kanji": "高校",
+          "kana": "こうこう",
+          "en": "senior high school"
+        },
+        {
+          "kanji": "中学校",
+          "kana": "ちゅうがっこう",
+          "en": "junior high school"
+        },
+        {
+          "kanji": "学校は 駅の 近くです。",
+          "kana": "がっこうは えきの ちかくです。",
+          "en": "The school is near the station."
+        },
+        {
+          "kanji": "高校生の 妹が います。",
+          "kana": "こうこうせいの いもうとが います。",
+          "en": "I have a high-school younger sister."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [],
+  "vocabSections": [
+    {
+      "title": "School levels",
+      "words": [
+        [
+          "学校",
+          "がっこう",
+          "school"
+        ],
+        [
+          "小学校",
+          "しょうがっこう",
+          "primary school"
+        ],
+        [
+          "中学 ／ 中学校",
+          "ちゅうがく ／ ちゅうがっこう",
+          "middle / junior high school"
+        ],
+        [
+          "高校",
+          "こうこう",
+          "senior high school"
+        ],
+        [
+          "大学",
+          "だいがく",
+          "university"
+        ],
+        [
+          "中学生",
+          "ちゅうがくせい",
+          "junior high school student"
+        ]
+      ]
+    },
+    {
+      "title": "Year levels & time spans",
+      "words": [
+        [
+          "一年",
+          "いちねん",
+          "one year"
+        ],
+        [
+          "二年半",
+          "にねんはん",
+          "two and a half years"
+        ],
+        [
+          "何年",
+          "なんねん",
+          "how many years?"
+        ],
+        [
+          "今年",
+          "ことし",
+          "this year"
+        ],
+        [
+          "何年生",
+          "なんねんせい",
+          "what school grade?"
+        ],
+        [
+          "九年生",
+          "きゅうねんせい",
+          "year 9"
+        ]
+      ]
+    },
+    {
+      "title": "Subjects, かもく",
+      "words": [
+        [
+          "えいご",
+          "えいご",
+          "English"
+        ],
+        [
+          "すう学",
+          "すうがく",
+          "Maths"
+        ],
+        [
+          "おんがく",
+          "おんがく",
+          "Music"
+        ],
+        [
+          "れきし",
+          "れきし",
+          "History"
+        ],
+        [
+          "日本ご",
+          "にほんご",
+          "Japanese"
+        ],
+        [
+          "か学",
+          "かがく",
+          "Science"
+        ],
+        [
+          "ちり",
+          "ちり",
+          "Geography"
+        ],
+        [
+          "びじゅつ",
+          "びじゅつ",
+          "Art"
+        ],
+        [
+          "コンピューター",
+          "こんぴゅーたー",
+          "Computers (IT)"
+        ],
+        [
+          "ほけんたいいく",
+          "ほけんたいいく",
+          "Health and Human Development"
+        ],
+        [
+          "たいいく",
+          "たいいく",
+          "Physical Education"
+        ],
+        [
+          "えんげき",
+          "えんげき",
+          "Drama"
+        ],
+        [
+          "学校 しゅうかい",
+          "がっこう しゅうかい",
+          "school assembly"
+        ],
+        [
+          "ぎじゅつ",
+          "ぎじゅつ",
+          "Design and Technology"
+        ],
+        [
+          "こくご",
+          "こくご",
+          "National Language (Japanese)"
+        ],
+        [
+          "がいこくご",
+          "がいこくご",
+          "foreign language"
+        ],
+        [
+          "かていか",
+          "かていか",
+          "Home Economics"
+        ],
+        [
+          "けいざい",
+          "けいざい",
+          "Economics"
+        ],
+        [
+          "せんたく かもく",
+          "せんたく かもく",
+          "elective subject"
+        ]
+      ]
+    },
+    {
+      "title": "School events & time slots",
+      "words": [
+        [
+          "ホームルーム",
+          "ほーむるーむ",
+          "homeroom"
+        ],
+        [
+          "休み時かん",
+          "やすみじかん",
+          "recess"
+        ],
+        [
+          "～時かんめ",
+          "～じかんめ",
+          "period ~"
+        ],
+        [
+          "ひる休み",
+          "ひるやすみ",
+          "lunch break"
+        ],
+        [
+          "ほうかご",
+          "ほうかご",
+          "after school"
+        ],
+        [
+          "そうじ",
+          "そうじ",
+          "clean up"
+        ],
+        [
+          "クラブかつどう",
+          "くらぶかつどう",
+          "club activity"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "Asking someone's school year level",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "[Person] は 何年生ですか。",
+          "en": "What year level is [Person] in?",
+          "bold": [
+            "何年生"
+          ]
+        },
+        "a": {
+          "jp": "[School grade] です。",
+          "en": "They are in [grade]."
+        },
+        "qTag": "Q",
+        "aTag": "A"
+      },
+      "drills": [
+        [
+          "ジェマさんは 何年生ですか。",
+          "高校 一年生 です。"
+        ]
+      ]
+    },
+    {
+      "title": "Asking what subjects you study",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "どんな かもくを べんきょうして いますか。",
+          "en": "What subjects are you studying?",
+          "bold": [
+            "どんな"
+          ]
+        },
+        "a": {
+          "jp": "[Subject] や [Subject] や [Subject] などを べんきょうして います。",
+          "en": "I am studying [subject], [subject], [subject], etc."
+        }
+      },
+      "drills": [
+        [
+          "びじゅつや れきしや 日本ご などを べんきょうして います。",
+          "I am studying art, history, and Japanese, etc."
+        ]
+      ]
+    },
+    {
+      "title": "Asking event time frames (from ... to ...)",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "[Event] は 何時から 何時までですか。",
+          "en": "What time is [event] from and until?",
+          "bold": [
+            "何時から 何時まで"
+          ]
+        },
+        "a": {
+          "jp": "[Event] は [Time] から [Time] まで です。",
+          "en": "[Event] is from [time] until [time]."
+        }
+      },
+      "drills": [
+        [
+          "学校は 何時から 何時までですか。",
+          "学校は 九時から 三時半までです。"
+        ],
+        [
+          "そうじは ごご 三時十五分から ごご 三時三十五分まで です。",
+          "Cleaning is from 3:15 p.m. to 3:35 p.m."
+        ]
+      ]
+    },
+    {
+      "title": "Describing something with 'not' (negative adjectives)",
+      "note": "い adjectives: drop the final い and add ～くない (exception: いい → よくない). な adjectives: drop な and add ～じゃない.",
+      "example": {
+        "q": {
+          "jp": "すう学は むずかしいですか。",
+          "en": "Is Maths difficult?"
+        },
+        "a": {
+          "jp": "すう学は むずかしくないです。",
+          "en": "Maths is not difficult."
+        }
+      },
+      "table": {
+        "headers": [
+          "Adjective",
+          "Plain form",
+          "Negative form (～ない)",
+          "English"
+        ],
+        "rows": [
+          [
+            "いい",
+            "いい",
+            "よく ない",
+            "not good"
+          ],
+          [
+            "うるさい",
+            "うるさい",
+            "うるさくない",
+            "not noisy / annoying"
+          ],
+          [
+            "おもしろい",
+            "おもしろい",
+            "おもしろくない",
+            "not interesting"
+          ],
+          [
+            "きびしい",
+            "きびしい",
+            "きびしくない",
+            "not strict"
+          ],
+          [
+            "たのしい",
+            "たのしい",
+            "たのしくない",
+            "not fun"
+          ],
+          [
+            "つまらない",
+            "つまらない",
+            "つまらなくない",
+            "not boring"
+          ],
+          [
+            "むずかしい",
+            "むずかしい",
+            "むずかしくない",
+            "not difficult"
+          ],
+          [
+            "やさしい",
+            "やさしい",
+            "やさしくない",
+            "not kind / easy"
+          ],
+          [
+            "わるい",
+            "わるい",
+            "わるくない",
+            "not bad"
+          ],
+          [
+            "すき（な）",
+            "すき",
+            "すきじゃない",
+            "not favourite / like"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Skills, strengths & weaknesses",
+      "note": "じょうず／へた describe general skill level (good at / bad at). とくい／にがて describe personal strengths and weaknesses. Pattern: [Person] は [Topic] が [skill/strength] です。",
+      "example": {
+        "q": {
+          "jp": "スコットくんは たいいくが じょうずですか。",
+          "en": "Is Scott good at PE?"
+        },
+        "a": {
+          "jp": "スコットくんは たいいくが にがてです。",
+          "en": "Scott is not good at PE."
+        }
+      }
+    },
+    {
+      "title": "Asking and saying who or what is the most... (一番)",
+      "note": "一番 + い adjective/な adjective + category + は + noun + です。",
+      "example": {
+        "q": {
+          "jp": "一番 おもしろい せんせいは だれですか。",
+          "en": "Who is the most interesting teacher?",
+          "bold": [
+            "一番"
+          ]
+        },
+        "a": {
+          "jp": "一番 おもしろい せんせいは 日本ごの せんせいです。",
+          "en": "The most interesting teacher is the Japanese teacher."
+        }
+      },
+      "drills": [
+        [
+          "一番 おもしろい かもくは 日本ごです。",
+          "The most interesting subject is Japanese."
+        ],
+        [
+          "一番 ゆうめいな 日本の たべものは すしです。",
+          "The most famous Japanese food is sushi."
+        ]
+      ]
+    },
+    {
+      "title": "Asking why and responding with だから (because / therefore)",
+      "note": "Q: どうして [Outcome] か。 A: [Reason]。だから、[Outcome]。",
+      "example": {
+        "q": {
+          "jp": "どうして 日本ごが すきですか。",
+          "en": "Why do you like Japanese?",
+          "bold": [
+            "どうして"
+          ]
+        },
+        "a": {
+          "jp": "アニメが すきです。だから、日本ごが すきです。",
+          "en": "I like anime. That's why I like Japanese.",
+          "bold": [
+            "だから"
+          ]
+        }
+      },
+      "drills": [
+        [
+          "ゲームを します。 だから、 日本ごが すきです。",
+          "We play games. That's why I like Japanese."
+        ]
+      ]
+    },
+    {
+      "title": "Words of frequency",
+      "note": "",
+      "table": {
+        "headers": [
+          "Word",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "まいにち （毎日）",
+            "every day"
+          ],
+          [
+            "よく",
+            "often"
+          ],
+          [
+            "ときどき （時々）",
+            "sometimes"
+          ],
+          [
+            "あまり ～ません",
+            "not much"
+          ],
+          [
+            "ぜんぜん ～ません",
+            "not at all"
+          ],
+          [
+            "まいあさ",
+            "every morning"
+          ],
+          [
+            "まいばん",
+            "every night"
+          ],
+          [
+            "まいしゅう",
+            "every week"
+          ],
+          [
+            "まいつき",
+            "every month"
+          ],
+          [
+            "まいとし",
+            "every year"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "ケーキを あまり たべません。",
+          "I don't eat cakes much."
+        ],
+        [
+          "ケーキを ぜんぜん たべません。",
+          "I don't eat cakes at all."
+        ]
+      ]
+    }
+  ],
+  "grammarNotes": []
+}

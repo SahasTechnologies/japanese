@@ -1,5 +1,5 @@
 /**
- * Placement Test — an optional diagnostic quiz for people who already know
+ * Placement Test, an optional diagnostic quiz for people who already know
  * some Japanese. Mixes vocab, kanji, and short sentence questions; at the end
  * it gives a rough level readout and offers to mark the words/kanji the
  * person answered correctly as already-known, so progress tracking starts
@@ -30,12 +30,12 @@ function buildQuestions() {
     });
   });
 
-  // Kanji meaning questions — readings shown so the item is readable;
+  // Kanji meaning questions, readings shown so the item is readable;
   // the English meaning is still what's being tested
   shuffle(KANJI).slice(0, 7).forEach(k => {
     const distractors = shuffle(KANJI.filter(x => x[3] !== k[3])).slice(0, 3).map(x => x[3]);
     const options = shuffle([k[3], ...distractors]);
-    const reading = (k[2] || k[1] || '').split(/[・\/、,;]|;\s*/)[0].trim();
+    const reading = (k[2] || k[1] || '').split(/[・/、,;]|;\s*/)[0].trim();
     qs.push({
       kind: 'kanji', key: k[0],
       q: `<span class="big-kana">${rubyWord(k[0], reading)}</span>`,
@@ -63,7 +63,7 @@ export function renderPlacement(navigate) {
   const main = document.getElementById('main');
   main.innerHTML = `
     <div class="sec-title">Placement Test</div>
-    <div class="sec-sub">Optional — if you already know some Japanese, take a quick ${N_QUESTIONS}-question
+    <div class="sec-sub">Optional, if you already know some Japanese, take a quick ${N_QUESTIONS}-question
       spread across vocabulary, kanji, and short sentences so the app can start from where you actually are,
       instead of zero.</div>
     <div class="card" style="max-width:520px">
@@ -100,7 +100,7 @@ export function renderPlacement(navigate) {
           <div class="qz-opts" id="pt-opts"></div>
         </div>`;
       const box = area.querySelector('#pt-opts');
-      // shipped data lists the correct answer first — shuffle so position
+      // shipped data lists the correct answer first, shuffle so position
       // never gives it away
       let options = (q.options || []).slice();
       let aIdx = q.a;

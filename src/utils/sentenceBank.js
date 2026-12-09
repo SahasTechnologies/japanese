@@ -1,13 +1,13 @@
 /**
- * Per-unit sentence bank — the "sentence questions" pool behind a coursework
+ * Per-unit sentence bank, the "sentence questions" pool behind a coursework
  * unit's Practice lessons.
  *
- * A unit ships with only ~15–45 handwritten sentences — far too small for a
+ * A unit ships with only ~15–45 handwritten sentences, far too small for a
  * 15-question mixed lesson that should feel fresh each session. This module
  * assembles a much larger pool (~300 per unit) from three sources:
  *
  *   1. The unit's own handwritten sentences (kanji examples, phrase chevrons,
- *      grammar Q&A) — always first; these are the highest-quality items and
+ *      grammar Q&A), always first; these are the highest-quality items and
  *      carry a kana reading where the data has one.
  *   2. Generated sentences that slot the unit's vocabulary into a small set of
  *      grammatically safe N5-level frames chosen per word by its part of
@@ -20,11 +20,10 @@
  * Generated text is always kana (kanji is added back on display only when the
  * learner knows it), so tokens need no extra reading lookups.
  */
-import courseworkData from '../data/coursework.json' with { type: 'json' };
 import grammarData from '../data/grammar.json' with { type: 'json' };
-import { shuffle, masuStem } from './helpers.js';
+import { shuffle } from './helpers.js';
+import { masuStems, cleanVerb } from './verbs.js';
 
-const { UNITS: ALL_UNITS } = courseworkData;
 const { GRAMMAR } = grammarData;
 
 const hasKanji = s => /[\u4e00-\u9faf]/.test(String(s || ''));
@@ -71,10 +70,9 @@ export function unitRealSentences(u) {
   return dedupe(pool);
 }
 
-/** Real sentences from every coursework unit and the JLPT grammar patterns. */
+/** JLPT grammar examples are shared fallbacks; other units stay unloaded. */
 export function globalRealSentences() {
   const bank = [];
-  ALL_UNITS.forEach(u => bank.push(...unitRealSentences(u)));
   GRAMMAR.forEach(g => (g.x || []).forEach(([jp, en]) => { if (jp && en) bank.push({ en, jp }); }));
   return dedupe(bank);
 }
@@ -85,8 +83,7 @@ export function globalRealSentences() {
 
 /** First clean reading: split alternates, drop notes and spacing → kana. */
 function cleanReading(r) {
-  const s = String(r || '').split(/[／/]/)[0].replace(/[（(][^）)]*[）)]/g, '').trim();
-  return s.replace(/\s+/g, '');
+  return cleanVerb(r);
 }
 
 function coreMeaning(meaning) {
@@ -128,12 +125,9 @@ function clockParts(en) {
  * its dictionary or ます form. Kanji verbs keep their kanji stem (行く → 行きます).
  */
 function politeForms(expr, reading) {
-  const r = cleanReading(reading);
-  if (!r) return null;
-  const ex = String(expr).replace(/\s+/g, '');
-  const kanaStem = masuStem(r);
-  const stem = hasKanji(ex) && masuStem(ex) ? masuStem(ex) : kanaStem;
-  if (!stem) return null;
+  const stems = masuStems(expr, reading);
+  if (!stems) return null;
+  const stem = hasKanji(expr) && stems.kanji ? stems.kanji : stems.kana;
   return {
     masu: `${stem}ます`,
     neg: `${stem}ません`,
@@ -343,7 +337,7 @@ function framesForWord(w) {
 
 /** is this vocab entry a fixed everyday phrase we can still offer as a phrase? */
 function fixedPhraseLine(w) {
-  const [expr, reading, meaning] = w;
+  const [, reading, meaning] = w;
   const read = cleanReading(reading);
   if (!read) return null;
   if (!/(ませ|ください|ました|ましょう|ます)$/.test(read)) return null;

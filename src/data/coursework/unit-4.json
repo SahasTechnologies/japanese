@@ -1,0 +1,614 @@
+{
+  "id": 4,
+  "title": "Unit 4",
+  "subtitle": "きせつ · Seasons, seasonal activities & weather",
+  "kanji": [
+    {
+      "glyph": "春",
+      "sentences": [
+        {
+          "kanji": "春休み",
+          "kana": "はるやすみ",
+          "en": "spring holiday"
+        },
+        {
+          "kanji": "春が すきです。",
+          "kana": "はるが すきです。",
+          "en": "I like spring."
+        },
+        {
+          "kanji": "春に 桜が 咲きます。",
+          "kana": "はるに さくらが さきます。",
+          "en": "Cherry blossoms bloom in spring."
+        },
+        {
+          "kanji": "春から 新しい 学校に 行きます。",
+          "kana": "はるから あたらしい がっこうに いきます。",
+          "en": "I start at a new school from spring."
+        }
+      ]
+    },
+    {
+      "glyph": "夏",
+      "sentences": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "en": "summer holiday"
+        },
+        {
+          "kanji": "夏は あついです。",
+          "kana": "なつは あついです。",
+          "en": "Summer is hot."
+        },
+        {
+          "kanji": "夏は とても 暑いです。",
+          "kana": "なつは とても あついです。",
+          "en": "Summer is very hot."
+        },
+        {
+          "kanji": "去年の 夏、海へ 行きました。",
+          "kana": "きょねんの なつ、うみへ いきました。",
+          "en": "I went to the sea last summer."
+        }
+      ]
+    },
+    {
+      "glyph": "秋",
+      "sentences": [
+        {
+          "kanji": "秋まつり",
+          "kana": "あきまつり",
+          "en": "autumn festival"
+        },
+        {
+          "kanji": "秋は きれいです。",
+          "kana": "あきは きれいです。",
+          "en": "Autumn is pretty."
+        },
+        {
+          "kanji": "秋は 紅葉が 綺麗です。",
+          "kana": "あきは こうようが きれいです。",
+          "en": "Autumn leaves are beautiful."
+        },
+        {
+          "kanji": "秋に 試験が あります。",
+          "kana": "あきに しけんが あります。",
+          "en": "There are exams in autumn."
+        }
+      ]
+    },
+    {
+      "glyph": "冬",
+      "sentences": [
+        {
+          "kanji": "冬休み",
+          "kana": "ふゆやすみ",
+          "en": "winter holiday"
+        },
+        {
+          "kanji": "冬は さむいです。",
+          "kana": "ふゆは さむいです。",
+          "en": "Winter is cold."
+        },
+        {
+          "kanji": "冬は 雪が 降ります。",
+          "kana": "ふゆは ゆきが ふります。",
+          "en": "It snows in winter."
+        },
+        {
+          "kanji": "冬は 温かい お茶が 飲みたいです。",
+          "kana": "ふゆは あたたかい おちゃが のみたいです。",
+          "en": "In winter I want to drink hot tea."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [],
+  "vocabSections": [
+    {
+      "title": "Seasonal activities",
+      "words": [
+        [
+          "はなみを します",
+          "はなみを します",
+          "to do/go flower viewing (spring)"
+        ],
+        [
+          "はな火を みます",
+          "はなびを みます",
+          "to see the fireworks (summer)"
+        ],
+        [
+          "つりを します",
+          "つりを します",
+          "to fish/go fishing (summer)"
+        ],
+        [
+          "およぎます",
+          "およぎます",
+          "to swim (summer)"
+        ],
+        [
+          "水えいを します",
+          "すいえいを します",
+          "to have a swim (summer)"
+        ],
+        [
+          "こうようを みます",
+          "こうようを みます",
+          "to view the autumn leaves"
+        ],
+        [
+          "お月みを します",
+          "おつきみを します",
+          "to do/go moon-viewing (autumn)"
+        ],
+        [
+          "スキーを します",
+          "スキーを します",
+          "to ski (winter)"
+        ],
+        [
+          "スノーボードを します",
+          "スノーボードを します",
+          "to snowboard (winter)"
+        ],
+        [
+          "ゆきだるまを つくります",
+          "ゆきだるまを つくります",
+          "to make a snowman (winter)"
+        ]
+      ]
+    },
+    {
+      "title": "General activities",
+      "words": [
+        [
+          "あそびます",
+          "あそびます",
+          "to play/hang out"
+        ],
+        [
+          "でかけます",
+          "でかけます",
+          "to go out (e.g. with friends)"
+        ],
+        [
+          "さんぽを します",
+          "さんぽを します",
+          "to take a walk"
+        ],
+        [
+          "ハイキングを します",
+          "ハイキングを します",
+          "to hike"
+        ],
+        [
+          "サイクリングを します",
+          "サイクリングを します",
+          "to go cycling"
+        ],
+        [
+          "ドライブを します",
+          "ドライブを します",
+          "to go for a drive"
+        ],
+        [
+          "りょこうを します",
+          "りょこうを します",
+          "to travel"
+        ],
+        [
+          "まつりに いきます",
+          "まつりに いきます",
+          "to go to a festival"
+        ],
+        [
+          "やまのぼりを します",
+          "やまのぼりを します",
+          "to climb a mountain"
+        ],
+        [
+          "トランプを します",
+          "トランプを します",
+          "to play cards"
+        ],
+        [
+          "ピアノを ひきます",
+          "ピアノを ひきます",
+          "to play the piano"
+        ],
+        [
+          "おんせんに はいります",
+          "おんせんに はいります",
+          "to get into a hot spring"
+        ]
+      ]
+    },
+    {
+      "title": "Weather & temperature",
+      "words": [
+        [
+          "てんき",
+          "てんき",
+          "weather"
+        ],
+        [
+          "てんきよほう",
+          "てんきよほう",
+          "weather report"
+        ],
+        [
+          "はれ",
+          "はれ",
+          "sunny"
+        ],
+        [
+          "くもり",
+          "くもり",
+          "cloudy"
+        ],
+        [
+          "あめ",
+          "あめ",
+          "rain/rainy"
+        ],
+        [
+          "ゆき",
+          "ゆき",
+          "snow/snowy"
+        ],
+        [
+          "あめ ときどき ゆき",
+          "あめ ときどき ゆき",
+          "rain and occasional snow"
+        ],
+        [
+          "はれ のち くもり",
+          "はれ のち くもり",
+          "sunny, then cloudy"
+        ],
+        [
+          "たいふう",
+          "たいふう",
+          "typhoon"
+        ],
+        [
+          "あらし",
+          "あらし",
+          "stormy"
+        ],
+        [
+          "ふぶき",
+          "ふぶき",
+          "blizzard"
+        ],
+        [
+          "かぜが つよい",
+          "かぜが つよい",
+          "strong wind"
+        ],
+        [
+          "さいこう きおん",
+          "さいこう きおん",
+          "maximum temperature"
+        ],
+        [
+          "さいてい きおん",
+          "さいてい きおん",
+          "minimum temperature"
+        ],
+        [
+          "何ど",
+          "なんど",
+          "what temperature?"
+        ],
+        [
+          "ど",
+          "ど",
+          "degrees (Celsius)"
+        ],
+        [
+          "れいど",
+          "れいど",
+          "zero degrees"
+        ],
+        [
+          "むしあつい",
+          "むしあつい",
+          "hot and humid"
+        ],
+        [
+          "あつい",
+          "あつい",
+          "hot"
+        ],
+        [
+          "あたたかい",
+          "あたたかい",
+          "warm"
+        ],
+        [
+          "すずしい",
+          "すずしい",
+          "cool"
+        ],
+        [
+          "さむい",
+          "さむい",
+          "cold"
+        ],
+        [
+          "いや（な）",
+          "いや（な）",
+          "awful"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "れんしゅう 1, Talking about seasonal activities",
+      "note": "Option: に can be used after the season, but only when you need to emphasise it (like わたし, don't over-use it).",
+      "example": {
+        "q": {
+          "jp": "春、 はなみを します。",
+          "en": "In spring, I go flower viewing."
+        },
+        "a": {
+          "jp": "夏、 はな火を みます。",
+          "en": "In summer, I watch fireworks."
+        },
+        "qTag": "1",
+        "aTag": "2"
+      },
+      "drills": [
+        [
+          "夏に サーフィンを します。",
+          "In summer, I go surfing. (emphasised with に)"
+        ]
+      ]
+    },
+    {
+      "title": "れんしゅう 2, Going to a place to do an activity",
+      "note": "The activity can be a noun (かいもの) or a verb stem (あそび from あそびます).",
+      "example": {
+        "q": {
+          "jp": "まちに えいがを みに いきます。",
+          "en": "I will go to the city to see a movie.",
+          "bold": [
+            "みに"
+          ]
+        },
+        "a": {
+          "jp": "やまに ハイキングに いきます。",
+          "en": "We will go to the mountains to hike.",
+          "bold": [
+            "ハイキングに"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Place に",
+            "activity / verb stem",
+            "に",
+            "いきます。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "やまに ドライブに いきます。",
+          "I am going to the mountains for a drive."
+        ],
+        [
+          "うみに およぎに いきます。",
+          "I am going to the beach to swim."
+        ]
+      ]
+    },
+    {
+      "title": "れんしゅう 3, Describing the weather",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "きょうの てんきは どうですか。",
+          "en": "What's today's weather like?",
+          "bold": [
+            "どう"
+          ]
+        },
+        "a": {
+          "jp": "きょうは あめです。 いやな てんきです。",
+          "en": "Today it's rainy. It is awful weather."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 4, Saying what the weather was like",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "きのうの てんきは どうでしたか。",
+          "en": "What was the weather like yesterday?",
+          "bold": [
+            "どうでしたか"
+          ]
+        },
+        "a": {
+          "jp": "きのうは はれ ときどき あめ でした。 あつかったです。",
+          "en": "Yesterday it was sunny, sometimes rainy. It was hot."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 5, Predicting the weather",
+      "note": "どうですか＝what is it like? どうでしたか＝what was it like? どうでしょうか＝what will it be like?",
+      "example": {
+        "q": {
+          "jp": "あしたの てんきは どうでしょうか。",
+          "en": "What will the weather be like tomorrow?",
+          "bold": [
+            "どうでしょうか"
+          ]
+        },
+        "a": {
+          "jp": "あしたは くもり のち あめ でしょう。 すずしい でしょう。",
+          "en": "Tomorrow it will probably be cloudy, then rainy. It will probably be cool."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 6, Discussing temperature",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "きょうの さいこう きおんは 何どですか。",
+          "en": "What is the maximum temperature today?",
+          "bold": [
+            "何ど"
+          ]
+        },
+        "a": {
+          "jp": "きょうの さいこう きおんは 35どです。 あついですね。",
+          "en": "Today's maximum temperature is 35 degrees. It's hot, isn't it."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 7, Saying what you want to do",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "はれですね。 何を したいですか。",
+          "en": "It's sunny, isn't it. What do you want to do?",
+          "bold": [
+            "したいですか"
+          ]
+        },
+        "a": {
+          "jp": "ともだちと でかけたいです。 しゅくだいを したくないです。",
+          "en": "I want to go out with friends. I don't want to do homework.",
+          "bold": [
+            "でかけたいです",
+            "したくないです"
+          ]
+        }
+      },
+      "table": {
+        "headers": [
+          "Pattern",
+          "Japanese",
+          "English"
+        ],
+        "rows": [
+          [
+            "Want to",
+            "いきたいです。",
+            "I want to go."
+          ],
+          [
+            "Don't want to",
+            "いきたくないです。",
+            "I don't want to go."
+          ],
+          [
+            "Wanted to",
+            "いきたかったです。",
+            "I wanted to go."
+          ],
+          [
+            "Didn't want to",
+            "いきたくなかったです。",
+            "I didn't want to go."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "い adjectives vs な adjectives, present/past/negative",
+      "note": "",
+      "table": {
+        "headers": [
+          "Pattern",
+          "い adj (あつい)",
+          "な adj (いや)"
+        ],
+        "rows": [
+          [
+            "Present affirmative",
+            "あついです, is hot",
+            "いやです, is awful"
+          ],
+          [
+            "Present negative",
+            "あつくないです, is not hot",
+            "いやじゃないです, is not awful"
+          ],
+          [
+            "Past affirmative",
+            "あつかったです, was hot",
+            "いやでした, was awful"
+          ],
+          [
+            "Past negative",
+            "あつくなかったです, was not hot",
+            "いやじゃなかったです, was not awful"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "The many faces of に",
+      "paragraphs": [
+        "You've used に to express a specific time (六時に おきます), to express going to a place (やまに いきます), and to say where something is (へやに あります).",
+        "に can also be used when going to a place to do an activity, in the pattern: place に activity に いきます。"
+      ],
+      "examples": [
+        {
+          "jp": "やまに ドライブに いきます。",
+          "en": "I am going to the mountains for a drive."
+        },
+        {
+          "jp": "うみに およぎに いきます。",
+          "en": "I am going to the beach to swim."
+        }
+      ]
+    },
+    {
+      "title": "です／でした／でしょう",
+      "paragraphs": [
+        "です says the situation 'is'. でした says the situation 'was'. でしょう says the situation 'probably will be', it expresses uncertainty."
+      ],
+      "examples": [
+        {
+          "jp": "きょうは あめです。",
+          "en": "It is rainy today."
+        },
+        {
+          "jp": "きのうは あめでした。",
+          "en": "It was rainy yesterday."
+        },
+        {
+          "jp": "あしたは あめでしょう。",
+          "en": "It will probably rain tomorrow."
+        }
+      ]
+    },
+    {
+      "title": "Past and negative adjectives",
+      "paragraphs": [
+        "Both い and な adjectives use ない for negative and なかった for past negative, and all past endings have た. Compare the two patterns below."
+      ],
+      "examples": []
+    }
+  ]
+}

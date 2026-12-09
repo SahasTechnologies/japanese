@@ -14,7 +14,7 @@
  * data file is left untouched and the app simply hides pitch marks.
  */
 
-import { writeFileSync, readFileSync } from 'fs';
+import { writeFileSync, readFileSync, readdirSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -23,8 +23,7 @@ const OUT = join(__dirname, '../src/data/pitch-accent.json');
 const CSV_URL = 'https://raw.githubusercontent.com/javdejong/nhk-pronunciation/master/ACCDB_unicode.csv';
 
 const VOCAB_JSON = join(__dirname, '../src/data/vocab.json');
-const COURSEWORK_JSON = join(__dirname, '../src/data/coursework.json');
-const KANJI_JSON = join(__dirname, '../src/data/kanji.json');
+const COURSEWORK_DIR = join(__dirname, '../src/data/coursework');
 
 const kataToHira = s => String(s || '').replace(/[\u30a1-\u30f6]/g, ch =>
   String.fromCharCode(ch.charCodeAt(0) - 0x60));
@@ -58,13 +57,13 @@ async function main() {
     const vocabRoot = JSON.parse(readFileSync(VOCAB_JSON, 'utf8'));
     // vocab.json's root is the category map itself
     Object.values(vocabRoot).flat().forEach(([expr, reading]) => add(expr, reading));
-  } catch (_) {}
+  } catch {}
   try {
-    const { UNITS } = JSON.parse(readFileSync(COURSEWORK_JSON, 'utf8'));
-    UNITS.forEach(u => {
-      (u.vocabSections || []).forEach(sec => (sec.words || []).forEach(w => add(w[0], w[1])));
+    readdirSync(COURSEWORK_DIR).filter(file => /^unit-\d+\.json$/.test(file)).forEach(file => {
+      const unit = JSON.parse(readFileSync(join(COURSEWORK_DIR, file), 'utf8'));
+      (unit.vocabSections || []).forEach(sec => (sec.words || []).forEach(w => add(w[0], w[1])));
     });
-  } catch (_) {}
+  } catch {}
   console.log(`Pitch accents: ${words.size} app words to look up…`);
 
   let csv;

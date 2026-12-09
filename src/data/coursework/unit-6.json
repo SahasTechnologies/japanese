@@ -1,0 +1,593 @@
+{
+  "id": 6,
+  "title": "Unit 6",
+  "subtitle": "いただきます · Ordering food, counters & the て form",
+  "kanji": [
+    {
+      "glyph": "食",
+      "sentences": [
+        {
+          "kanji": "食べたいです。",
+          "kana": "たべたいです。",
+          "en": "I want to eat."
+        },
+        {
+          "kanji": "食べもの",
+          "kana": "たべもの",
+          "en": "food"
+        },
+        {
+          "kanji": "ケーキを 食べましょう。",
+          "kana": "ケーキを たべましょう。",
+          "en": "Let's eat cake."
+        },
+        {
+          "kanji": "朝ごはんを 食べました。",
+          "kana": "あさごはんを たべました。",
+          "en": "I ate breakfast."
+        },
+        {
+          "kanji": "日本食が 大好きです。",
+          "kana": "にほんしょくが だいすきです。",
+          "en": "I love Japanese food."
+        }
+      ]
+    },
+    {
+      "glyph": "飲",
+      "sentences": [
+        {
+          "kanji": "飲みもの",
+          "kana": "のみもの",
+          "en": "drinks"
+        },
+        {
+          "kanji": "コーラを 飲みませんか。",
+          "kana": "コーラを のみませんか。",
+          "en": "Won't you drink cola?"
+        },
+        {
+          "kanji": "飲んで ください。",
+          "kana": "のんで ください。",
+          "en": "Please drink (it)."
+        },
+        {
+          "kanji": "コーヒーを 飲みます。",
+          "kana": "コーヒーを のみます。",
+          "en": "I drink coffee."
+        },
+        {
+          "kanji": "薬を 飲まないで ください。",
+          "kana": "くすりを のまないで ください。",
+          "en": "Please do not take the medicine."
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "sentences": [
+        {
+          "kanji": "いっしょに 行きましょう。",
+          "kana": "いっしょに いきましょう。",
+          "en": "Let's go together."
+        },
+        {
+          "kanji": "バスで 行きます。",
+          "kana": "バスで いきます。",
+          "en": "I will go by bus."
+        },
+        {
+          "kanji": "明日 大阪へ 行きます。",
+          "kana": "あした おおさかへ いきます。",
+          "en": "I am going to Osaka tomorrow."
+        },
+        {
+          "kanji": "一緒に 行きましょう。",
+          "kana": "いっしょに いきましょう。",
+          "en": "Let's go together."
+        }
+      ]
+    },
+    {
+      "glyph": "買",
+      "sentences": [
+        {
+          "kanji": "買いもの",
+          "kana": "かいもの",
+          "en": "shopping"
+        },
+        {
+          "kanji": "買いました。",
+          "kana": "かいました。",
+          "en": "I bought (it)."
+        },
+        {
+          "kanji": "買って ください。",
+          "kana": "かって ください。",
+          "en": "Please buy (it)."
+        },
+        {
+          "kanji": "新しい かばんを 買いました。",
+          "kana": "あたらしい かばんを かいました。",
+          "en": "I bought a new bag."
+        },
+        {
+          "kanji": "何か 買いたいです。",
+          "kana": "なにか かいたいです。",
+          "en": "I want to buy something."
+        }
+      ]
+    },
+    {
+      "glyph": "安",
+      "sentences": [
+        {
+          "kanji": "安い レストラン",
+          "kana": "やすい レストラン",
+          "en": "cheap restaurant"
+        },
+        {
+          "kanji": "これは 安いです。",
+          "kana": "これは やすいです。",
+          "en": "This is cheap."
+        },
+        {
+          "kanji": "安かったです。",
+          "kana": "やすかったです。",
+          "en": "It was cheap."
+        },
+        {
+          "kanji": "この 店は 安いです。",
+          "kana": "この みせは やすいです。",
+          "en": "This shop is cheap."
+        },
+        {
+          "kanji": "安くて おいしい パンを 買いました。",
+          "kana": "やすくて おいしい パンを かいました。",
+          "en": "I bought cheap and tasty bread."
+        }
+      ]
+    },
+    {
+      "glyph": "高",
+      "sentences": [
+        {
+          "kanji": "それは 高いです。",
+          "kana": "それは たかいです。",
+          "en": "That is expensive."
+        },
+        {
+          "kanji": "高かったです。",
+          "kana": "たかかったです。",
+          "en": "It was expensive."
+        },
+        {
+          "kanji": "高校",
+          "kana": "こうこう",
+          "en": "senior high school"
+        },
+        {
+          "kanji": "この 山は 高いです。",
+          "kana": "この やまは たかいです。",
+          "en": "This mountain is tall."
+        },
+        {
+          "kanji": "値段が 高すぎます。",
+          "kana": "ねだんが たかすぎます。",
+          "en": "The price is too high."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [],
+  "vocabSections": [
+    {
+      "title": "Restaurant phrases, staff",
+      "words": [
+        [
+          "いらっしゃいませ",
+          "いらっしゃいませ",
+          "welcome"
+        ],
+        [
+          "かしこまりました",
+          "かしこまりました",
+          "certainly"
+        ],
+        [
+          "しょうしょう おまちください",
+          "しょうしょう おまちください",
+          "please wait one moment"
+        ],
+        [
+          "おまたせしました",
+          "おまたせしました",
+          "sorry to keep you waiting"
+        ]
+      ]
+    },
+    {
+      "title": "Restaurant phrases, customers",
+      "words": [
+        [
+          "おなかが ペコペコです",
+          "おなかが ペコペコです",
+          "I am starving"
+        ],
+        [
+          "おなかが すきました",
+          "おなかが すきました",
+          "I am hungry"
+        ],
+        [
+          "かんぱい！",
+          "かんぱい！",
+          "cheers!"
+        ],
+        [
+          "いただきます",
+          "いただきます",
+          "let's eat!"
+        ],
+        [
+          "ごちそうさま（でした）",
+          "ごちそうさま（でした）",
+          "I have finished eating"
+        ],
+        [
+          "おなかが いっぱいです",
+          "おなかが いっぱいです",
+          "I am full"
+        ]
+      ]
+    },
+    {
+      "title": "Counting general items, 〜つ",
+      "words": [
+        [
+          "一つ",
+          "ひとつ",
+          "1"
+        ],
+        [
+          "二つ",
+          "ふたつ",
+          "2"
+        ],
+        [
+          "三つ",
+          "みっつ",
+          "3"
+        ],
+        [
+          "四つ",
+          "よっつ",
+          "4"
+        ],
+        [
+          "五つ",
+          "いつつ",
+          "5"
+        ],
+        [
+          "六つ",
+          "むっつ",
+          "6"
+        ],
+        [
+          "七つ",
+          "ななつ",
+          "7"
+        ],
+        [
+          "八つ",
+          "やっつ",
+          "8"
+        ],
+        [
+          "九つ",
+          "ここのつ",
+          "9"
+        ],
+        [
+          "十",
+          "とお",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "れんしゅう 1, Talking about what someone is doing now",
+      "note": "て form + います = an ongoing action. て form + ください = a request.",
+      "example": {
+        "q": {
+          "jp": "何を して いますか。",
+          "en": "What are you doing?",
+          "bold": [
+            "して いますか"
+          ]
+        },
+        "a": {
+          "jp": "本を よんで います。",
+          "en": "I'm reading a book.",
+          "bold": [
+            "よんで います"
+          ]
+        }
+      },
+      "table": {
+        "headers": [
+          "Ending before ます",
+          "Changes to"
+        ],
+        "rows": [
+          [
+            "い, ち, り",
+            "って"
+          ],
+          [
+            "び, に, み",
+            "んで"
+          ],
+          [
+            "き",
+            "いて"
+          ],
+          [
+            "ぎ",
+            "いで"
+          ],
+          [
+            "everything else",
+            "て"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 2, Saying what you've decided to order",
+      "note": "何に します＝deciding what to order (uses に). 何を します＝explaining actions (uses を). You can also use 〜を ください or 〜を おねがいします to order politely.",
+      "example": {
+        "q": {
+          "jp": "何に しますか。",
+          "en": "What have you decided to order?",
+          "bold": [
+            "何に"
+          ]
+        },
+        "a": {
+          "jp": "ぼくは カレーうどんに します。",
+          "en": "I've decided to order curry udon."
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "何を しますか。",
+          "en": "What do you do?",
+          "bold": [
+            "何を"
+          ]
+        },
+        "a": {
+          "jp": "すしを 食べます。",
+          "en": "I eat sushi."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 3, Asking and saying numbers of general items",
+      "note": "General items (〜つ) is the original Japanese counting system, used for up to 10.",
+      "example": {
+        "q": {
+          "jp": "いくつですか。",
+          "en": "How many (are there/do you want)?",
+          "bold": [
+            "いくつ"
+          ]
+        },
+        "a": {
+          "jp": "アイスクリームを 三つ ください。",
+          "en": "Could I have three ice-creams please."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 4, Asking and saying numbers of items in glasses/cups/bowls",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "いくつ／何ばいですか。",
+          "en": "How many cupfuls do you want?",
+          "bold": [
+            "何ばい"
+          ]
+        },
+        "a": {
+          "jp": "おちゃを 三ばい ください。",
+          "en": "Could I have three cups of tea please."
+        }
+      }
+    },
+    {
+      "title": "Counter table, common HSC counters",
+      "note": "",
+      "table": {
+        "headers": [
+          "#",
+          "〜本 long",
+          "〜杯 cups",
+          "〜匹 animals",
+          "〜つ general",
+          "〜個 small items",
+          "〜枚 flat",
+          "〜人 people"
+        ],
+        "rows": [
+          [
+            "1",
+            "いっぽん",
+            "いっぱい",
+            "いっぴき",
+            "ひとつ",
+            "いっこ",
+            "いちまい",
+            "ひとり"
+          ],
+          [
+            "2",
+            "にほん",
+            "にはい",
+            "にひき",
+            "ふたつ",
+            "にこ",
+            "にまい",
+            "ふたり"
+          ],
+          [
+            "3",
+            "さんぼん",
+            "さんばい",
+            "さんびき",
+            "みっつ",
+            "さんこ",
+            "さんまい",
+            "さんにん"
+          ],
+          [
+            "4",
+            "よんほん",
+            "よんはい",
+            "よんひき",
+            "よっつ",
+            "よんこ",
+            "よんまい",
+            "よにん"
+          ],
+          [
+            "5",
+            "ごほん",
+            "ごはい",
+            "ごひき",
+            "いつつ",
+            "ごこ",
+            "ごまい",
+            "ごにん"
+          ],
+          [
+            "6",
+            "ろっぽん",
+            "ろっぱい",
+            "ろっぴき",
+            "むっつ",
+            "ろっこ",
+            "ろくまい",
+            "ろくにん"
+          ],
+          [
+            "7",
+            "ななほん",
+            "ななはい",
+            "ななひき",
+            "ななつ",
+            "ななこ",
+            "ななまい",
+            "しちにん／ななにん"
+          ],
+          [
+            "8",
+            "はっぽん／はちほん",
+            "はっぱい／はちはい",
+            "はっぴき／はちひき",
+            "やっつ",
+            "はっこ／はちこ",
+            "はちまい",
+            "はちにん"
+          ],
+          [
+            "9",
+            "きゅうほん",
+            "きゅうはい",
+            "きゅうひき",
+            "ここのつ",
+            "きゅうこ",
+            "きゅうまい",
+            "きゅうにん"
+          ],
+          [
+            "10",
+            "じゅっぽん",
+            "じゅっぱい",
+            "じゅっぴき",
+            "とお",
+            "じゅっこ",
+            "じゅうまい",
+            "じゅうにん"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "て form conjugation, Group 1 / Godan",
+      "paragraphs": [
+        "Step 1: take away ます. Step 2: take away the last hiragana. Step 3: add the ending from the rhyme (い/ち/り→って, び/み/に→んで, き→いて, ぎ→いで, し→して).",
+        "Special case: いきます (to go) is irregular → いって."
+      ],
+      "examples": [
+        {
+          "jp": "かいます → かって",
+          "en": "to buy → (buying, please buy)"
+        },
+        {
+          "jp": "よみます → よんで",
+          "en": "to read → (reading, please read)"
+        },
+        {
+          "jp": "ききます → きいて",
+          "en": "to listen → (listening, please listen)"
+        },
+        {
+          "jp": "およぎます → およいで",
+          "en": "to swim → (swimming, please swim)"
+        },
+        {
+          "jp": "はなします → はなして",
+          "en": "to talk → (talking, please talk)"
+        }
+      ]
+    },
+    {
+      "title": "Counters, the common ones for HSC",
+      "paragraphs": [
+        "Japanese uses different counting words depending on what's being counted: 〜本／ほん for long cylindrical items, 〜杯／はい for cups/bowls of liquid, 〜匹／ひき for small animals, 〜軒／けん for houses/shops, 〜つ or 〜個／こ for general/small items, 〜冊／さつ for bound items like books, 〜枚／まい for thin flat items, and 〜人／にん for people.",
+        "Sound changes are common: 1, 3, 6, 8 and 10 often shift the following consonant (いっぽん, さんぼん, ろっぽん, はっぽん/はちほん, じゅっぽん)."
+      ],
+      "examples": [
+        {
+          "jp": "一本／二本／三本",
+          "en": "いっぽん／にほん／さんぼん, 1/2/3 long items"
+        },
+        {
+          "jp": "一杯／二杯／三杯",
+          "en": "いっぱい／にはい／さんばい, 1/2/3 cups"
+        },
+        {
+          "jp": "一匹／二匹／三匹",
+          "en": "いっぴき／にひき／さんびき, 1/2/3 small animals"
+        },
+        {
+          "jp": "一枚／二枚／三枚",
+          "en": "いちまい／にまい／さんまい, 1/2/3 flat items"
+        },
+        {
+          "jp": "一人／二人／三人",
+          "en": "ひとり／ふたり／さんにん, 1/2/3 people"
+        }
+      ]
+    }
+  ]
+}

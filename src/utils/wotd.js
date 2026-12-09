@@ -1,7 +1,7 @@
 /**
  * Japanese Word of the Day.
  *
- * Source content is not ours to hardcode — it's fetched live each day from
+ * Source content is not ours to hardcode, it's fetched live each day from
  * innovativelanguage.com's public WOTD widget and parsed from the HTML it
  * returns. That endpoint doesn't send CORS headers, so instead of relying on
  * public CORS-proxy relays (flaky, rate-limited, and outside our control),
@@ -26,7 +26,7 @@
 
 const WOTD_ENDPOINT = '/api/wotd';
 // v3: discard entries cached before the server aligned its cache expiry to the
-// daily word rollover — those could pin yesterday's word under today's date.
+// daily word rollover, those could pin yesterday's word under today's date.
 const CACHE_KEY = 'n5app-wotd-v3';
 
 function todayKey() {
@@ -85,7 +85,7 @@ export async function fetchWordOfTheDay() {
   try {
     const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
     if (cached && cached._key === todayKey() && cached.data) return cached.data;
-  } catch (_) { /* ignore cache errors */ }
+  } catch { /* ignore cache errors */ }
 
   try {
     const res = await fetchWithTimeout(WOTD_ENDPOINT, 8000);
@@ -93,11 +93,11 @@ export async function fetchWordOfTheDay() {
       const html = await res.text();
       const data = parseWotdHtml(html);
       if (data) {
-        try { localStorage.setItem(CACHE_KEY, JSON.stringify({ _key: todayKey(), data })); } catch (_) {}
+        try { localStorage.setItem(CACHE_KEY, JSON.stringify({ _key: todayKey(), data })); } catch {}
         return data;
       }
     }
-  } catch (_) { /* endpoint unavailable */ }
+  } catch { /* endpoint unavailable */ }
 
   return null;
 }

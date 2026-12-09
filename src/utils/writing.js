@@ -1,5 +1,5 @@
 /**
- * Reusable "writing practice" widget — Duolingo-style typing practice.
+ * Reusable "writing practice" widget, Duolingo-style typing practice.
  *
  * As the user types romaji, the input live-converts to hiragana (or katakana
  * for loanwords) using wanakana, mimicking a Japanese IME. The typed answer is
@@ -8,7 +8,7 @@
  *
  * Note: a true kanji-producing IME needs a dictionary/conversion engine that
  * isn't available client-side, so this widget's own auto-conversion only goes
- * as far as kana — but it still accepts a correctly typed kanji answer.
+ * as far as kana, but it still accepts a correctly typed kanji answer.
  */
 import * as wanakana from 'wanakana';
 import { speakWithBtn } from './tts.js';
@@ -16,7 +16,8 @@ import { shuffle } from './helpers.js';
 
 /**
  * @param {HTMLElement} container
- * @param {Array<[expr, reading, meaning]>} words - vocab-style triples
+ * @param {Array<[string, string, string]>} words - vocab-style triples:
+ *   expression, kana reading, English meaning
  * @param {Object} opts - { onDone?: (score,total)=>void, back?: ()=>void, title?: string }
  */
 export function writingPractice(container, words, opts = {}) {
@@ -45,7 +46,7 @@ export function writingPractice(container, words, opts = {}) {
       <div class="wp-bar"><i style="width:${(i / pool.length) * 100}%"></i></div>
       <div class="wp-card">
         <div class="wp-prompt">${meaning}</div>
-        <div class="wp-hint">Type in rōmaji — it converts to ${useKata ? 'katakana' : 'hiragana'} as you go. Kanji is also accepted if your keyboard produces it.</div>
+        <div class="wp-hint">Type in rōmaji, it converts to ${useKata ? 'katakana' : 'hiragana'} as you go. Kanji is also accepted if your keyboard produces it.</div>
         <div class="wp-input-wrap">
           <input type="text" id="wp-input" class="wp-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${useKata ? 'katakana word…' : 'type here…'}" />
           <button class="btn icon-btn" id="wp-speak" title="Listen"><ion-icon name="volume-high-outline"></ion-icon></button>
@@ -57,12 +58,12 @@ export function writingPractice(container, words, opts = {}) {
         <div class="wp-fb" id="wp-fb"></div>
       </div>`;
 
-    const input = container.querySelector('#wp-input');
+    const input = /** @type {HTMLInputElement} */ (container.querySelector('#wp-input'));
     if (useKata) wanakana.bind(input, { IMEMode: 'toKatakana' });
     else wanakana.bind(input, { IMEMode: true });
     input.focus();
 
-    container.querySelector('#wp-speak').onclick = e => speakWithBtn(expr, e.currentTarget);
+    container.querySelector('#wp-speak').onclick = e => speakWithBtn(expr, /** @type {Element} */ (e.currentTarget));
 
     const fb = container.querySelector('#wp-fb');
     function check() {

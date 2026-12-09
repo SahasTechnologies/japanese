@@ -39,7 +39,7 @@ export function quiz(container, qs, opts = {}) {
     const q = qs[i];
     // Support both `options` and legacy `o` keys used in some data files
     let options = (q.options || q.o || []).slice();
-    // Much of the shipped data lists the correct answer first — shuffle and
+    // Much of the shipped data lists the correct answer first, shuffle and
     // recompute the answer index so position never gives it away
     let aIdx = q.a;
     if (options.length > 1) {

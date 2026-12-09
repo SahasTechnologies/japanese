@@ -4,11 +4,11 @@ const kanjiByGlyph = {};
 KANJI.forEach(k => { kanjiByGlyph[k[0]] = k; });
 
 export function unitHasContent(u) {
-  return u.kanji.length || u.qaSections.length || (u.vocabSections || []).length ||
+  return (u.kanji || []).length || (u.qaSections || []).length || (u.vocabSections || []).length ||
     (u.grammarPractice || []).length || (u.phraseChevrons || []).length;
 }
 
-/** All vocab-style [expr, reading, meaning] triples for a unit, used for quiz/flashcards/writing/mock test */
+/** All vocab-style [expr, reading, meaning] triples for a unit, used for quiz/SRS/writing/mock test */
 export function unitVocabPool(u) {
   const pool = [];
   (u.vocabSections || []).forEach(sec => sec.words.forEach(w => pool.push(w)));

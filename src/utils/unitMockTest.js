@@ -1,12 +1,12 @@
 /**
- * Coursework Unit Mock Test — a paper-style writing drill built from
+ * Coursework Unit Mock Test, a paper-style writing drill built from
  * mockParts.json, part by part:
  *
- *   Word rows        — one point per scored cell. Hiragana cells are typed
+ *   Word rows       , one point per scored cell. Hiragana cells are typed
  *                      (rōmaji → kana live); kanji cells are drawn freehand
  *                      in their own box and self-marked ✓ / ✗ against the
  *                      revealed character (shown separately beside the box).
- *   Bunpou Check     — translate the English sentence into Japanese: type the
+ *   Bunpou Check    , translate the English sentence into Japanese: type the
  *                      WHOLE sentence (structure, particles, everything) into
  *                      one box; each sentence is worth 3 marks like the real
  *                      test, awarded proportionally to the kana spelling that
@@ -151,7 +151,7 @@ function bindKana(el, kata = false) {
   });
 }
 
-/** longest-common-subsequence length — drives partial marks on translations. */
+/** longest-common-subsequence length, drives partial marks on translations. */
 function lcsLen(a, b) {
   const n = a.length, m = b.length;
   let prev = new Array(m + 1).fill(0);
@@ -169,7 +169,7 @@ function lcsLen(a, b) {
 /**
  * Render the unit's mock test as a full-page takeover.
  * @param {object} u - the unit object
- * @param {{onExit: () => void, onDone?: (score:number,total:number)=>void}} opts
+ * @param {{onExit?: () => void, onDone?: (score:number,total:number)=>void}} [opts]
  */
 export function renderUnitMockTest(u, opts = {}) {
   const main = document.getElementById('main');
@@ -180,7 +180,7 @@ export function renderUnitMockTest(u, opts = {}) {
   if (!parts.length) {
     main.innerHTML = `
       <button class="btn qz-exit-btn" id="umt-exit"><ion-icon name="arrow-back-outline"></ion-icon> ← ${u.title}</button>
-      <div class="sec-title" style="margin-top:16px">${u.title} — Mock Test</div>
+      <div class="sec-title" style="margin-top:16px">${u.title}, Mock Test</div>
       <p style="color:var(--ink2)">This unit has no vocabulary yet for a mock test.</p>`;
     document.getElementById('umt-exit').onclick = () => opts.onExit?.();
     return;
@@ -188,8 +188,8 @@ export function renderUnitMockTest(u, opts = {}) {
 
   main.innerHTML = `
     <button class="btn qz-exit-btn" id="umt-exit"><ion-icon name="arrow-back-outline"></ion-icon> ← ${u.title}</button>
-    <div class="sec-title" style="margin-top:16px">${u.title} — Mock Test</div>
-    <div class="sec-sub">Type each word's kana and draw its kanji where one is expected — one point per box. Then translate each Bunpou Check sentence in full, 3 marks each like the real test. Self-checked — no pressure.</div>
+    <div class="sec-title" style="margin-top:16px">${u.title}, Mock Test</div>
+    <div class="sec-sub">Type each word's kana and draw its kanji where one is expected, one point per box. Then translate each Bunpou Check sentence in full, 3 marks each like the real test. Self-checked, no pressure.</div>
 
     <div class="umt-part-tabs" id="umt-part-tabs"></div>
     <div id="umt-part"></div>
@@ -221,7 +221,7 @@ export function renderUnitMockTest(u, opts = {}) {
 
     partEl.innerHTML = `
       <div class="umt-part-head">
-        <span class="umt-part-name">${esc(p.name)} — words &amp; kanji</span>
+        <span class="umt-part-name">${esc(p.name)}, words &amp; kanji</span>
         <span class="umt-part-count">${wordPoints} points · ${bunpouCount} Bunpou Check sentence${bunpouCount === 1 ? '' : 's'} (3 marks each)</span>
       </div>
       <div class="card umt-table-card">
@@ -235,7 +235,7 @@ export function renderUnitMockTest(u, opts = {}) {
         </div>
       </div>
       ${p.bunpou.length ? `
-        <div class="kg-label" style="margin:26px 0 8px">Bunpou Check — translate the whole sentence</div>
+        <div class="kg-label" style="margin:26px 0 8px">Bunpou Check, translate the whole sentence</div>
         <div id="umt-bunpou"></div>` : ''}
       <div id="umt-bunpou-score" class="umt-score" style="margin-top:12px"></div>`;
 
@@ -315,7 +315,7 @@ export function renderUnitMockTest(u, opts = {}) {
         card.innerHTML = `
           <div class="umt-trans-q"><span class="umt-bunpou-tag">3 marks</span> ${bi + 1}. ${esc(item.en)}</div>
           <textarea class="umt-trans-input ubp-trans" rows="2"
-            placeholder="Translate the whole sentence — romaji turns into kana; include every particle…"></textarea>
+            placeholder="Translate the whole sentence, romaji turns into kana; include every particle…"></textarea>
           <div class="btnrow" style="margin-top:8px;justify-content:flex-start">
             <button class="btn" data-role="reveal">Show answer</button>
             <span class="umt-score" data-role="marks"></span>
@@ -331,7 +331,7 @@ export function renderUnitMockTest(u, opts = {}) {
           const ans = card.querySelector('[data-role="answer"]');
           const open = ans.style.display !== 'none';
           ans.style.display = open ? 'none' : 'block';
-          ev.currentTarget.textContent = open ? 'Show answer' : 'Hide answer';
+          /** @type {Element} */ (ev.currentTarget).textContent = open ? 'Show answer' : 'Hide answer';
         };
       });
 
@@ -376,12 +376,12 @@ export function renderUnitMockTest(u, opts = {}) {
           <span class="umt-verdict" data-w="${wi}" data-c="${ci}"></span>
         </div>`);
     });
-    return parts.length ? parts.join('') : '<span class="umt-na">—</span>';
+    return parts.length ? parts.join('') : '<span class="umt-na">-</span>';
   }
 
   function kanjiColHtml(w, wi) {
     const kanjiCells = w.cells.filter(c => cellKind(c) === 'kanji');
-    if (!kanjiCells.length) return '<span class="umt-na">—</span>';
+    if (!kanjiCells.length) return '<span class="umt-na">-</span>';
     return kanjiCells.map(c => {
       const ci = w.cells.indexOf(c);
       return `
@@ -431,7 +431,7 @@ export function renderUnitMockTest(u, opts = {}) {
       cellRecs.push(recs);
     });
 
-    // bunpou — whole-sentence translation, 3 marks each
+    // bunpou, whole-sentence translation, 3 marks each
     const bunpouRecs = [];
     const marksList = [];
     const cards = partEl.querySelectorAll('.umt-bunpou-card');

@@ -48,7 +48,7 @@
   {
    "t": "Potential form (可能形)",
    "p": "〜れる・〜られる",
-   "e": "Expresses ability — 'can do'. う-verbs: 話す→話せる. る-verbs: 食べる→食べられる. する→できる, 来る→来られる. The object particle を is often replaced with が.",
+   "e": "Expresses ability, 'can do'. う-verbs: 話す→話せる. る-verbs: 食べる→食べられる. する→できる, 来る→来られる. The object particle を is often replaced with が.",
    "x": [
     [
      "漢字が少し読めます。",
@@ -138,7 +138,7 @@
   {
    "t": "〜てある",
    "p": "て-form (transitive) + ある",
-   "e": "Describes a resultant state that someone deliberately set up — implies a purpose behind the state, unlike 〜ている.",
+   "e": "Describes a resultant state that someone deliberately set up, implies a purpose behind the state, unlike 〜ている.",
    "x": [
     [
      "壁に絵が飾ってあります。",
@@ -348,7 +348,7 @@
   {
    "t": "〜ようにする / 〜ようになる",
    "p": "plain form + ようにする／ようになる",
-   "e": "ようにする: to make an effort to do something habitually. ようになる: a change has occurred — now something is/isn't the case.",
+   "e": "ようにする: to make an effort to do something habitually. ようになる: a change has occurred, now something is/isn't the case.",
    "x": [
     [
      "毎日野菜を食べるようにしています。",
@@ -408,7 +408,7 @@
   {
    "t": "Conditional 〜なら",
    "p": "plain form + なら",
-   "e": "Conditional based on a topic or premise already mentioned — 'if that's the case, then...'. Often gives advice.",
+   "e": "Conditional based on a topic or premise already mentioned, 'if that's the case, then...'. Often gives advice.",
    "x": [
     [
      "京都に行くなら、清水寺がおすすめです。",
@@ -423,7 +423,7 @@
   {
    "t": "〜のに",
    "p": "plain form + のに",
-   "e": "'Even though...' — expresses surprise, dissatisfaction, or contrast between expectation and reality.",
+   "e": "'Even though...', expresses surprise, dissatisfaction, or contrast between expectation and reality.",
    "x": [
     [
      "一生懸命勉強したのに、テストに落ちました。",
@@ -453,7 +453,7 @@
   {
    "t": "〜だけでなく〜も",
    "p": "〜だけでなく〜も",
-   "e": "'Not only X but also Y' — adds emphasis beyond a single item.",
+   "e": "'Not only X but also Y', adds emphasis beyond a single item.",
    "x": [
     [
      "彼は英語だけでなく、フランス語も話せます。",
@@ -468,7 +468,7 @@
   {
    "t": "〜として",
    "p": "noun + として",
-   "e": "'As...' — indicates a role, capacity, or qualification.",
+   "e": "'As...', indicates a role, capacity, or qualification.",
    "x": [
     [
      "彼は先生として働いています。",
@@ -483,7 +483,7 @@
   {
    "t": "〜について",
    "p": "noun + について",
-   "e": "'About, regarding' — introduces the topic being discussed.",
+   "e": "'About, regarding', introduces the topic being discussed.",
    "x": [
     [
      "日本の歴史について勉強しています。",
@@ -498,7 +498,7 @@
   {
    "t": "〜によって",
    "p": "noun + によって",
-   "e": "'By, due to, according to' — expresses cause, means, or a varying factor.",
+   "e": "'By, due to, according to', expresses cause, means, or a varying factor.",
    "x": [
     [
      "この橋は台風によって壊れました。",
@@ -513,7 +513,7 @@
   {
    "t": "〜場合は",
    "p": "plain form + 場合は",
-   "e": "'In the case that...' — sets up a specific hypothetical situation, often for instructions or rules.",
+   "e": "'In the case that...', sets up a specific hypothetical situation, often for instructions or rules.",
    "x": [
     [
      "雨の場合は、体育館で行います。",
@@ -573,7 +573,7 @@
   {
    "t": "〜なくてもいい",
    "p": "ない-form (drop い) + くてもいい",
-   "e": "'You don't have to...' — the opposite of 〜なければならない.",
+   "e": "'You don't have to...', the opposite of 〜なければならない.",
    "x": [
     [
      "今日は残業しなくてもいいです。",

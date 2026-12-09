@@ -15,7 +15,7 @@ export function listeningQs4(n) {
     const options = shuffle([correct, ...distractors]);
     return {
       q: HAS_TTS
-        ? '<ion-icon name="volume-high-outline"></ion-icon> Listen carefully — what does it mean?'
+        ? '<ion-icon name="volume-high-outline"></ion-icon> Listen carefully, what does it mean?'
         : `${w[0]}（${w[1]}）`,
       speak: w[0],
       options,
@@ -24,7 +24,7 @@ export function listeningQs4(n) {
   });
 }
 
-/** Scripted dialogue questions — speak full script then ask */
+/** Scripted dialogue questions, speak full script then ask */
 function scriptQs() {
   return LISTENING_SCRIPTS.flatMap(s =>
     s.qs.map(q => ({
@@ -51,7 +51,7 @@ export function renderListening4() {
     <div class="sec-sub">${
       HAS_TTS
         ? `Word quizzes from vocabulary plus ${LISTENING_SCRIPTS.length} scripted dialogues (${scriptCount} questions). Use speakers or headphones.`
-        : 'Your browser has no speech synthesis — text fallback is shown.'
+        : 'Your browser has no speech synthesis, text fallback is shown.'
     }</div>
     <div class="btnrow" style="justify-content:flex-start;flex-wrap:wrap">
       <button class="btn primary" id="lq-btn"><ion-icon name="headset-outline"></ion-icon> Word quiz · 20</button>

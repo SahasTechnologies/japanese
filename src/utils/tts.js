@@ -5,7 +5,7 @@
  * (CloudFront). Everything else: on-demand Murf voice via same-origin
  * /api/tts (Cloudflare Pages Function in production, Vite middleware locally),
  * with Web Speech API as a fallback. We do not bake hundreds of generated
- * clips into the repo — that would bloat git, slow every build, and depend
+ * clips into the repo, that would bloat git, slow every build, and depend
  * on an unofficial demo endpoint at generate-time.
  */
 
@@ -20,11 +20,11 @@ function stop() {
       currentAudio.pause();
       currentAudio.removeAttribute('src');
       currentAudio.load();
-    } catch (_) { /* ignore */ }
+    } catch { /* ignore */ }
     currentAudio = null;
   }
   if (typeof speechSynthesis !== 'undefined') {
-    try { speechSynthesis.cancel(); } catch (_) {}
+    try { speechSynthesis.cancel(); } catch {}
   }
 }
 
@@ -40,7 +40,7 @@ function speakBrowser(text, rate, opts = {}) {
     if (opts.onstart) utt.onstart = () => opts.onstart();
     if (opts.onerror) utt.onerror = () => opts.onerror();
     speechSynthesis.speak(utt);
-  } catch (_) { opts.onerror?.(); }
+  } catch { opts.onerror?.(); }
 }
 
 function playUrl(url, rate, fallbackText, opts = {}) {
@@ -67,7 +67,7 @@ function playUrl(url, rate, fallbackText, opts = {}) {
 export const HAS_TTS = true;
 
 /* Very short kana/kanji (single kana, single kanji, 2-char words) sound
-   glitchy through the Murf proxy sometimes — the built-in browser voice
+   glitchy through the Murf proxy sometimes, the built-in browser voice
    handles those instantly and reliably. */
 const SHORT_TEXT_RE = /^[\u3040-\u30ff\u4e00-\u9faf]+$/;
 function isVeryShort(text) {
@@ -105,7 +105,8 @@ export function speak(text, rate = 1, opts = {}) {
  * fetch can take a moment). The spinner only appears if audio hasn't started
  * within ~200ms, so fast responses don't flash.
  * @param {string} text
- * @param {HTMLElement} [btn] - button/element that triggered the speech
+ * @param {Element} [btn] - button/element that triggered the speech (only
+ *   classList is used, so any element will do)
  * @param {number} [rate=1]
  */
 export function speakWithBtn(text, btn, rate = 1) {

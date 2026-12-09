@@ -101,7 +101,7 @@ export function renderKana() {
     practiceMount.innerHTML = `
       <div class="kana-practice-card card">
         <div class="kana-practice-head">
-          <span class="kana-practice-title"><b>${ch}</b> <span class="mono">${r}</span> — writing practice</span>
+          <span class="kana-practice-title"><b>${ch}</b> <span class="mono">${r}</span>, writing practice</span>
           <button class="btn icon-btn" id="kana-practice-close" aria-label="Close practice"><ion-icon name="close-outline"></ion-icon></button>
         </div>
         <div id="kana-practice-mount"></div>
@@ -113,7 +113,7 @@ export function renderKana() {
     mountKanjiPractice(document.getElementById('kana-practice-mount'), ch, {
       mode: 'trace',
       label: r,
-      sub: `${kanaSet === 'hira' ? 'hiragana' : 'katakana'} — ${r}`,
+      sub: `${kanaSet === 'hira' ? 'hiragana' : 'katakana'}, ${r}`,
     });
     practiceMount.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     // highlight the active cell
@@ -140,7 +140,7 @@ export function renderKana() {
   if (hSrsBtn) {
     hSrsBtn.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${hSc.due + hSc.fresh}</b>`;
     hSrsBtn.onclick = () => mountSrsReview({
-      title: 'Kana — spaced repetition',
+      title: 'Kana, spaced repetition',
       cards: kanaSrsCards,
       queue: srsQueue(hSrsIds),
       onExit: renderKana,

@@ -21,11 +21,11 @@ export function renderGrammar() {
 
   main.innerHTML = `
     <div class="sec-title">Grammar</div>
-    <div class="sec-sub">${GRAMMAR.length} core N5 patterns — read the cards, then drill particles</div>
+    <div class="sec-sub">${GRAMMAR.length} core N5 patterns, read the cards, then drill particles</div>
     <div class="btnrow" style="justify-content:flex-start;margin-bottom:16px">
       <button class="btn primary" id="gq-btn">Particle &amp; form drill</button>
       <button class="btn" id="gsrs-btn"><ion-icon name="layers-outline"></ion-icon> SRS review</button>
-      <button class="btn" id="gsb-btn"><ion-icon name="puzzle-outline"></ion-icon> Sentence builder</button>
+      <button class="btn" id="gsb-btn"><ion-icon name="extension-puzzle-outline"></ion-icon> Sentence builder</button>
     </div>
     <div class="glist" id="gl"></div>`;
 
@@ -84,7 +84,7 @@ export function renderGrammar() {
   if (gSrsBtn) {
     gSrsBtn.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${gSc.due + gSc.fresh}</b>`;
     gSrsBtn.onclick = () => mountSrsReview({
-      title: 'Grammar — spaced repetition',
+      title: 'Grammar, spaced repetition',
       cards: gSrsCards,
       queue: srsQueue(gSrsIds),
       onExit: renderGrammar,

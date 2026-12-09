@@ -1,5 +1,5 @@
 /**
- * Practice — the merged per-unit drill that replaces the old separate
+ * Practice, the merged per-unit drill that replaces the old separate
  * "Writing practice" and "Sentence builder" widgets on Coursework pages.
  *
  *   setup screen  → pick lesson length + which question types are on
@@ -8,8 +8,8 @@
  *                   "Redo the wrong ones" keeps at them until you get them right
  *
  * Question types:
- *   mc    multiple choice — meaning (both directions) + kanji readings
- *   sb    sentence building — drag/place the word tokens into the box
+ *   mc    multiple choice, meaning (both directions) + kanji readings
+ *   sb    sentence building, drag/place the word tokens into the box
  *   write type the answer (rōmaji converts to kana live; kanji accepted)
  *   draw  kanji drawing in a freehand box (self-checked)
  *   trans Japanese → English translation (self-checked, reveal available)
@@ -232,7 +232,7 @@ function makePlan(decks, enabled, n) {
 
 const KIND_META = {
   mc: { icon: 'help-circle-outline', name: 'Multiple choice' },
-  sb: { icon: 'puzzle-outline', name: 'Sentence building' },
+  sb: { icon: 'extension-puzzle-outline', name: 'Sentence building' },
   write: { icon: 'create-outline', name: 'Type the word' },
   draw: { icon: 'brush-outline', name: 'Kanji drawing' },
   trans: { icon: 'swap-horizontal-outline', name: 'Translation' },
@@ -266,8 +266,8 @@ export function openUnitPractice(u, opts = {}) {
 
   main.innerHTML = `
     <button class="btn qz-exit-btn" id="pr-exit"><ion-icon name="arrow-back-outline"></ion-icon> ${esc(u.title)}</button>
-    <div class="sec-title" style="margin-top:16px">Practice — ${esc(u.title)}</div>
-    <div class="sec-sub">A mixed lesson: multiple choice, kanji drawing, sentence building, typing and translation built from this unit's own words and sentences — with a bank of hundreds so it stays fresh.</div>
+    <div class="sec-title" style="margin-top:16px">Practice, ${esc(u.title)}</div>
+    <div class="sec-sub">A mixed lesson: multiple choice, kanji drawing, sentence building, typing and translation built from this unit's own words and sentences, with a bank of hundreds so it stays fresh.</div>
 
     <div class="card pr-setup" style="max-width:660px">
       <div class="vc-row" style="margin-bottom:16px">
@@ -300,7 +300,7 @@ export function openUnitPractice(u, opts = {}) {
   const typesEl = document.getElementById('pr-types');
   const TYPES = [
     { id: 'mc', icon: 'help-circle-outline', name: 'Multiple choice', desc: 'Meanings & kanji readings' },
-    { id: 'sb', icon: 'puzzle-outline', name: 'Sentence building', desc: 'Drag the words into the box' },
+    { id: 'sb', icon: 'extension-puzzle-outline', name: 'Sentence building', desc: 'Drag the words into the box' },
     { id: 'write', icon: 'create-outline', name: 'Type the word', desc: 'Romaji → kana as you type' },
     { id: 'draw', icon: 'brush-outline', name: 'Kanji drawing', desc: 'Draw each kanji, self-check' },
     { id: 'trans', icon: 'swap-horizontal-outline', name: 'Translate to English', desc: 'Read Japanese, write the meaning' },
@@ -314,7 +314,7 @@ export function openUnitPractice(u, opts = {}) {
       <span class="pr-type-txt"><b>${t.name}</b><small>${t.desc}</small></span>
       <span class="pr-type-count mono">${counts[t.id]}</span>`;
     lab.querySelector('input').onchange = e => {
-      enabled[t.id] = e.target.checked;
+      enabled[t.id] = /** @type {HTMLInputElement} */ (e.target).checked;
       emptyMsg.style.display = Object.values(enabled).some(Boolean) ? 'none' : 'block';
     };
     typesEl.appendChild(lab);
@@ -365,9 +365,9 @@ function runLesson(u, cfg, api, starter = null) {
   const exitBtn = document.getElementById('pr-x');
   exitBtn.onclick = () => { if (api.back) api.back(); };
 
-  function showQ(i, mistakes, retryOf) {
+  function showQ(i, mistakes) {
     const stage = document.getElementById('pr-stage');
-    if (i >= plan.length) { finish(mistakes, retryOf); return; }
+    if (i >= plan.length) { finish(mistakes); return; }
     const item = plan[i];
     const total = plan.length;
     let answered = false;
@@ -399,7 +399,7 @@ function runLesson(u, cfg, api, starter = null) {
       const next = document.createElement('button');
       next.className = 'btn primary';
       next.innerHTML = '<ion-icon name="arrow-forward-outline"></ion-icon> Next';
-      next.onclick = () => showQ(i + 1, mistakes, retryOf);
+      next.onclick = () => showQ(i + 1, mistakes);
       actions.appendChild(next);
     };
 
@@ -482,7 +482,7 @@ function runLesson(u, cfg, api, starter = null) {
       const kata = /[\u30a0-\u30ff]/.test(reading);
       body.innerHTML = `
         <div class="pr-q"><span class="big">${esc(String(meaning).split('／')[0])}</span>
-          <div class="pr-q-sub">Type the Japanese word — rōmaji converts to ${kata ? 'katakana' : 'hiragana'} as you go.</div>
+          <div class="pr-q-sub">Type the Japanese word, rōmaji converts to ${kata ? 'katakana' : 'hiragana'} as you go.</div>
         </div>
         <div class="wp-input-wrap">
           <input type="text" id="pr-write-input" class="wp-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type here…" />
@@ -491,8 +491,8 @@ function runLesson(u, cfg, api, starter = null) {
         <div class="btnrow" style="margin-top:12px;justify-content:flex-start">
           <button type="button" class="btn primary" id="pr-write-check">Check</button>
         </div>`;
-      const input = document.getElementById('pr-write-input');
-      document.getElementById('pr-write-speak').onclick = e => speakWithBtn(expr, e.currentTarget);
+      const input = /** @type {HTMLInputElement} */ (document.getElementById('pr-write-input'));
+      document.getElementById('pr-write-speak').onclick = e => speakWithBtn(expr, /** @type {Element} */ (e.currentTarget));
       if (kata) wanakana.bind(input, { IMEMode: 'toKatakana' });
       else wanakana.bind(input, { IMEMode: true });
       input.focus();
@@ -528,7 +528,7 @@ function runLesson(u, cfg, api, starter = null) {
         </div>`;
       const slot = document.getElementById('pr-answer');
       const tray = document.getElementById('pr-tray');
-      document.getElementById('pr-sb-speak').onclick = e => speakWithBtn(b.jp || b.kanaLine, e.currentTarget);
+      document.getElementById('pr-sb-speak').onclick = e => speakWithBtn(b.jp || b.kanaLine, /** @type {Element} */ (e.currentTarget));
 
       const left = b.tokens.slice();
       const built = [];
@@ -640,9 +640,9 @@ function runLesson(u, cfg, api, starter = null) {
       revealBtn.onclick = () => {
         if (answered) return;
         revealBtn.disabled = true;
-        fb.innerHTML = `The kanji is <span class="pr-ans-inline" style="font-size:34px">${it.glyph}</span> — did you get it?`;
+        fb.innerHTML = `The kanji is <span class="pr-ans-inline" style="font-size:34px">${it.glyph}</span>, did you get it?`;
         fb.className = '';
-        gradeSelf(`Nice — ${it.glyph} drawn from memory!`);
+        gradeSelf(`Nice, ${it.glyph} drawn from memory!`);
       };
       actions.appendChild(revealBtn);
     }
@@ -661,15 +661,15 @@ function runLesson(u, cfg, api, starter = null) {
       revealBtn.onclick = () => {
         if (answered) return;
         revealBtn.disabled = true;
-        fb.innerHTML = `<ion-icon name="close-circle"></ion-icon> ${esc(s.en)} — did you get it?`;
+        fb.innerHTML = `<ion-icon name="close-circle"></ion-icon> ${esc(s.en)}, did you get it?`;
         fb.className = '';
-        gradeSelf('Nice — you translated it!');
+        gradeSelf('Nice, you translated it!');
       };
       actions.appendChild(revealBtn);
     }
   }
 
-  function finish(mistakes, retryOf) {
+  function finish(mistakes) {
     const stage = document.getElementById('pr-stage');
     const total = stats.done || plan.length;
     const pct = Math.round((stats.correct / Math.max(1, total)) * 100);
@@ -682,13 +682,13 @@ function runLesson(u, cfg, api, starter = null) {
       let id = null;
       if (q.w) id = `cv:${u.id}:${q.w[0]}`;
       else if (q.kind === 'draw' && q.glyph) id = `cv:${u.id}:${q.glyph}`;
-      if (id) { try { srsRate(id, 'again'); } catch (_) {} }
+      if (id) { try { srsRate(id, 'again'); } catch {} }
     });
 
     const wrongHtml = mistakes.length ? `
       <div class="pr-review">
         <div class="pr-review-title"><ion-icon name="alert-circle-outline"></ion-icon> You got ${mistakes.length} wrong this lesson</div>
-        ${mistakes.map((q, i) => {
+        ${mistakes.map((q) => {
           let label, ans;
           if (q.kind === 'mc') { label = q.q; ans = q.options[q.a]; }
           else if (q.kind === 'sb') { label = esc(q.item.en); ans = q.item.kanaLine ? esc(q.item.kanaLine) : furigana(q.item.jp); }
@@ -705,7 +705,7 @@ function runLesson(u, cfg, api, starter = null) {
       <div class="qz-end">
         <div class="qz-big"><b>${stats.correct}</b> / ${total}</div>
         <div class="qz-pct">${pct}%</div>
-        <div class="qz-msg">${pct === 100 ? 'Perfect — 全部正解！' : pct >= 80 ? 'Excellent — almost there!' : 'Keep going — review the ones below.'}</div>
+        <div class="qz-msg">${pct === 100 ? 'Perfect, 全部正解！' : pct >= 80 ? 'Excellent, almost there!' : 'Keep going, review the ones below.'}</div>
         ${wrongHtml}
         <div class="btnrow" style="justify-content:center">
           ${mistakes.length ? `<button type="button" class="btn red" id="pr-redo"><ion-icon name="refresh-outline"></ion-icon> Redo the ${mistakes.length} wrong</button>` : ''}
@@ -721,5 +721,5 @@ function runLesson(u, cfg, api, starter = null) {
     document.getElementById('pr-back').onclick = () => { if (api.back) api.back(); };
   }
 
-  showQ(0, [], false);
+  showQ(0, []);
 }

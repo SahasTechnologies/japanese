@@ -1,5 +1,10 @@
 import grammar from '../data/grammar-n4.json' with { type: 'json' };
-const { GRAMMAR, PARTICLE_QUIZ } = grammar;
+const { GRAMMAR } = grammar;
+// grammar-n4.json carries no PARTICLE_QUIZ yet, so the drill button is
+// disabled below rather than opening an empty quiz.
+const PARTICLE_QUIZ = /** @type {import('../types/data').QuestionRow[]} */ (
+  'PARTICLE_QUIZ' in grammar ? grammar.PARTICLE_QUIZ : []
+);
 import { runFullQuiz } from '../utils/fullQuiz.js';
 import { shuffle } from '../utils/helpers.js';
 import { speakWithBtn } from '../utils/tts.js';
@@ -21,11 +26,11 @@ export function renderGrammar4() {
 
   main.innerHTML = `
     <div class="sec-title">Grammar</div>
-    <div class="sec-sub">${GRAMMAR.length} core N4 patterns — read the cards, then drill particles</div>
+    <div class="sec-sub">${GRAMMAR.length} core N4 patterns, read the cards, then drill particles</div>
     <div class="btnrow" style="justify-content:flex-start;margin-bottom:16px">
       <button class="btn primary" id="gq-btn">Particle &amp; form drill</button>
       <button class="btn" id="gsrs-btn"><ion-icon name="layers-outline"></ion-icon> SRS review</button>
-      <button class="btn" id="gsb-btn"><ion-icon name="puzzle-outline"></ion-icon> Sentence builder</button>
+      <button class="btn" id="gsb-btn"><ion-icon name="extension-puzzle-outline"></ion-icon> Sentence builder</button>
     </div>
     <div class="glist" id="gl"></div>`;
 
@@ -84,7 +89,7 @@ export function renderGrammar4() {
   if (gSrsBtn) {
     gSrsBtn.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${gSc.due + gSc.fresh}</b>`;
     gSrsBtn.onclick = () => mountSrsReview({
-      title: 'Grammar — spaced repetition',
+      title: 'Grammar, spaced repetition',
       cards: gSrsCards,
       queue: srsQueue(gSrsIds),
       onExit: renderGrammar4,
@@ -104,7 +109,12 @@ export function renderGrammar4() {
     area.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   };
 
-  document.getElementById('gq-btn').onclick = () =>
+  const gqBtn = document.getElementById('gq-btn');
+  if (!PARTICLE_QUIZ.length) {
+    gqBtn.disabled = true;
+    gqBtn.title = 'No N4 particle questions in the data yet, use the N4 pattern cards above.';
+  }
+  gqBtn.onclick = () =>
     runFullQuiz(grammarQs4(), {
       onDone: (s, t) => updateBest('grammar4', s, t),
       onExit: renderGrammar4,

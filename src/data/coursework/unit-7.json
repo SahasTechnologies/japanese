@@ -1,0 +1,798 @@
+{
+  "id": 7,
+  "title": "Unit 7",
+  "subtitle": "どんな人 · Describing people: appearance, personality & clothing",
+  "kanji": [
+    {
+      "glyph": "手",
+      "sentences": [
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "en": "letter"
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "en": "bad at / not skilled"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "en": "good at / skilled"
+        },
+        {
+          "kanji": "手を 洗って ください。",
+          "kana": "てを あらって ください。",
+          "en": "Please wash your hands."
+        },
+        {
+          "kanji": "友達に 手紙を 書きます。",
+          "kana": "ともだちに てがみを かきます。",
+          "en": "I write letters to my friends."
+        }
+      ]
+    },
+    {
+      "glyph": "目",
+      "sentences": [
+        {
+          "kanji": "目の 前",
+          "kana": "めの まえ",
+          "en": "right in front of your eyes"
+        },
+        {
+          "kanji": "目が 大きいです。",
+          "kana": "めが おおきいです。",
+          "en": "His/her eyes are big."
+        },
+        {
+          "kanji": "一時間目",
+          "kana": "いちじかんめ",
+          "en": "period 1"
+        },
+        {
+          "kanji": "目が 痛いです。",
+          "kana": "めが いたいです。",
+          "en": "My eyes hurt."
+        },
+        {
+          "kanji": "猫の 目は 綺麗です。",
+          "kana": "ねこの めは きれいです。",
+          "en": "Cats' eyes are beautiful."
+        }
+      ]
+    },
+    {
+      "glyph": "耳",
+      "sentences": [
+        {
+          "kanji": "耳が 小さいです。",
+          "kana": "みみが ちいさいです。",
+          "en": "His/her ears are small."
+        },
+        {
+          "kanji": "音楽を 耳で 聞きます。",
+          "kana": "おんがくを みみで ききます。",
+          "en": "I listen to music with my ears."
+        },
+        {
+          "kanji": "耳が かゆいです。",
+          "kana": "みみが かゆいです。",
+          "en": "My ear itches."
+        }
+      ]
+    },
+    {
+      "glyph": "口",
+      "sentences": [
+        {
+          "kanji": "口の 中",
+          "kana": "くちの なか",
+          "en": "inside the mouth"
+        },
+        {
+          "kanji": "口が 大きいです。",
+          "kana": "くちが おおきいです。",
+          "en": "His/her mouth is big."
+        },
+        {
+          "kanji": "口を 開けて ください。",
+          "kana": "くちを あけて ください。",
+          "en": "Please open your mouth."
+        },
+        {
+          "kanji": "お口に 合いますように。",
+          "kana": "おくちに あいますように。",
+          "en": "I hope it suits your taste."
+        }
+      ]
+    },
+    {
+      "glyph": "大",
+      "sentences": [
+        {
+          "kanji": "大きい",
+          "kana": "おおきい",
+          "en": "big/large"
+        },
+        {
+          "kanji": "大すき",
+          "kana": "だいすき",
+          "en": "(I) love"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "en": "university"
+        },
+        {
+          "kanji": "この 町は 大きいです。",
+          "kana": "この まちは おおきいです。",
+          "en": "This town is big."
+        },
+        {
+          "kanji": "大学で 日本語を 勉強して います。",
+          "kana": "だいがくで にほんごを べんきょうして います。",
+          "en": "I study Japanese at university."
+        }
+      ]
+    },
+    {
+      "glyph": "小",
+      "sentences": [
+        {
+          "kanji": "小さい いす",
+          "kana": "ちいさい いす",
+          "en": "small chair"
+        },
+        {
+          "kanji": "小学校",
+          "kana": "しょうがっこう",
+          "en": "primary school"
+        },
+        {
+          "kanji": "小さい 店が 好きです。",
+          "kana": "ちいさい みせが すきです。",
+          "en": "I like small shops."
+        },
+        {
+          "kanji": "声が 小さいです。",
+          "kana": "こえが ちいさいです。",
+          "en": "Your voice is quiet."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [],
+  "vocabSections": [
+    {
+      "title": "Body",
+      "words": [
+        [
+          "からだ",
+          "からだ",
+          "body"
+        ],
+        [
+          "あし",
+          "あし",
+          "legs/feet"
+        ],
+        [
+          "あたま",
+          "あたま",
+          "head"
+        ],
+        [
+          "うで",
+          "うで",
+          "arms"
+        ],
+        [
+          "おしり",
+          "おしり",
+          "bottom"
+        ],
+        [
+          "おなか",
+          "おなか",
+          "stomach"
+        ],
+        [
+          "かみ（のけ）",
+          "かみ（のけ）",
+          "hair"
+        ],
+        [
+          "手",
+          "て",
+          "hands"
+        ],
+        [
+          "ゆび",
+          "ゆび",
+          "fingers"
+        ]
+      ]
+    },
+    {
+      "title": "Face",
+      "words": [
+        [
+          "かお",
+          "かお",
+          "face"
+        ],
+        [
+          "口",
+          "くち",
+          "mouth"
+        ],
+        [
+          "はな",
+          "はな",
+          "nose"
+        ],
+        [
+          "耳",
+          "みみ",
+          "ears"
+        ],
+        [
+          "目",
+          "め",
+          "eyes"
+        ]
+      ]
+    },
+    {
+      "title": "Physical appearance",
+      "words": [
+        [
+          "ながい",
+          "ながい",
+          "long"
+        ],
+        [
+          "みじかい",
+          "みじかい",
+          "short (length)"
+        ],
+        [
+          "ふとい",
+          "ふとい",
+          "fat/thick"
+        ],
+        [
+          "ほそい",
+          "ほそい",
+          "skinny/thin"
+        ],
+        [
+          "ふとって います",
+          "ふとって います",
+          "fat"
+        ],
+        [
+          "やせて います",
+          "やせて います",
+          "skinny/thin"
+        ],
+        [
+          "ハンサム（な）",
+          "ハンサム（な）",
+          "handsome"
+        ],
+        [
+          "かっこいい",
+          "かっこいい",
+          "attractive/trendy/cool"
+        ],
+        [
+          "せが 高い",
+          "せが たかい",
+          "tall"
+        ],
+        [
+          "せが ひくい",
+          "せが ひくい",
+          "short (height)"
+        ]
+      ]
+    },
+    {
+      "title": "Personality",
+      "words": [
+        [
+          "せいかく",
+          "せいかく",
+          "personality"
+        ],
+        [
+          "きびしい",
+          "きびしい",
+          "strict"
+        ],
+        [
+          "やさしい",
+          "やさしい",
+          "kind/gentle"
+        ],
+        [
+          "あかるい",
+          "あかるい",
+          "bright"
+        ],
+        [
+          "こわい",
+          "こわい",
+          "scary"
+        ],
+        [
+          "あたまが いい",
+          "あたまが いい",
+          "intelligent"
+        ],
+        [
+          "せいかくが いい",
+          "せいかくが いい",
+          "nice-natured"
+        ],
+        [
+          "げんき（な）",
+          "げんき（な）",
+          "lively/energetic"
+        ],
+        [
+          "わがまま（な）",
+          "わがまま（な）",
+          "spoilt/selfish"
+        ],
+        [
+          "のんき（な）",
+          "のんき（な）",
+          "easygoing"
+        ],
+        [
+          "へん（な）",
+          "へん（な）",
+          "strange"
+        ],
+        [
+          "まじめ（な）",
+          "まじめ（な）",
+          "serious"
+        ],
+        [
+          "しずか（な）",
+          "しずか（な）",
+          "quiet"
+        ]
+      ]
+    },
+    {
+      "title": "Colours, い type",
+      "words": [
+        [
+          "あかい",
+          "あかい",
+          "red"
+        ],
+        [
+          "あおい",
+          "あおい",
+          "blue"
+        ],
+        [
+          "くろい",
+          "くろい",
+          "black"
+        ],
+        [
+          "しろい",
+          "しろい",
+          "white"
+        ],
+        [
+          "きいろい",
+          "きいろい",
+          "yellow"
+        ],
+        [
+          "ちゃいろい",
+          "ちゃいろい",
+          "brown"
+        ]
+      ]
+    },
+    {
+      "title": "Colours, の type",
+      "words": [
+        [
+          "みどりの",
+          "みどりの",
+          "green"
+        ],
+        [
+          "はいいろの",
+          "はいいろの",
+          "grey"
+        ],
+        [
+          "むらさきの",
+          "むらさきの",
+          "purple"
+        ],
+        [
+          "ピンクの",
+          "ピンクの",
+          "pink"
+        ],
+        [
+          "オレンジの",
+          "オレンジの",
+          "orange"
+        ],
+        [
+          "きいろの",
+          "きいろの",
+          "yellow"
+        ],
+        [
+          "ちゃいろの",
+          "ちゃいろの",
+          "brown"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "れんしゅう 1a, Describing someone's physical appearance",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "せんせいは どんな 人ですか。",
+          "en": "What is your teacher like?",
+          "bold": [
+            "どんな"
+          ]
+        },
+        "a": {
+          "jp": "せんせいは かみが みじかいです。",
+          "en": "My teacher has short hair."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "どんな",
+            "人ですか。"
+          ],
+          [
+            "A",
+            "Person は body part が",
+            "description です。"
+          ]
+        ]
+      },
+      "practice": {
+        "title": "Practice, describe each person",
+        "note": "Person は body part が description です。",
+        "items": [
+          {
+            "prompt": "みき、かみ、ちゃいろ",
+            "answer": "みきさんは かみが ちゃいろいです。",
+            "en": "Miki has brown hair."
+          },
+          {
+            "prompt": "みき、め、くろい",
+            "answer": "みきさんは めが くろいです。",
+            "en": "Miki has black eyes."
+          },
+          {
+            "prompt": "みき、口、大きい",
+            "answer": "みきさんは 口が 大きいです。",
+            "en": "Miki has a big mouth."
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 1b, Describing appearance with colours",
+      "note": "金いろ is the colour 'gold', but 金ぱつ is used to describe blonde hair.",
+      "example": {
+        "q": {
+          "jp": "ははは 目が あおいです。",
+          "en": "My mother has blue eyes."
+        },
+        "a": {
+          "jp": "おとうとは かみが 金ぱつです。",
+          "en": "My younger brother has blond hair."
+        }
+      }
+    },
+    {
+      "title": "れんしゅう 2, Describing someone's personality",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "せんせいは どんな 人ですか。",
+          "en": "What is your teacher like?",
+          "bold": [
+            "どんな"
+          ]
+        },
+        "a": {
+          "jp": "せんせいは まじめです。／せんせいは まじめな 人です。",
+          "en": "My teacher is serious. / My teacher is a serious person."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Person は",
+            "adjective です。"
+          ]
+        ]
+      },
+      "practice": {
+        "title": "Practice, describe each personality",
+        "note": "Person は adjective です。",
+        "items": [
+          {
+            "prompt": "ゆうすけ、げんき",
+            "answer": "ゆうすけさんは げんきです。／げんきな 人です。",
+            "en": "Yuusuke is lively. / a lively person."
+          },
+          {
+            "prompt": "まき、あかるい",
+            "answer": "まきさんは あかるいです。／あかるい 人です。",
+            "en": "Maki is bright. / a bright person."
+          },
+          {
+            "prompt": "けんた、わがまま",
+            "answer": "けんたさんは わがままです。／わがままな 人です。",
+            "en": "Kenta is selfish. / a selfish person."
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 3, Joining い adjectives (くて)",
+      "note": "い adjective 1 (drop い, add くて)、adjective 2 です。 Exception: いい → よくて.",
+      "example": {
+        "q": {
+          "jp": "おとうとは どんな 人ですか。",
+          "en": "What is your younger brother like?"
+        },
+        "a": {
+          "jp": "おとうとは せが 高くて、あしが ながいです。",
+          "en": "My younger brother is tall and has long legs.",
+          "bold": [
+            "高くて"
+          ]
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "いもうとは どんな 人ですか。",
+          "en": "What is your younger sister like?"
+        },
+        "a": {
+          "jp": "いもうとは あかるくて、あたまが いいです。",
+          "en": "My younger sister has a bright personality and is clever.",
+          "bold": [
+            "あかるくて"
+          ]
+        }
+      },
+      "practice": {
+        "title": "Practice, join い adjectives",
+        "note": "い adjective 1 (drop い, add くて)、adjective 2 です。",
+        "items": [
+          {
+            "prompt": "ベン、め、あおい、かみ、金ぱつ",
+            "answer": "ベンさんは 目が あおくて、かみが 金ぱつです。",
+            "en": "Ben has blue eyes and blond hair."
+          },
+          {
+            "prompt": "たかこ、かみ、ながい、くろい",
+            "answer": "たかこさんは かみが ながくて、くろいです。",
+            "en": "Takako has long, black hair."
+          },
+          {
+            "prompt": "しょうた、せが ひくい、ふとって います",
+            "answer": "しょうたさんは せが ひくくて、ふとって います。",
+            "en": "Shouta is short and overweight."
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 4, Joining な adjectives (で)",
+      "note": "な adjective 1 で、adjective 2 です。 If the first description is a noun/な-adjective, change です to で and continue.",
+      "example": {
+        "q": {
+          "jp": "おとうさんは どんな 人ですか。",
+          "en": "What kind of person is your dad?",
+          "bold": [
+            "どんな"
+          ]
+        },
+        "a": {
+          "jp": "ちちは しずかで、やさしい 人です。",
+          "en": "My dad is a quiet and gentle person.",
+          "bold": [
+            "しずかで"
+          ]
+        }
+      },
+      "practice": {
+        "title": "Practice, join な adjectives",
+        "note": "な adjective 1 で、adjective 2 です。",
+        "items": [
+          {
+            "prompt": "おかあさん、まじめ、あたまが いい",
+            "answer": "おかあさんは まじめで、あたまが いいです。",
+            "en": "Mother is serious and clever."
+          },
+          {
+            "prompt": "まき、げんき、あかるい",
+            "answer": "まきさんは げんきで、あかるいです。",
+            "en": "Maki is lively and bright."
+          },
+          {
+            "prompt": "おとうと、のんき、うるさい",
+            "answer": "おとうとは のんきで、うるさいです。",
+            "en": "Younger brother is easygoing and noisy."
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 5, Describing contrasting characteristics",
+      "note": "が (more formal) and けど (more casual, for friends) both mean 'but'.",
+      "example": {
+        "q": {
+          "jp": "いもうとは どんな 人ですか。",
+          "en": "What is your younger sister like?"
+        },
+        "a": {
+          "jp": "いもうとは かわいいですが／けど、わがままです。",
+          "en": "My younger sister is cute but selfish.",
+          "bold": [
+            "ですが／けど"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Person は description 1",
+            "ですが／けど",
+            "description 2 です。"
+          ]
+        ]
+      },
+      "practice": {
+        "title": "Practice, contrasting characteristics",
+        "note": "Person は description 1 ですが／けど、description 2 です。",
+        "items": [
+          {
+            "prompt": "かい、こわい、やさしい",
+            "answer": "かいさんは こわいですが、やさしいです。／こわいですけど、やさしいです。",
+            "en": "(Kai is scary, but kind.)"
+          },
+          {
+            "prompt": "なおみ、ちょっと へん、おかしな",
+            "answer": "なおみさんは ちょっと へんですが、おかしいです。／へんですけど、おかしいです。",
+            "en": "(Naomi is a little strange, but funny.)"
+          },
+          {
+            "prompt": "ココちゃん、小さい、かわいい、うるさい",
+            "answer": "ココちゃんは 小さくて かわいいですが、うるさいです。／小さくて かわいいですけど、うるさいです。",
+            "en": "(Coco-chan is small and cute, but noisy.)"
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 6, Describing what someone is wearing",
+      "note": "Upper body/jackets → きて います。 Lower body/shoes → はいて います。 Accessories → して います。 Glasses → かけて います。",
+      "example": {
+        "q": {
+          "jp": "ゆきさんは 何を きて いますか。",
+          "en": "What is Yuki wearing?",
+          "bold": [
+            "何を きて"
+          ]
+        },
+        "a": {
+          "jp": "あかい ドレスを きて います。 ジーンズを はいて います。 ピアスを して います。",
+          "en": "She's wearing a red dress. She's wearing jeans. She's wearing earrings."
+        }
+      },
+      "practice": {
+        "title": "Practice, describe what they're wearing",
+        "note": "",
+        "items": [
+          {
+            "prompt": "ベン、あおい Tシャツ",
+            "answer": "ベンさんは あおい Tシャツを きて います。",
+            "en": "(Ben is wearing a blue T-shirt.)"
+          },
+          {
+            "prompt": "ベン、ズボン",
+            "answer": "ズボンを はいて います。",
+            "en": "(He is wearing trousers.)"
+          },
+          {
+            "prompt": "たかこ、せいふく",
+            "answer": "たかこさんは せいふくを きて います。",
+            "en": "(Takako is wearing her uniform.)"
+          },
+          {
+            "prompt": "たかこ、くろい くつ",
+            "answer": "くろい くつを はいて います。",
+            "en": "(She is wearing black shoes.)"
+          },
+          {
+            "prompt": "しょうた、しろい Tシャツ",
+            "answer": "しょうたさんは しろい Tシャツを きて います。",
+            "en": "(Shouta is wearing a white T-shirt.)"
+          },
+          {
+            "prompt": "しょうた、ジーンズ",
+            "answer": "ジーンズを はいて います。",
+            "en": "(He is wearing jeans.)"
+          },
+          {
+            "prompt": "しょうた、サングラス",
+            "answer": "サングラスを かけて います（して います）。",
+            "en": "(He is wearing sunglasses.)"
+          }
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "いい, irregular adjective",
+      "paragraphs": [
+        "いい has its own rules: negative → よくない, past → よかった. When joining sentences with くて, use よくて.",
+        "e.g. あたまが いい → あたまが よくて／せいかくが いい → せいかくが よくて／かっこいい → かっこよくて"
+      ],
+      "examples": []
+    },
+    {
+      "title": "Joining descriptions: くて vs で",
+      "paragraphs": [
+        "If the first description is an い adjective, drop the い and add くて, then continue with the second description.",
+        "If the first description is a な adjective or noun, change です to で, then continue with the second description."
+      ],
+      "examples": [
+        {
+          "jp": "せが ひくいです。＋ かみが みじかいです。 → せが ひくくて、かみが みじかいです。",
+          "en": "They are short and have short hair."
+        },
+        {
+          "jp": "目が 大きいです。＋ きれいです。 → 目が 大きくて、きれいです。",
+          "en": "Their eyes are big, and they are pretty."
+        },
+        {
+          "jp": "しずかです。＋ やさしいです。 → しずかで、やさしいです。",
+          "en": "They are quiet and gentle."
+        }
+      ]
+    }
+  ]
+}

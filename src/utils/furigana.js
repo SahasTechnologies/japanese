@@ -5,12 +5,12 @@
  * and answer choices are readable for learners. Readings come from two
  * dictionaries built once from the app's own data:
  *
- *   1. Vocab phrases (expr → reading) — exact longest matches win, e.g.
+ *   1. Vocab phrases (expr → reading), exact longest matches win, e.g.
  *      図書館 gets としょかん as a whole.
  *   2. Per-kanji candidates derived from every vocab word containing the
  *      kanji, aligned by okurigana: for 食べる/たべる the kanji 食 covers た
  *      and the okurigana べる is literal, so in 食べます the ruby is 食(た)
- *      and the sentence's own べます stays — never たべべます. The candidate
+ *      and the sentence's own べます stays, never たべべます. The candidate
  *      whose okurigana best matches what follows the run in the sentence is
  *      preferred, which disambiguates most homograph kanji in N5 text.
  *
@@ -20,11 +20,11 @@
 import VOCAB from '../data/vocab.json' with { type: 'json' };
 import kanjiData from '../data/kanji.json' with { type: 'json' };
 
-const { KANJI } = kanjiData;
+// the JSON's inferred type is (string | string[][])[]; see src/types/data.d.ts
+const KANJI = /** @type {import('../types/data').KanjiRow[]} */ (/** @type {unknown} */ (kanjiData.KANJI));
 const ALLVOCAB = Object.values(VOCAB).flat();
 
 const isKanji = ch => /[\u4e00-\u9faf]/.test(ch);
-const isHira = ch => /[\u3040-\u309f]/.test(ch);
 
 function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -37,7 +37,7 @@ const PHRASES = ALLVOCAB
   .filter(([expr, reading]) => expr !== reading && [...expr].some(isKanji))
   .map(([expr, reading]) => ({
     expr,
-    // drop alternative lists like なん; なに — keep one readable reading
+    // drop alternative lists like なん; なに, keep one readable reading
     reading: clean(reading).split(/[;・、]\s*/)[0].trim(),
   }))
   .filter(p => p.reading)
@@ -83,7 +83,7 @@ const KANJI_CANDIDATES = (() => {
     if (before && !reading.startsWith(before)) return;
     if (after && !reading.endsWith(after)) return;
     const stem = reading.slice([...before].length, rchars.length - [...after].length);
-    // drop alternative lists like なん; なに — keep one readable reading
+    // drop alternative lists like なん; なに, keep one readable reading
     const firstStem = stem.split(/[;・、]\s*/)[0].trim();
     if (!firstStem) return;
     push(segs[runIdx].text, firstStem, after);
@@ -91,7 +91,7 @@ const KANJI_CANDIDATES = (() => {
   // last-resort candidates from the KANJI table (kun reading preferred)
   KANJI.forEach(k => {
     const [glyph, on, kun] = k;
-    const raw = (kun || on || '').split(/[・\/、,;]+/)[0].trim();
+    const raw = (kun || on || '').split(/[・/、,;]+/)[0].trim();
     if (!raw) return;
     if (!map.has(glyph)) map.set(glyph, []);
     map.get(glyph).push({ stem: raw, oku: '', fallback: true });
@@ -130,7 +130,7 @@ function rubyHtml(kanji, reading) {
 }
 
 /**
- * Ruby for a single known word (expr, reading) — exact reading, no guessing.
+ * Ruby for a single known word (expr, reading), exact reading, no guessing.
  * Falls back to plain text when there is nothing to annotate.
  */
 export function rubyWord(expr, reading) {

@@ -93,7 +93,7 @@
     {
       "t": "Particle も",
       "p": "〜も",
-      "e": "\"Also / too\" — replaces は or が when adding something to the same statement.",
+      "e": "\"Also / too\", replaces は or が when adding something to the same statement.",
       "x": [
         [
           "私も学生です。",
@@ -166,7 +166,7 @@
       ]
     },
     {
-      "t": "て-form — connecting & requesting",
+      "t": "て-form, connecting & requesting",
       "p": "〜てください / 〜て〜",
       "e": "The て-form connects sequential actions and forms polite requests with ください. Group 1: change う→って, く→いて, etc. Group 2: drop る, add て.",
       "x": [
@@ -241,7 +241,7 @@
       ]
     },
     {
-      "t": "Existence — ある / いる",
+      "t": "Existence, ある / いる",
       "p": "あります / います",
       "e": "あります for inanimate objects and plants. います for people, animals, living things. Location marked with に.",
       "x": [
@@ -378,7 +378,7 @@
     {
       "t": "〜ないでください",
       "p": "Verb ない-form + ないでください",
-      "e": "Asks someone politely not to do something — the negative request version of 〜てください.",
+      "e": "Asks someone politely not to do something, the negative request version of 〜てください.",
       "x": [
         [
           "ここで 写真を 撮らないでください。",
@@ -408,7 +408,7 @@
     {
       "t": "〜ましょうか",
       "p": "Verb ます-stem + ましょうか",
-      "e": "Offers help or suggests doing something together — \"shall I / shall we?\".",
+      "e": "Offers help or suggests doing something together, \"shall I / shall we?\".",
       "x": [
         [
           "手伝いましょうか。",
@@ -513,7 +513,7 @@
     {
       "t": "〜すぎる",
       "p": "Verb ます-stem / い-adj stem + すぎる",
-      "e": "Means \"too much\" of something — overdoing an action or exceeding a degree.",
+      "e": "Means \"too much\" of something, overdoing an action or exceeding a degree.",
       "x": [
         [
           "昨日は 食べすぎました。",
@@ -528,7 +528,7 @@
     {
       "t": "〜に行きます",
       "p": "Verb ます-stem + に 行きます",
-      "e": "States the purpose of movement — going somewhere in order to do something.",
+      "e": "States the purpose of movement, going somewhere in order to do something.",
       "x": [
         [
           "図書館へ 本を 借りに 行きます。",
@@ -543,7 +543,7 @@
     {
       "t": "〜だけ",
       "p": "Noun / Verb + だけ",
-      "e": "Means \"only; just\" — limiting the amount or scope.",
+      "e": "Means \"only; just\", limiting the amount or scope.",
       "x": [
         [
           "私だけ 知りませんでした。",
@@ -558,7 +558,7 @@
     {
       "t": "〜しか〜ない",
       "p": "Noun + しか + Negative verb",
-      "e": "\"Nothing but / only\" — always pairs with a negative verb.",
+      "e": "\"Nothing but / only\", always pairs with a negative verb.",
       "x": [
         [
           "日本語しか 話せません。",
@@ -588,7 +588,7 @@
     {
       "t": "〜ても",
       "p": "て-form + も",
-      "e": "\"Even if / even though\" — the second action happens regardless of the first.",
+      "e": "\"Even if / even though\", the second action happens regardless of the first.",
       "x": [
         [
           "雨が 降っても、行きます。",

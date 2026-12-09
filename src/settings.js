@@ -1,5 +1,5 @@
 /**
- * Settings panel — theme, custom colours, fonts, and progress reset.
+ * Settings panel, theme, custom colours, fonts, and progress reset.
  * Replaces the old header theme-toggle + reset buttons.
  */
 
@@ -10,25 +10,25 @@ const SETTINGS_KEY = 'n5app-settings';
 const LEGACY_THEME_KEY = 'n5-theme';
 
 const LIGHT_COLORS = {
-  paper: '#f5f0e4',
-  card: '#fffdf7',
-  ink: '#23211c',
-  ink2: '#6e675c',
-  line: '#e6ddc8',
+  paper: '#eceef1',
+  card: '#ffffff',
+  ink: '#1c1e21',
+  ink2: '#5f646c',
+  line: '#d9dce1',
   red: '#c73e2e',
-  btnBg: '#23211c',
+  btnBg: '#1c1e21',
   btnFg: '#ffffff',
 };
 
 const DARK_COLORS = {
-  paper: '#1a1814',
-  card: '#24201c',
-  ink: '#f0ebe0',
-  ink2: '#a89f8e',
-  line: '#3a342c',
+  paper: '#101114',
+  card: '#191a1d',
+  ink: '#f2f3f5',
+  ink2: '#a2a7b0',
+  line: '#2b2d32',
   red: '#e05a4a',
-  btnBg: '#e8e0d4',
-  btnFg: '#1a1814',
+  btnBg: '#f2f3f5',
+  btnFg: '#101114',
 };
 
 const COLOR_FIELDS = [
@@ -43,31 +43,37 @@ const COLOR_FIELDS = [
 ];
 
 const JP_FONTS = [
-  { id: 'shippori-mincho', name: 'Shippori Mincho — traditional', family: "'Shippori Mincho', serif", href: 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap' },
-  { id: 'noto-serif-jp', name: 'Noto Serif JP — print serif', family: "'Noto Serif JP', serif", href: 'https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&display=swap' },
-  { id: 'noto-sans-jp', name: 'Noto Sans JP — clean gothic', family: "'Noto Sans JP', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap' },
-  { id: 'biz-udpgothic', name: 'BIZ UDPGothic — textbook', family: "'BIZ UDPGothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap' },
-  { id: 'klee-one', name: 'Klee One — handwriting', family: "'Klee One', serif", href: 'https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap' },
-  { id: 'kiwi-maru', name: 'Kiwi Maru — rounded', family: "'Kiwi Maru', serif", href: 'https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&display=swap' },
-  { id: 'zen-maru', name: 'Zen Maru Gothic — rounded gothic', family: "'Zen Maru Gothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap' },
-  { id: 'hina-mincho', name: 'Hina Mincho — decorative', family: "'Hina Mincho', serif", href: 'https://fonts.googleapis.com/css2?family=Hina+Mincho&display=swap' },
-  { id: 'yuji-syuku', name: 'Yuji Syuku — brush', family: "'Yuji Syuku', serif", href: 'https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap' },
+  { id: 'biz-udpgothic', name: 'BIZ UDPGothic, textbook', family: "'BIZ UDPGothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap' },
+  { id: 'shippori-mincho', name: 'Shippori Mincho, traditional', family: "'Shippori Mincho', serif", href: 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap' },
+  { id: 'noto-serif-jp', name: 'Noto Serif JP, print serif', family: "'Noto Serif JP', serif", href: 'https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&display=swap' },
+  { id: 'noto-sans-jp', name: 'Noto Sans JP, clean gothic', family: "'Noto Sans JP', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap' },
+  { id: 'klee-one', name: 'Klee One, handwriting', family: "'Klee One', serif", href: 'https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap' },
+  { id: 'kiwi-maru', name: 'Kiwi Maru, rounded', family: "'Kiwi Maru', serif", href: 'https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&display=swap' },
+  { id: 'zen-maru', name: 'Zen Maru Gothic, rounded gothic', family: "'Zen Maru Gothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap' },
+  { id: 'hina-mincho', name: 'Hina Mincho, decorative', family: "'Hina Mincho', serif", href: 'https://fonts.googleapis.com/css2?family=Hina+Mincho&display=swap' },
+  { id: 'yuji-syuku', name: 'Yuji Syuku, brush', family: "'Yuji Syuku', serif", href: 'https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap' },
 ];
 
+/* The interface uses a Latin UI face; Japanese characters inside it fall
+   through to BIZ UDPGothic so content still reads as a Japanese textbook. */
+const LATIN_UI = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial';
 const UI_FONTS = [
+  { id: 'system', name: 'System UI (Latin interface)', family: `${LATIN_UI}, 'BIZ UDPGothic', sans-serif`, href: null },
+  { id: 'inter', name: 'Inter', family: "'Inter', 'BIZ UDPGothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap' },
+  { id: 'ibm-plex-sans', name: 'IBM Plex Sans', family: "'IBM Plex Sans', 'BIZ UDPGothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap' },
+  { id: 'source-sans', name: 'Source Sans 3', family: "'Source Sans 3', 'BIZ UDPGothic', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap' },
   { id: 'noto-sans-jp', name: 'Noto Sans JP', family: "'Noto Sans JP', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap' },
-  { id: 'ibm-plex-sans-jp', name: 'IBM Plex Sans JP', family: "'IBM Plex Sans JP', sans-serif", href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&display=swap' },
-  { id: 'zen-kaku', name: 'Zen Kaku Gothic New', family: "'Zen Kaku Gothic New', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap' },
-  { id: 'mplus-1p', name: 'M PLUS 1p', family: "'M PLUS 1p', sans-serif", href: 'https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap' },
-  { id: 'kosugi-maru', name: 'Kosugi Maru', family: "'Kosugi Maru', sans-serif", href: 'https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap' },
-  { id: 'system', name: 'System UI', family: 'system-ui, -apple-system, "Segoe UI", sans-serif', href: null },
 ];
+
+/* Bump when the shipped look changes in a way saved settings should follow. */
+const SETTINGS_VERSION = 2;
 
 const DEFAULTS = {
-  theme: 'system',
-  colors: { ...LIGHT_COLORS },
-  jpFont: 'shippori-mincho',
-  uiFont: 'noto-sans-jp',
+  v: SETTINGS_VERSION,
+  theme: 'dark',
+  colors: { ...DARK_COLORS },
+  jpFont: 'biz-udpgothic',
+  uiFont: 'system',
 };
 
 const THEME_OPTIONS = [
@@ -90,13 +96,22 @@ function loadSettings() {
         ...parsed,
         colors: { ...LIGHT_COLORS, ...(parsed.colors || {}) },
       };
+      // Older saves pinned the cream theme and the Japanese serif faces. Move
+      // them onto the current default look once; choices made after stay put.
+      if (parsed.v !== SETTINGS_VERSION) {
+        s.v = SETTINGS_VERSION;
+        s.theme = DEFAULTS.theme;
+        s.colors = { ...DARK_COLORS };
+        s.jpFont = DEFAULTS.jpFont;
+        s.uiFont = DEFAULTS.uiFont;
+      }
     } else {
       const legacy = localStorage.getItem(LEGACY_THEME_KEY);
       if (legacy === 'dark' || legacy === 'light') s.theme = legacy;
-      else s.theme = 'system';
+      else s.theme = 'dark';
       if (s.theme === 'dark') s.colors = { ...DARK_COLORS };
     }
-  } catch (_) { /* ignore */ }
+  } catch { /* ignore */ }
   if (!['light', 'dark', 'system', 'custom'].includes(s.theme)) s.theme = 'system';
   if (!JP_FONTS.some(f => f.id === s.jpFont)) s.jpFont = DEFAULTS.jpFont;
   if (!UI_FONTS.some(f => f.id === s.uiFont)) s.uiFont = DEFAULTS.uiFont;
@@ -104,7 +119,7 @@ function loadSettings() {
 }
 
 function saveSettings(s) {
-  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(s)); } catch (_) {}
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(s)); } catch {}
 }
 
 function hexToRgb(hex) {
@@ -256,15 +271,15 @@ function renderDialog(s) {
           <select id="setUiFont">${optionsHtml(UI_FONTS, s.uiFont)}</select>
         </label>
         <div class="set-preview" id="setPreview">
-          <div class="set-preview-jp">日本語の漢字　ひらがな　カタカナ</div>
-          <div class="set-preview-ui">The quick brown fox — 漢字が読める</div>
+          <div class="set-preview-jp">日本語の漢字\u3000ひらがな\u3000カタカナ</div>
+          <div class="set-preview-ui">The quick brown fox, 漢字が読める</div>
         </div>
       </section>
 
       <section class="set-section">
         <h3 class="set-h">Backup</h3>
         <p class="set-hint">Save your progress to an encrypted backup file, or restore it on another
-          device. The file is encrypted — it can’t be read or hand-edited.</p>
+          device. The file is encrypted, it can’t be read or hand-edited.</p>
         <div class="set-data-row">
           <button type="button" class="btn" id="setExport">
             <ion-icon name="download-outline"></ion-icon> Export progress
@@ -279,7 +294,7 @@ function renderDialog(s) {
 
       <section class="set-section set-danger">
         <h3 class="set-h">Progress</h3>
-        <p class="set-hint">Clears best scores, learned lists, and flashcard piles on this device. Settings are kept.</p>
+        <p class="set-hint">Clears best scores, learned lists and SRS review history on this device. Settings are kept.</p>
         <button type="button" class="btn set-reset" id="setReset">
           <ion-icon name="trash-outline"></ion-icon> Reset all progress
         </button>
@@ -354,9 +369,9 @@ function bindDialog(dialog, getS, setS) {
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      setStatus('Backup downloaded — keep the file safe.', true);
-    } catch (_) {
-      setStatus('Export failed — your browser may block downloads here.', false);
+      setStatus('Backup downloaded, keep the file safe.', true);
+    } catch {
+      setStatus('Export failed, your browser may block downloads here.', false);
     }
   });
 
@@ -370,7 +385,7 @@ function bindDialog(dialog, getS, setS) {
     try {
       const text = await file.text();
       const res = await importProgressString(text);
-      if (!res.ok) { setStatus(res.error, false); return; }
+      if (!res.ok) { setStatus('error' in res ? res.error : 'That file could not be read.', false); return; }
       const counts = [
         res.state.vocabLearned?.length || 0,
         res.state.kanjiCanRead?.length || 0,
@@ -386,14 +401,17 @@ function bindDialog(dialog, getS, setS) {
       } else {
         setStatus('Backup is damaged or incomplete.', false);
       }
-    } catch (_) {
+    } catch {
       setStatus('Could not read that file.', false);
     }
   });
 }
 
-export function initSettings({ onReset } = {}) {
-  onResetProgress = onReset || null;
+/**
+ * @param {{onReset?: () => void}} [opts] - called after progress is reset or restored
+ */
+export function initSettings(opts = {}) {
+  onResetProgress = opts.onReset || null;
   let s = loadSettings();
   applySettings(s);
 

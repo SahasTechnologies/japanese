@@ -1,5 +1,5 @@
 /**
- * Application state — localStorage-backed progress object.
+ * Application state, localStorage-backed progress object.
  */
 
 const KEY = 'n5app';
@@ -47,12 +47,12 @@ try {
     if (!Array.isArray(P.vocabLearned4)) P.vocabLearned4 = [];
     if (typeof P.mockBest4 !== 'number') P.mockBest4 = 0;
   }
-} catch (_) {}
+} catch {}
 
 export function getState() { return P; }
 
 export function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (_) {}
+  try { localStorage.setItem(KEY, JSON.stringify(P)); } catch {}
 }
 
 export function resetState() {
@@ -234,7 +234,7 @@ function rubyAnnotate(expr, reading, readingMap) {
       // consume that reading from stemReading if it matches prefix
       if (stemReading.startsWith(rt)) stemReading = stemReading.slice(rt.length);
     } else if (run.length === 1) {
-      // single kanji without map — assign remaining stem reading if this is the only kanji run left
+      // single kanji without map, assign remaining stem reading if this is the only kanji run left
       const restKanji = stemChars.slice(j).some(isKanji);
       if (!restKanji && stemReading) {
         html += `<ruby>${escapeHtml(run[0])}<rt>${escapeHtml(stemReading)}</rt></ruby>`;

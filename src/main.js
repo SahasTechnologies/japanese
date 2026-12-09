@@ -1,41 +1,14 @@
 import './style.css';
 import { getState } from './state.js';
 import { initSettings } from './settings.js';
-import kanjiData from './data/kanji.json' with { type: 'json' };
-import VOCAB from './data/vocab.json' with { type: 'json' };
-import grammar from './data/grammar.json' with { type: 'json' };
-import courseworkData from './data/coursework.json' with { type: 'json' };
+import courseworkIndex from './data/coursework-index.json' with { type: 'json' };
+/* Only the home screen is in the entry chunk. Every other section is imported
+   on demand by the route table below, so opening the app doesn't download the
+   KanjiVG stroke data or the reading / listening / mock content first. */
 import { renderHome } from './sections/home.js';
-import { renderKana } from './sections/kana.js';
-import { renderKanji } from './sections/kanji.js';
-import { renderKanji4 } from './sections/kanji-n4.js';
-import { renderVocab } from './sections/vocab.js';
-import { renderVocab4 } from './sections/vocab-n4.js';
-import { renderGrammar } from './sections/grammar.js';
-import { renderGrammar4 } from './sections/grammar-n4.js';
-import { renderReading } from './sections/reading.js';
-import { renderReading4 } from './sections/reading-n4.js';
-import { renderListening } from './sections/listening.js';
-import { renderListening4 } from './sections/listening-n4.js';
-import { renderMock } from './sections/mock.js';
-import { renderRef } from './sections/reference.js';
-import { renderFlashcards } from './sections/flashcards.js';
-import { renderCoursework, openUnit } from './sections/coursework.js';
-import { renderWriting } from './sections/writing.js';
-import { renderPlacement } from './sections/placement.js';
 
 const escHtml = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-import kanjiData4 from './data/kanji-n4.json' with { type: 'json' };
-import VOCAB4 from './data/vocab-n4.json' with { type: 'json' };
-import grammar4 from './data/grammar-n4.json' with { type: 'json' };
-
-const { KANJI } = kanjiData;
-const { GRAMMAR } = grammar;
-const { UNITS } = courseworkData;
-const ALLVOCAB = Object.values(VOCAB).flat();
-const { KANJI: KANJI4 } = kanjiData4;
-const { GRAMMAR: GRAMMAR4 } = grammar4;
-const ALLVOCAB4 = Object.values(VOCAB4).flat();
+const { UNITS } = courseworkIndex;
 
 /* Two-tier navigation. JLPT sub-tabs are split into learning pages and
    testing/practice pages with a divider; Coursework sub-tabs jump straight
@@ -51,14 +24,14 @@ const JLPT_LEARN = [
 const JLPT_TEST = [
   { id: 'reading',   ic: '読', label: 'Reading' },
   { id: 'listening', ic: '聴', label: 'Listening' },
-  { id: 'flash',     ic: '札', label: 'Flashcards' },
+  { id: 'srs',       ic: '札', label: 'SRS' },
   { id: 'mock',      ic: '試', label: 'Mock Test' },
   { id: 'placement', ic: '検', label: 'Placement' },
 ];
 /* JLPT N4 sub-tabs. Kana, writing practice, mock test, and placement are
    shared/not yet duplicated for N4, so only the N4-specific pages are listed;
-   Flashcards and Reference route to the same shared pages (they already
-   include N4 decks / cover both levels). */
+   SRS and Reference route to the same shared pages (they already include N4
+   decks / cover both levels). */
 const JLPT4_LEARN = [
   { id: 'kanji4',   ic: '漢', label: 'Kanji' },
   { id: 'vocab4',   ic: '語', label: 'Vocabulary' },
@@ -68,7 +41,7 @@ const JLPT4_LEARN = [
 const JLPT4_TEST = [
   { id: 'reading4',   ic: '読', label: 'Reading' },
   { id: 'listening4', ic: '聴', label: 'Listening' },
-  { id: 'flash',      ic: '札', label: 'Flashcards' },
+  { id: 'srs',        ic: '札', label: 'SRS' },
 ];
 const GROUPS = [
   { id: 'home', ic: '家', label: 'Home' },
@@ -83,25 +56,29 @@ JLPT4_LEARN.concat(JLPT4_TEST).forEach(t => { if (!GROUP_OF[t.id]) GROUP_OF[t.id
 let curTab = 'home';
 let curUnitId = null; // which coursework unit is open (nav highlight)
 
+/* Each route resolves the render function it needs. Vite turns every dynamic
+   import below into its own chunk, fetched the first time that section is
+   opened, and precached by the service worker, so switching sections still
+   works with no network. */
 const routes = {
-  home: () => renderHome(navigateTo),
-  kana: renderKana,
-  kanji: renderKanji,
-  vocab: renderVocab,
-  grammar: renderGrammar,
-  writing: renderWriting,
-  reading: renderReading,
-  listening: renderListening,
-  flash: renderFlashcards,
-  mock: renderMock,
-  placement: () => renderPlacement(navigateTo),
-  coursework: () => renderCoursework(navigateTo),
-  ref: () => renderRef(navigateTo),
-  kanji4: renderKanji4,
-  vocab4: renderVocab4,
-  grammar4: renderGrammar4,
-  reading4: renderReading4,
-  listening4: renderListening4,
+  home: () => Promise.resolve(() => renderHome(navigateTo)),
+  kana: () => import('./sections/kana.js').then(m => m.renderKana),
+  kanji: () => import('./sections/kanji.js').then(m => m.renderKanji),
+  vocab: () => import('./sections/vocab.js').then(m => m.renderVocab),
+  grammar: () => import('./sections/grammar.js').then(m => m.renderGrammar),
+  writing: () => import('./sections/writing.js').then(m => m.renderWriting),
+  reading: () => import('./sections/reading.js').then(m => m.renderReading),
+  listening: () => import('./sections/listening.js').then(m => m.renderListening),
+  srs: () => import('./sections/srs.js').then(m => m.renderSrs),
+  mock: () => import('./sections/mock.js').then(m => m.renderMock),
+  placement: () => import('./sections/placement.js').then(m => () => m.renderPlacement(navigateTo)),
+  coursework: () => import('./sections/coursework.js').then(m => () => m.renderCoursework(navigateTo)),
+  ref: () => import('./sections/reference.js').then(m => () => m.renderRef(navigateTo)),
+  kanji4: () => import('./sections/kanji-n4.js').then(m => m.renderKanji4),
+  vocab4: () => import('./sections/vocab-n4.js').then(m => m.renderVocab4),
+  grammar4: () => import('./sections/grammar-n4.js').then(m => m.renderGrammar4),
+  reading4: () => import('./sections/reading-n4.js').then(m => m.renderReading4),
+  listening4: () => import('./sections/listening-n4.js').then(m => m.renderListening4),
 };
 
 export function navigateTo(tabId) {
@@ -120,8 +97,9 @@ export function setNavUnit(id) {
   }
 }
 
-function goUnit(id) {
-  openUnit(id);
+async function goUnit(id) {
+  const { openUnit } = await import('./sections/coursework.js');
+  await openUnit(id);
   curTab = 'coursework';
   renderNav();
   route();
@@ -174,7 +152,13 @@ function renderNav() {
     all.type = 'button';
     all.className = 'tab sub' + (curUnitId === null ? ' on' : '');
     all.textContent = 'All units';
-    all.onclick = () => { openUnit(null); curUnitId = null; renderNav(); route(); };
+    all.onclick = async () => {
+      const { openUnit } = await import('./sections/coursework.js');
+      await openUnit(null);
+      curUnitId = null;
+      renderNav();
+      route();
+    };
     navsub.appendChild(all);
     UNITS.forEach(u => {
       const btn = document.createElement('button');
@@ -197,68 +181,65 @@ function updateMasteredCount() {
   if (el) el.textContent = mastered;
 }
 
-function route() {
+let routeToken = 0;
+
+/**
+ * Render the current section, loading its chunk first. A newer navigation wins:
+ * if a chunk is still in flight when the person moves on, the slow load is
+ * dropped rather than overwriting the page they asked for.
+ */
+async function route() {
+  const token = ++routeToken;
   window.scrollTo({ top: 0, behavior: 'instant' });
+  // The landing screen stands on its own: no header or nav rows while it is open.
+  document.body.classList.toggle('landing', curTab === 'home');
   renderNav();
-  const render = routes[curTab] || routes.home;
-  render();
+  try {
+    const load = routes[curTab] || routes.home;
+    const render = await load();
+    if (token !== routeToken) return;
+    render();
+  } catch (err) {
+    if (token !== routeToken) return;
+    console.error(`Could not load the “${curTab}” section`, err);
+    const main = document.getElementById('main');
+    if (main) {
+      main.innerHTML = `
+        <div class="sec-title">That section didn’t load</div>
+        <div class="sec-sub">${escHtml(err && err.message ? err.message : err)}</div>
+        <div class="btnrow" style="justify-content:flex-start"><button class="btn primary" id="route-retry">Try again</button></div>`;
+      const retry = document.getElementById('route-retry');
+      if (retry) retry.onclick = () => route();
+    }
+    return;
+  }
   updateMasteredCount();
 }
 
-const logoBtn = document.getElementById('logoHome');
-if (logoBtn) logoBtn.onclick = () => navigateTo('home');
+const titleBtn = document.getElementById('titleHome');
+if (titleBtn) titleBtn.onclick = () => navigateTo('home');
 
 initSettings({ onReset: route });
 
 const searchInput = document.getElementById('searchInput');
 if (searchInput) {
   let searchTimer = null;
+  let searchIndexPromise = null;
+  /** the search tables are their own chunk: load them on the first keystroke */
+  const loadSearchIndex = () => (searchIndexPromise ||= import('./utils/searchIndex.js'));
+
   searchInput.addEventListener('input', () => {
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => {
+    searchTimer = setTimeout(async () => {
       const q = searchInput.value.trim().toLowerCase();
       if (!q) {
         route();
         return;
       }
       const main = document.getElementById('main');
-      const hits = [];
-      KANJI.forEach(k => {
-        const hay = (k[0] + ' ' + (k[1]||'') + ' ' + (k[2]||'') + ' ' + k[3]).toLowerCase();
-        if (hay.includes(q) || k[0].includes(q)) {
-          hits.push({ type: 'Kanji · N5', title: k[0] + ' — ' + k[3], meta: `ON ${k[1]||'–'} · KUN ${k[2]||'–'}`, go: () => { navigateTo('kanji'); } });
-        }
-      });
-      KANJI4.forEach(k => {
-        const hay = (k[0] + ' ' + (k[1]||'') + ' ' + (k[2]||'') + ' ' + k[3]).toLowerCase();
-        if (hay.includes(q) || k[0].includes(q)) {
-          hits.push({ type: 'Kanji · N4', title: k[0] + ' — ' + k[3], meta: `ON ${k[1]||'–'} · KUN ${k[2]||'–'}`, go: () => { navigateTo('kanji4'); } });
-        }
-      });
-      ALLVOCAB.forEach(w => {
-        const hay = (w[0] + ' ' + w[1] + ' ' + w[2]).toLowerCase();
-        if (hay.includes(q)) {
-          hits.push({ type: 'Vocab · N5', title: w[0] + '（' + w[1] + '）', meta: w[2], go: () => navigateTo('vocab') });
-        }
-      });
-      ALLVOCAB4.forEach(w => {
-        const hay = (w[0] + ' ' + w[1] + ' ' + w[2]).toLowerCase();
-        if (hay.includes(q)) {
-          hits.push({ type: 'Vocab · N4', title: w[0] + '（' + w[1] + '）', meta: w[2], go: () => navigateTo('vocab4') });
-        }
-      });
-      GRAMMAR.forEach(g => {
-        const hay = (g.t + ' ' + g.p + ' ' + g.e).toLowerCase();
-        if (hay.includes(q)) {
-          hits.push({ type: 'Grammar · N5', title: g.t, meta: g.p, go: () => navigateTo('grammar') });
-        }
-      });
-      GRAMMAR4.forEach(g => {
-        const hay = (g.t + ' ' + g.p + ' ' + g.e).toLowerCase();
-        if (hay.includes(q)) {
-          hits.push({ type: 'Grammar · N4', title: g.t, meta: g.p, go: () => navigateTo('grammar4') });
-        }
-      });
+      const { searchRecords } = await loadSearchIndex();
+      const hits = searchRecords(q);
+
       main.innerHTML = `
         <div class="sec-title">Search results</div>
         <div class="sec-sub">${hits.length} match${hits.length === 1 ? '' : 'es'} for “${escHtml(q)}”</div>
@@ -271,7 +252,7 @@ if (searchInput) {
           const el = document.createElement('div');
           el.className = 'search-hit';
           el.innerHTML = `<div class="sh-title">${escHtml(h.title)}</div><div class="sh-meta">${escHtml(h.type)} · ${escHtml(h.meta)}</div>`;
-          el.onclick = () => h.go();
+          el.onclick = () => navigateTo(h.to);
           sr.appendChild(el);
         });
       }

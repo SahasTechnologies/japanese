@@ -1,0 +1,1321 @@
+{
+  "id": 11,
+  "title": "Unit 11",
+  "subtitle": "アルバイト · Part-time jobs: 〜たり〜たり, purpose and comparisons",
+  "kanji": [
+    {
+      "glyph": "語",
+      "sentences": [
+        {
+          "kanji": "フランス語",
+          "kana": "フランスご",
+          "en": "French"
+        },
+        {
+          "kanji": "ドイツ語",
+          "kana": "ドイツご",
+          "en": "German"
+        },
+        {
+          "kanji": "語学",
+          "kana": "ごがく",
+          "en": "language study"
+        },
+        {
+          "kanji": "日本語を はなすことが できます。",
+          "kana": "にほんごを はなすことが できます。",
+          "en": "I can speak Japanese."
+        }
+      ]
+    },
+    {
+      "glyph": "友",
+      "sentences": [
+        {
+          "kanji": "友だち",
+          "kana": "ともだち",
+          "en": "friend"
+        },
+        {
+          "kanji": "友だちの 家ぞく",
+          "kana": "ともだちの かぞく",
+          "en": "friend's family"
+        },
+        {
+          "kanji": "友人",
+          "kana": "ゆうじん",
+          "en": "friend"
+        },
+        {
+          "kanji": "友好",
+          "kana": "ゆうこう",
+          "en": "friendship"
+        }
+      ]
+    },
+    {
+      "glyph": "会",
+      "sentences": [
+        {
+          "kanji": "友だちに 会います。",
+          "kana": "ともだちに あいます。",
+          "en": "I will meet my friend."
+        },
+        {
+          "kanji": "五時に 会いましょう。",
+          "kana": "ごじに あいましょう。",
+          "en": "Let's meet at 5 o'clock."
+        },
+        {
+          "kanji": "会話",
+          "kana": "かいわ",
+          "en": "conversation"
+        },
+        {
+          "kanji": "会ぎ",
+          "kana": "かいぎ",
+          "en": "meeting, conference"
+        }
+      ]
+    },
+    {
+      "glyph": "社",
+      "sentences": [
+        {
+          "kanji": "社会",
+          "kana": "しゃかい",
+          "en": "society"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "en": "company"
+        },
+        {
+          "kanji": "じん社",
+          "kana": "じんじゃ",
+          "en": "shrine"
+        },
+        {
+          "kanji": "社ちょう",
+          "kana": "しゃちょう",
+          "en": "company president / CEO"
+        }
+      ]
+    },
+    {
+      "glyph": "間",
+      "sentences": [
+        {
+          "kanji": "ひる休みの間",
+          "kana": "ひるやすみの あいだ",
+          "en": "during lunchtime"
+        },
+        {
+          "kanji": "ぎん行と えきの間",
+          "kana": "ぎんこうと えきの あいだ",
+          "en": "between the bank and the station"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "en": "time"
+        },
+        {
+          "kanji": "三日間",
+          "kana": "みっかかん",
+          "en": "for three days"
+        },
+        {
+          "kanji": "一時間",
+          "kana": "いちじかん",
+          "en": "for one hour"
+        }
+      ]
+    }
+  ],
+  "phraseChevrons": [
+    {
+      "title": "アルバイト・しごとの ことば",
+      "groups": [
+        {
+          "label": "しごとを さがす",
+          "items": [
+            {
+              "jp": "アルバイト",
+              "kana": "アルバイト",
+              "en": "part-time job"
+            },
+            {
+              "jp": "時きゅう",
+              "kana": "じきゅう",
+              "en": "hourly rate / wage"
+            },
+            {
+              "jp": "しごと",
+              "kana": "しごと",
+              "en": "work"
+            },
+            {
+              "jp": "めんせつ",
+              "kana": "めんせつ",
+              "en": "interview"
+            },
+            {
+              "jp": "お金をためます",
+              "kana": "おかねをためます",
+              "en": "to save money"
+            }
+          ]
+        },
+        {
+          "label": "はたらく",
+          "items": [
+            {
+              "jp": "アルバイトをします",
+              "kana": "アルバイトをします",
+              "en": "to work part-time"
+            },
+            {
+              "jp": "しごとをします",
+              "kana": "しごとをします",
+              "en": "to work at a job"
+            },
+            {
+              "jp": "はたらきます",
+              "kana": "はたらきます",
+              "en": "to work"
+            },
+            {
+              "jp": "なります",
+              "kana": "なります",
+              "en": "to become"
+            },
+            {
+              "jp": "めんせつをうけます",
+              "kana": "めんせつをうけます",
+              "en": "to have an interview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "めんせつ の ことば (interview language)",
+      "groups": [
+        {
+          "label": "はじめに / おわりに",
+          "items": [
+            {
+              "jp": "おはようございます。",
+              "kana": "おはようございます。",
+              "en": "Good morning."
+            },
+            {
+              "jp": "こんにちは。",
+              "kana": "こんにちは。",
+              "en": "Hello."
+            },
+            {
+              "jp": "はじめまして。どうぞよろしくおねがいします。",
+              "kana": "はじめまして。どうぞよろしくおねがいします。",
+              "en": "How do you do? Pleased to meet you."
+            },
+            {
+              "jp": "(どうも)ありがとうございました。しつれいします。",
+              "kana": "ありがとうございました。しつれいします。",
+              "en": "Thank you very much. Goodbye."
+            }
+          ]
+        },
+        {
+          "label": "かくにん する / ことわる",
+          "items": [
+            {
+              "jp": "木曜日の 四時半ですね。",
+              "kana": "もくようびの よじはんですね。",
+              "en": "Thursday at 4:30, right?"
+            },
+            {
+              "jp": "(すみませんが、)木曜日は ちょっと…",
+              "kana": "すみませんが、もくようびは ちょっと…",
+              "en": "(Sorry, but) Thursday is a little difficult…"
+            },
+            {
+              "jp": "月曜日と 火曜日と、どちらの ほうが いいですか。",
+              "kana": "げつようびと かようびと、どちらの ほうが いいですか。",
+              "en": "Which is better for you, Monday or Tuesday?"
+            },
+            {
+              "jp": "月曜日の ほうが いいです。",
+              "kana": "げつようびの ほうが いいです。",
+              "en": "Monday is better."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kanji outside the N5 set: 英・家・町",
+      "groups": [
+        {
+          "label": "英",
+          "items": [
+            {
+              "jp": "英語",
+              "kana": "えいご",
+              "en": "English"
+            },
+            {
+              "jp": "英語で はなします。",
+              "kana": "えいごで はなします。",
+              "en": "I speak in English."
+            },
+            {
+              "jp": "好きな かもくは 英語です。",
+              "kana": "すきな かもくは えいごです。",
+              "en": "The subject I like is English."
+            }
+          ]
+        },
+        {
+          "label": "家",
+          "items": [
+            {
+              "jp": "家の中",
+              "kana": "うちの なか",
+              "en": "inside the house"
+            },
+            {
+              "jp": "家ていか",
+              "kana": "かていか",
+              "en": "home economics"
+            },
+            {
+              "jp": "家ぞく",
+              "kana": "かぞく",
+              "en": "family"
+            },
+            {
+              "jp": "まんが家",
+              "kana": "まんがか",
+              "en": "cartoonist"
+            }
+          ]
+        },
+        {
+          "label": "町",
+          "items": [
+            {
+              "jp": "町の 中心",
+              "kana": "まちの ちゅうしん",
+              "en": "town centre"
+            },
+            {
+              "jp": "一ばん 大きい 町",
+              "kana": "いちばん おおきい まち",
+              "en": "the biggest town"
+            },
+            {
+              "jp": "私の 町",
+              "kana": "わたしの まち",
+              "en": "my town"
+            },
+            {
+              "jp": "みなと町",
+              "kana": "みなとまち",
+              "en": "port town"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "アルバイト広告 の ことば (job advertisement)",
+      "groups": [
+        {
+          "label": "広告から",
+          "items": [
+            {
+              "jp": "アルバイト",
+              "kana": "アルバイト",
+              "en": "part-time job"
+            },
+            {
+              "jp": "インストラクター",
+              "kana": "インストラクター",
+              "en": "instructor"
+            },
+            {
+              "jp": "大ぼしゅう",
+              "kana": "だいぼしゅう",
+              "en": "recruiting widely"
+            },
+            {
+              "jp": "やく",
+              "kana": "やく",
+              "en": "approximately, about"
+            },
+            {
+              "jp": "ぼしゅうしています",
+              "kana": "ぼしゅうしています",
+              "en": "we are recruiting"
+            },
+            {
+              "jp": "明るいせいかく",
+              "kana": "あかるいせいかく",
+              "en": "cheerful personality"
+            },
+            {
+              "jp": "〜に なりませんか",
+              "kana": "になりませんか",
+              "en": "why not become…?"
+            }
+          ]
+        },
+        {
+          "label": "じょうけん",
+          "items": [
+            {
+              "jp": "きかん",
+              "kana": "きかん",
+              "en": "period"
+            },
+            {
+              "jp": "日きゅう",
+              "kana": "にっきゅう",
+              "en": "daily wage"
+            },
+            {
+              "jp": "そのた",
+              "kana": "そのた",
+              "en": "others"
+            },
+            {
+              "jp": "かいわ",
+              "kana": "かいわ",
+              "en": "conversation"
+            },
+            {
+              "jp": "リフト券が もらえます",
+              "kana": "リフトが もらえます",
+              "en": "lift tickets can be provided"
+            },
+            {
+              "jp": "せかい中の",
+              "kana": "せかいじゅうの",
+              "en": "all over the world"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabSections": [
+    {
+      "title": "しごと (jobs) · CORE",
+      "words": [
+        [
+          "会社いん",
+          "かいしゃいん",
+          "company worker"
+        ],
+        [
+          "社ちょう",
+          "しゃちょう",
+          "company president / CEO"
+        ],
+        [
+          "ぶちょう",
+          "ぶちょう",
+          "company manager"
+        ],
+        [
+          "マネージャー",
+          "マネージャー",
+          "manager"
+        ],
+        [
+          "いしゃ",
+          "いしゃ",
+          "doctor"
+        ],
+        [
+          "会けいし",
+          "かいけいし",
+          "accountant"
+        ],
+        [
+          "か手",
+          "かしゅ",
+          "singer"
+        ],
+        [
+          "家ていきょうし",
+          "かていきょうし",
+          "home tutor"
+        ],
+        [
+          "カメラマン",
+          "カメラマン",
+          "photographer"
+        ],
+        [
+          "かんごし",
+          "かんごし",
+          "nurse"
+        ],
+        [
+          "ぎし / エンジニア",
+          "ぎし",
+          "engineer"
+        ],
+        [
+          "きょうし / 先生",
+          "きょうし",
+          "teacher"
+        ],
+        [
+          "ぎん行いん",
+          "ぎんこういん",
+          "banker"
+        ],
+        [
+          "けいかん / けいさつかん",
+          "けいかん",
+          "police officer"
+        ],
+        [
+          "げいじゅつ家",
+          "げいじゅつか",
+          "artist"
+        ],
+        [
+          "けんちく家",
+          "けんちくか",
+          "architect"
+        ],
+        [
+          "コンピュータープログラマー",
+          "コンピュータープログラマー",
+          "computer programmer"
+        ],
+        [
+          "シェフ",
+          "シェフ",
+          "chef"
+        ]
+      ]
+    },
+    {
+      "title": "しごと (jobs) · MORE",
+      "words": [
+        [
+          "じゅうい",
+          "じゅうい",
+          "veterinarian"
+        ],
+        [
+          "しゅふ",
+          "しゅふ",
+          "housewife / househusband"
+        ],
+        [
+          "スポーツインストラクター",
+          "スポーツインストラクター",
+          "sports instructor"
+        ],
+        [
+          "せいじ家",
+          "せいじか",
+          "politician"
+        ],
+        [
+          "せいびし / メカニック",
+          "せいびし",
+          "mechanic"
+        ],
+        [
+          "大学生",
+          "だいがくせい",
+          "university student"
+        ],
+        [
+          "タクシーのうんてん手",
+          "タクシーのうんてんしゅ",
+          "taxi driver"
+        ],
+        [
+          "ツアーガイド",
+          "ツアーガイド",
+          "tour guide"
+        ],
+        [
+          "てんいん",
+          "てんいん",
+          "shop assistant"
+        ],
+        [
+          "にわし",
+          "にわし",
+          "gardener"
+        ],
+        [
+          "はいしゃ",
+          "はいしゃ",
+          "dentist"
+        ],
+        [
+          "はいゆう / 女ゆう",
+          "はいゆう",
+          "actor / actress"
+        ],
+        [
+          "パイロット",
+          "パイロット",
+          "pilot"
+        ],
+        [
+          "はなや",
+          "はなや",
+          "florist"
+        ],
+        [
+          "ひ書",
+          "ひしょ",
+          "personal assistant"
+        ],
+        [
+          "びようし",
+          "びようし",
+          "beautician / hairdresser"
+        ],
+        [
+          "べんごし",
+          "べんごし",
+          "lawyer"
+        ],
+        [
+          "やくざいし",
+          "やくざいし",
+          "pharmacist"
+        ]
+      ]
+    },
+    {
+      "title": "アルバイト・しごとの ことば (work words)",
+      "words": [
+        [
+          "アルバイト",
+          "アルバイト",
+          "part-time job"
+        ],
+        [
+          "時きゅう",
+          "じきゅう",
+          "hourly rate / wage"
+        ],
+        [
+          "しごと",
+          "しごと",
+          "work"
+        ],
+        [
+          "めんせつ",
+          "めんせつ",
+          "interview"
+        ],
+        [
+          "アルバイトをします",
+          "アルバイトをします",
+          "to work part-time"
+        ],
+        [
+          "お金をためます",
+          "おかねをためます",
+          "to save money"
+        ],
+        [
+          "しごとをします",
+          "しごとをします",
+          "to work at a job"
+        ],
+        [
+          "はたらきます",
+          "はたらきます",
+          "to work"
+        ],
+        [
+          "なります",
+          "なります",
+          "to become"
+        ],
+        [
+          "めんせつをうけます",
+          "めんせつをうけます",
+          "to have an interview"
+        ]
+      ]
+    },
+    {
+      "title": "みせ・かいしゃ (shops and companies)",
+      "words": [
+        [
+          "おみやげや",
+          "おみやげや",
+          "gift / souvenir shop"
+        ],
+        [
+          "ふくや",
+          "ふくや",
+          "clothes shop"
+        ],
+        [
+          "ぼうえき会社",
+          "ぼうえきがいしゃ",
+          "international trading company"
+        ],
+        [
+          "りょ行会社",
+          "りょこうがいしゃ",
+          "travel agent"
+        ]
+      ]
+    }
+  ],
+  "qaSections": [
+    {
+      "title": "めんせつ (job interview role-play)",
+      "note": "John is having an interview with Mr Nishimura in Japan via a video call. In an interview the です／ます form is appropriate.",
+      "pairs": [
+        {
+          "q": {
+            "jp": "はじめまして。ジョンと もうします。よろしく おねがいします。",
+            "en": "How do you do? My name is John. Pleased to meet you."
+          },
+          "a": {
+            "jp": "はじめまして。",
+            "en": "How do you do?"
+          }
+        },
+        {
+          "q": {
+            "jp": "ええと、ジョンさんは 何年間 日本語を べんきょうしていますか。",
+            "en": "Um, John, how many years have you been studying Japanese?",
+            "bold": [
+              "何年間"
+            ]
+          },
+          "a": {
+            "jp": "四年間 べんきょうしています。そして、日本に 友だちが いますから、日本語で チャットをしたり、スカイプで 話したり します。",
+            "en": "I have been studying for four years. And because I have friends in Japan, I chat in Japanese and talk on Skype.",
+            "bold": [
+              "四年間",
+              "日本語で"
+            ]
+          }
+        },
+        {
+          "q": {
+            "jp": "すごいですね。スキーは 何さいの 時に はじめましたか。",
+            "en": "That is impressive. When did you start skiing?",
+            "bold": [
+              "何さい"
+            ]
+          },
+          "a": {
+            "jp": "六さいの 時です。おとうとや いもうとに、スキーを おしえることが 好きです。今は スノーボードを することも 上手です。",
+            "en": "When I was six. I like teaching my younger brother and sister to ski. Now I am also good at snowboarding.",
+            "bold": [
+              "おしえる"
+            ]
+          }
+        },
+        {
+          "q": {
+            "jp": "ええと、ジョンさんは どうして 日本語を べんきょうしていますか。",
+            "en": "Um, John, why are you studying Japanese?"
+          },
+          "a": {
+            "jp": "日本の 会社で はたらくために、いっしょうけんめい 日本語を べんきょうしています。",
+            "en": "I am studying Japanese hard in order to work at a Japanese company.",
+            "bold": [
+              "はたらくために"
+            ]
+          }
+        },
+        {
+          "q": {
+            "jp": "アルバイトの間 どこに 住みますか。",
+            "en": "I see. Um, John, where will you live during the part-time job?",
+            "bold": [
+              "アルバイトの"
+            ]
+          },
+          "a": {
+            "jp": "スキー場の ちかくの 町に、友だちの 家が あります。ですから、そこに 住みます。",
+            "en": "My friend's house is in the town near the ski resort. So I will live there.",
+            "bold": [
+              "町に"
+            ]
+          }
+        },
+        {
+          "q": {
+            "jp": "ああ、それは べんりですね。じゃあ、ジョンさん、何か しつもんが ありますか。",
+            "en": "Ah, that is convenient. So, John, do you have any questions?"
+          },
+          "a": {
+            "jp": "あのう、えっと、休みは 何曜日ですか。",
+            "en": "Um, well, which days am I off?"
+          }
+        },
+        {
+          "q": {
+            "jp": "月曜日と 火曜日と、どちらの ほうが いいですか。",
+            "en": "Which is better for you, Monday or Tuesday?",
+            "bold": [
+              "どちらの"
+            ]
+          },
+          "a": {
+            "jp": "えっと、そうですね。月曜日の ほうが いいです。",
+            "en": "Um, let me think. Monday is better.",
+            "bold": [
+              "ほうが"
+            ]
+          }
+        },
+        {
+          "q": {
+            "jp": "はい、わかりました。じゃ、ジョンさん、けっかは メールで おくります。",
+            "en": "Yes, I understand. So, John, we will send the results by email.",
+            "bold": [
+              "けっか"
+            ]
+          },
+          "a": {
+            "jp": "よろしく おねがいします。では、しつれいします。",
+            "en": "Thank you very much. Goodbye.",
+            "bold": [
+              "では"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "ぶんぽう ポイント1: 〜たり〜たり します",
+      "note": "Workbook p.233. The て form lists all of the activities in order. The たり form lists some of them, without saying they are all of them or that they happened in that order.",
+      "pattern": {
+        "rows": [
+          [
+            "ます",
+            "食べます",
+            "食べて (て form: all, in order)",
+            "食べたり (たり form: some of them)"
+          ]
+        ]
+      },
+      "table": {
+        "headers": [
+          "Deck example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "日本で 買いものを したり、レストランで 日本食を 食べたり したいです。",
+            "In Japan, I want to do things like go shopping and eat Japanese food at restaurants."
+          ],
+          [
+            "毎あさ、あさごはんを 食べて、学校に 行きます。",
+            "Every morning, I eat breakfast and go to school."
+          ],
+          [
+            "ご前中は ジョギングを したり、テレビを 見たり します。",
+            "In the morning, I do things like jogging and watching television."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "たり form と て form: グループ1 (〜います)",
+      "note": "Workbook p.234. Group 1 verbs change the last kana of the ます form according to this table.",
+      "table": {
+        "headers": [
+          "ます form ends in",
+          "て form",
+          "た form"
+        ],
+        "rows": [
+          [
+            "い",
+            "って",
+            "った"
+          ],
+          [
+            "ち",
+            "って",
+            "った"
+          ],
+          [
+            "り",
+            "って",
+            "った"
+          ],
+          [
+            "き",
+            "いて",
+            "いた"
+          ],
+          [
+            "ぎ",
+            "いで",
+            "いだ"
+          ],
+          [
+            "し",
+            "して",
+            "した"
+          ],
+          [
+            "に",
+            "んで",
+            "んだ"
+          ],
+          [
+            "び",
+            "んで",
+            "んだ"
+          ],
+          [
+            "み",
+            "んで",
+            "んだ"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "たり form と て form: グループ2・3",
+      "note": "Workbook p.234. Group 2 verbs drop ます and add て／た. The two irregular verbs are shown at the bottom.",
+      "table": {
+        "headers": [
+          "ます",
+          "て form",
+          "た form"
+        ],
+        "rows": [
+          [
+            "食べます",
+            "食べて",
+            "食べた"
+          ],
+          [
+            "見ます",
+            "見て",
+            "見た"
+          ],
+          [
+            "します",
+            "して",
+            "した"
+          ],
+          [
+            "来ます",
+            "来て",
+            "来た"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント2: 〜ために (purpose)",
+      "note": "Workbook p.236. Purpose: in order to ~ / for ~ing. A dictionary-form verb goes before ために.",
+      "pattern": {
+        "rows": [
+          [
+            "Vる",
+            "見る + ために",
+            "えいがを 見るために、時間を しらべます。"
+          ]
+        ]
+      },
+      "table": {
+        "headers": [
+          "Deck example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "えいがを 見るために、時間を しらべます。",
+            "In order to watch a movie, I check the time."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント3: 〜の ほうが 〜より",
+      "note": "Workbook p.241. When you answer A と B と、どちらの ほうが adjective ですか, your choice goes with の ほうが and the other thing takes より. 〜より can come first, as long as your choice goes with の ほうが.",
+      "pattern": {
+        "rows": [
+          [
+            "Q",
+            "A と B と、どちらの ほうが 大きいですか",
+            "日本と オーストラリアと、どちらの ほうが 大きいですか。"
+          ],
+          [
+            "A1",
+            "B の ほうが A より 大きいです",
+            "(日本より) オーストラリアの ほうが 大きいです。"
+          ],
+          [
+            "A2",
+            "B の ほうが 大きいです",
+            "オーストラリアの ほうが 大きいです。"
+          ],
+          [
+            "swap",
+            "B の ほうが (A より) 大きいです",
+            "オーストラリアの ほうが (日本より) 大きいです。"
+          ]
+        ]
+      },
+      "table": {
+        "headers": [
+          "Deck example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "ひこうきと しんかんせんと、どちらの ほうが べんりですか。",
+            "Which is more convenient, the plane or the shinkansen?"
+          ],
+          [
+            "しんかんせんの ほうが ひこうきより べんりです。",
+            "The shinkansen is more convenient than the plane."
+          ],
+          [
+            "しんかんせんの ほうが べんりです。",
+            "The shinkansen is more convenient."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント4: comparing two actions",
+      "note": "Comparing two actions uses dictionary-form verbs in place of the nouns, with の in the question. The answer uses dictionary-form verb + ほうが, without の.",
+      "pattern": {
+        "rows": [
+          [
+            "Q",
+            "Vる のと Vる のと、どちらの ほうが たのしいですか",
+            "テニスを 見るのと (テニスを)するのと、どちらの ほうが たのしいですか。"
+          ],
+          [
+            "A",
+            "Vる ほうが たのしいです",
+            "テニスを するほうが たのしいです。"
+          ]
+        ]
+      },
+      "table": {
+        "headers": [
+          "Deck example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "テニスを 見るのと (テニスを)するのと、どちらの ほうが たのしいですか。",
+            "Which is more fun, watching tennis or playing (tennis)?"
+          ],
+          [
+            "テニスを するほうが たのしいです。",
+            "Playing tennis is more fun."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント5: いちばん (superlative)",
+      "note": "Comparing more than two things in a similar group: Group の 中で、noun が いちばん adjective です。",
+      "pattern": {
+        "rows": [
+          [
+            "Group",
+            "Group の 中で、noun が いちばん adjective です",
+            "食べものの 中で、ピザが いちばん おいしいです。"
+          ]
+        ]
+      },
+      "table": {
+        "headers": [
+          "Deck example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "食べものの 中で、ピザが いちばん おいしいです。",
+            "Among foods, pizza is the most delicious."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "おじぎの マニュアル (bowing manual)",
+      "note": "The three bows in the deck. In an interview the です／ます form is appropriate, and so is a polite bow.",
+      "table": {
+        "headers": [
+          "Bow",
+          "Used when",
+          "Look",
+          "Angle"
+        ],
+        "rows": [
+          [
+            "Frank greeting",
+            "Passing by people, or as a casual greeting",
+            "3 metres in front",
+            "15° slight bow / nod"
+          ],
+          [
+            "General greeting",
+            "Welcoming guests",
+            "2 metres in front",
+            "30° courteous bow"
+          ],
+          [
+            "Showing great respect",
+            "Thanking people for a gift or favour, or apologising to them",
+            "1 metre in front",
+            "45° deep bow"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "めんせつ: personal details",
+      "table": {
+        "headers": [
+          "Personal details",
+          "Japanese"
+        ],
+        "rows": [
+          [
+            "Name",
+            "私／ぼくは name です。"
+          ],
+          [
+            "Where and what you study",
+            "School で subject を べんきょうしています。 / School で subject の べんきょうを しています。"
+          ],
+          [
+            "How long you have been studying",
+            "Subject の べんきょうを number of years 年間ぐらい／years 年半 しています。"
+          ],
+          [
+            "The skills, experience or qualities that make you a suitable employee",
+            "Skill が すこし 上手に なりました。 / あかるい せいかくです。 / Noun が 好きです。 / Number of years 年前に アルバイトを しました。 / 日本語を すこし はなすことが できます。"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "めんせつ: finding out about the job",
+      "table": {
+        "headers": [
+          "You want to know",
+          "Japanese"
+        ],
+        "rows": [
+          [
+            "When",
+            "しごとは 何曜日ですか。"
+          ],
+          [
+            "Hours",
+            "何時から 何時までですか。"
+          ],
+          [
+            "Hourly wages",
+            "時きゅうは いくらですか。"
+          ],
+          [
+            "Starting date",
+            "いつから できますか。 / いつから はたらくことが できますか。"
+          ],
+          [
+            "Type of job",
+            "しごとは 何ですか。"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "めんせつ: other strategies",
+      "table": {
+        "headers": [
+          "Stage",
+          "Japanese"
+        ],
+        "rows": [
+          [
+            "Opening the interview",
+            "おはようございます／こんにちは。 / はじめまして。どうぞ よろしく おねがいします。"
+          ],
+          [
+            "Closing the interview",
+            "(どうも) ありがとうございました。しつれいします。"
+          ],
+          [
+            "Confirming that you have heard the information correctly (use particle ね)",
+            "木曜日の 四時半ですね。"
+          ],
+          [
+            "If the job requirements are not suitable, mentioning this politely",
+            "(すみませんが、) 木曜日は ちょっと…"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "アルバイト広告: SPSS スノー・プロスキースクール",
+      "note": "John is looking for a holiday job and finds this advertisement on a Japanese website: 冬のアルバイト、スキーインストラクター大募集.",
+      "table": {
+        "headers": [
+          "Ad line / アルバイトについて",
+          "Japanese"
+        ],
+        "rows": [
+          [
+            "Ad lines",
+            "スキーや スノーボードが 大好きな人！ 子どもが 好きな人！ / 男女 やく20人の インストラクターを 募集しています。 / 明るい せいかくで、おしえることが 上手な人！ / スノー・プロスキースクールの スタッフに なりませんか？"
+          ],
+          [
+            "仕事について",
+            "①スキーインストラクター (小学生や 中学生に おしえます)"
+          ],
+          [
+            "期間",
+            "12月20日から 1月24日まで"
+          ],
+          [
+            "仕事時間",
+            "8:30〜16:30"
+          ],
+          [
+            "日給",
+            "6,000円〜10,000円"
+          ],
+          [
+            "その他",
+            "日本語の 会話が べんきょうできます / 日本人スタッフに 英語を おしえて ください / リフト券が もらえます / せかい中の 友だちが できます / ひまな時に スキー／スノーボードを することが できます"
+          ],
+          [
+            "しつもん",
+            "マネージャー: 西村じゅん / 電話ばんごう: 8993 2459 / けいたい電話: 0909 133 256 / メール: nishimura.j@spss.co.jp"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Quizlet · Obento Supreme Unit 11",
+      "note": "The deck splits the unit into three Quizlet sets.",
+      "table": {
+        "headers": [
+          "Set",
+          "Covers"
+        ],
+        "rows": [
+          [
+            "Level 1",
+            "Quizlet U11 · Level 1 (occupations)"
+          ],
+          [
+            "Level 2",
+            "Quizlet U11 · Level 2 (Kanji & sentences)"
+          ],
+          [
+            "Level 3",
+            "Quizlet U11 · Level 3 (ALL)"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Comparing 〜たり、〜たりします with the て form",
+      "paragraphs": [
+        "The て form lists all of the activities in order.",
+        "The たり form lists some of the activities, without saying that they are all of them or that they happened in that order."
+      ],
+      "examples": [
+        {
+          "jp": "毎あさ、あさごはんを 食べて、学校に 行きます。",
+          "en": "Every morning, I eat breakfast and go to school. (て form)"
+        },
+        {
+          "jp": "ご前中は ジョギングを したり、テレビを 見たり します。",
+          "en": "In the morning, I do things like jogging and watching television. (たり form)"
+        }
+      ]
+    },
+    {
+      "title": "Purpose: 〜ために",
+      "paragraphs": [
+        "A dictionary-form verb + ために means in order to ~ / for ~ing.",
+        "The purpose comes before the thing you do: えいがを 見るために、時間を しらべます。"
+      ],
+      "examples": [
+        {
+          "jp": "えいがを 見るために、時間を しらべます。",
+          "en": "In order to watch a movie, I check the time."
+        }
+      ]
+    },
+    {
+      "title": "Comparing: 〜の ほうが、〜より、いちばん",
+      "paragraphs": [
+        "In A と B と、どちらの ほうが 〜ですか, your choice takes の ほうが and the other thing takes より.",
+        "〜より can come first, as long as your choice goes with の ほうが.",
+        "To compare two actions, use a dictionary-form verb + の in the question and the verb + ほうが in the answer.",
+        "For three or more things in the same group, use Group の 中で、noun が いちばん 〜です。"
+      ],
+      "examples": [
+        {
+          "jp": "しんかんせんの ほうが ひこうきより べんりです。",
+          "en": "The shinkansen is more convenient than the plane."
+        },
+        {
+          "jp": "テニスを するほうが たのしいです。",
+          "en": "Playing tennis is more fun."
+        },
+        {
+          "jp": "食べものの 中で、ピザが いちばん おいしいです。",
+          "en": "Among foods, pizza is the most delicious."
+        }
+      ]
+    },
+    {
+      "title": "Politeness in an interview",
+      "paragraphs": [
+        "There are different levels of politeness in Japanese. In a job interview the です／ます form is appropriate.",
+        "Use もうします to give your name politely, and finish with よろしく おねがいします. Close with ありがとうございました。しつれいします。",
+        "Use the particle ね to confirm information you have heard, and (すみませんが、) 〜は ちょっと… to decline unsuitable conditions politely."
+      ],
+      "examples": [
+        {
+          "jp": "はじめまして。ジョンと もうします。よろしく おねがいします。",
+          "en": "How do you do? My name is John. Pleased to meet you."
+        },
+        {
+          "jp": "木曜日の 四時半ですね。",
+          "en": "Thursday at 4:30, right?"
+        }
+      ]
+    }
+  ]
+}

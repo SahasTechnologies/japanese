@@ -1,6 +1,7 @@
-import courseworkData from '../data/coursework.json' with { type: 'json' };
+import courseworkIndex from '../data/coursework-index.json' with { type: 'json' };
+import { loadCourseworkUnit } from '../data/courseworkData.js';
 import kanjiData from '../data/kanji.json' with { type: 'json' };
-const { UNITS } = courseworkData;
+const { UNITS } = courseworkIndex;
 const { KANJI, RADICALS } = kanjiData;
 import { speakWithBtn } from '../utils/tts.js';
 import { shuffle, jpNum } from '../utils/helpers.js';
@@ -25,9 +26,13 @@ let navigate = null; // set by renderCoursework(navigate)
 let openVocabWord = null; // [expr, reading, meaning] currently expanded, coursework vocab
 
 /** Allow Home (or anywhere) to jump straight to a specific unit */
-export function openUnit(id) {
-  selUnit = UNITS.find(u => u.id === id) || null;
+export async function openUnit(id) {
   openVocabWord = null;
+  if (id == null) {
+    selUnit = null;
+    return;
+  }
+  selUnit = await loadCourseworkUnit(id);
 }
 
 export function renderCoursework(nav) {
@@ -55,12 +60,12 @@ function renderUnitList() {
   const main = document.getElementById('main');
   main.innerHTML = `
     <div class="sec-title">Coursework</div>
-    <div class="sec-sub">Your class units, 1–12 — kanji, sentence examples, grammar Q&amp;A, vocabulary, quizzes and writing practice for each.</div>
+    <div class="sec-sub">Your class units, 1–12, kanji, sentence examples, grammar Q&amp;A, vocabulary, quizzes and writing practice for each.</div>
     <div class="cw-unit-grid" id="cwug"></div>`;
 
   const grid = document.getElementById('cwug');
   UNITS.forEach(u => {
-    const has = unitHasContent(u);
+    const has = u.hasContent;
     const tile = document.createElement('button');
     tile.type = 'button';
     tile.className = 'cw-unit-tile' + (has ? '' : ' empty');
@@ -68,7 +73,25 @@ function renderUnitList() {
       <div class="cw-unit-num" lang="ja">${jpNum(u.id)}</div>
       <div class="cw-unit-title">${esc(u.title)}</div>
       <div class="cw-unit-sub">${esc(u.subtitle)}</div>`;
-    tile.onclick = () => { selUnit = u; renderCoursework(); window.scrollTo({ top: 0, behavior: 'instant' }); };
+    tile.onclick = async () => {
+      grid.querySelectorAll('button').forEach(button => { button.disabled = true; });
+      main.innerHTML = `<div class="sec-title">Loading ${esc(u.title)}…</div>`;
+      try {
+        await openUnit(u.id);
+        renderCoursework();
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      } catch (error) {
+        main.innerHTML = `<div class="sec-title">That unit didn’t load</div>
+          <div class="sec-sub">${esc(error?.message || error)}</div>
+          <button class="btn primary" id="cw-unit-retry">Try again</button>
+          <button class="btn" id="cw-unit-back">All units</button>`;
+        document.getElementById('cw-unit-back').onclick = () => renderUnitList();
+        document.getElementById('cw-unit-retry').onclick = () => {
+          renderUnitList();
+          document.getElementById('cwug')?.querySelector(`button:nth-child(${u.id})`)?.click();
+        };
+      }
+    };
     grid.appendChild(tile);
   });
 }
@@ -108,7 +131,7 @@ function lineSpeaker(jp) {
 function kanjiCardHtml(entry) {
   const k = kanjiByGlyph[entry.glyph];
   if (!k) return '';
-  const rad = RADICALS[k[4]] || ['—', ''];
+  const rad = RADICALS[k[4]] || ['-', ''];
   return `
     <div class="cw-kanji-card card">
       <div class="cw-kanji-top">
@@ -350,14 +373,13 @@ function renderUnitDetail() {
       html += `<div class="btnrow" style="justify-content:flex-start;margin-bottom:18px;flex-wrap:wrap">
         <button class="btn primary" id="cw-practice-btn"><ion-icon name="pencil-outline"></ion-icon> Practice</button>
         <button class="btn" id="cw-quiz-btn"><ion-icon name="help-circle-outline"></ion-icon> Quiz this unit</button>
-        <button class="btn" id="cw-flash-btn"><ion-icon name="albums-outline"></ion-icon> Flashcards</button>
         <button class="btn" id="cw-srs-btn"><ion-icon name="layers-outline"></ion-icon> SRS review</button>
         ${pool.length >= 8 ? `<button class="btn red" id="cw-mock-btn"><ion-icon name="school-outline"></ion-icon> Unit mock test</button>` : ''}
       </div>
-      <div id="cw-tool-area" style="margin-bottom:24px"></div>`;
+`;
     }
 
-    if (u.kanji.length) {
+    if ((u.kanji || []).length) {
       html += `<div class="kg-label">Kanji</div>
         <div class="cw-kanji-list">${u.kanji.map(kanjiCardHtml).join('')}</div>`;
     }
@@ -369,7 +391,7 @@ function renderUnitDetail() {
       html += `<div class="kg-label">Vocabulary</div>
         <div class="cw-section-list">${u.vocabSections.map(vocabCardsHtml).join('')}</div>`;
     }
-    if (u.qaSections.length || (u.grammarPractice || []).length || (u.grammarNotes || []).length) {
+    if ((u.qaSections || []).length || (u.grammarPractice || []).length || (u.grammarNotes || []).length) {
       html += `<div class="kg-label">Grammar</div>
         <div class="glist cw-glist">
           ${u.qaSections.map(qaCardHtml).join('')}
@@ -418,7 +440,7 @@ function renderUnitDetail() {
     };
   });
 
-  // Grammar accordion cards — same interaction as the JLPT Grammar page
+  // Grammar accordion cards, same interaction as the JLPT Grammar page
   main.querySelectorAll('.cw-gcard').forEach(card => {
     const header = card.querySelector('.gcard-header');
     const body = card.querySelector('.gcard-body');
@@ -433,7 +455,7 @@ function renderUnitDetail() {
     header.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') toggle(); };
   });
 
-  // Fill-in practice items — reveal a suggested answer, self-checked
+  // Fill-in practice items, reveal a suggested answer, self-checked
   main.querySelectorAll('.cw-practice-item').forEach(item => {
     const btn = item.querySelector('[data-role="reveal"]');
     const ans = item.querySelector('[data-role="answer"]');
@@ -446,15 +468,11 @@ function renderUnitDetail() {
     };
   });
 
-  const toolArea = document.getElementById('cw-tool-area');
   const onDone = (s, t) => updateBest('coursework-' + u.id, s, t);
 
   const quizBtn = document.getElementById('cw-quiz-btn');
   if (quizBtn) quizBtn.onclick = () =>
     runFullQuiz(unitQuizQuestions(u), { onDone, onExit: renderUnitDetail, backLabel: `← ${u.title}` });
-
-  const flashBtn = document.getElementById('cw-flash-btn');
-  if (flashBtn) flashBtn.onclick = () => renderUnitFlashcards(toolArea, pool);
 
   const srsBtn2 = document.getElementById('cw-srs-btn');
   if (srsBtn2) {
@@ -473,13 +491,14 @@ function renderUnitDetail() {
         id,
         front: `<span class="big-kana">${esc(k.glyph)}</span>`,
         back: `<div class="srs-meaning">${esc(info[3] || '')}</div><div class="srs-sub">${esc([info[1], info[2]].filter(Boolean).join(' · '))}</div>`,
+        speak: k.glyph,
       });
     });
     const srsIds = srsCards.map(c => c.id);
     const sc2 = srsCounts(srsIds);
     srsBtn2.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${sc2.due + sc2.fresh}</b>`;
     srsBtn2.onclick = () => mountSrsReview({
-      title: `${u.title} — spaced repetition`,
+      title: `${u.title}, spaced repetition`,
       cards: srsCards,
       queue: srsQueue(srsIds),
       onExit: renderUnitDetail,
@@ -495,38 +514,4 @@ function renderUnitDetail() {
   const mockBtn = document.getElementById('cw-mock-btn');
   if (mockBtn) mockBtn.onclick = () =>
     renderUnitMockTest(u, { onDone: (s, t) => updateBest('coursework-mock-' + u.id, s, t), onExit: renderUnitDetail });
-}
-
-/** Lightweight flip-card viewer for a unit's vocab pool (reuses the global .fc-card styles). */
-function renderUnitFlashcards(container, pool) {
-  const cards = shuffle(pool);
-  let idx = 0, flipped = false;
-
-  function draw() {
-    if (idx >= cards.length) {
-      container.innerHTML = `<div class="card fc-done"><p>Deck finished — nice work!</p>
-        <button class="btn primary" id="cwf-restart">Shuffle &amp; restart</button></div>`;
-      document.getElementById('cwf-restart').onclick = () => { idx = 0; flipped = false; renderUnitFlashcards(container, pool); };
-      return;
-    }
-    const c = cards[idx];
-    container.innerHTML = `
-      <div class="fc-stats"><span>Card ${idx + 1} / ${cards.length}</span></div>
-      <div class="fc-card ${flipped ? 'flipped' : ''}" id="cwf-card" role="button" tabindex="0">
-        <div class="fc-face fc-front"><span class="fc-jp">${esc(c[0])}</span></div>
-        <div class="fc-face fc-back"><span class="fc-en">${esc(c[2])}</span><div class="fc-sub">${esc(c[1])}</div></div>
-      </div>
-      <div class="btnrow" style="margin-top:16px;justify-content:center">
-        <button class="btn" id="cwf-speak"><ion-icon name="volume-high-outline"></ion-icon> Listen</button>
-        <button class="btn" id="cwf-flip"><ion-icon name="sync-outline"></ion-icon> Flip</button>
-        <button class="btn primary" id="cwf-next">Next →</button>
-      </div>`;
-    const flip = () => { flipped = !flipped; document.getElementById('cwf-card').classList.toggle('flipped', flipped); };
-    document.getElementById('cwf-card').onclick = flip;
-    document.getElementById('cwf-flip').onclick = flip;
-    const cwfSpeak = document.getElementById('cwf-speak');
-    if (cwfSpeak) cwfSpeak.onclick = () => speakWithBtn(c[0], cwfSpeak);
-    document.getElementById('cwf-next').onclick = () => { idx++; flipped = false; draw(); };
-  }
-  draw();
 }

@@ -85,7 +85,7 @@ export async function importProgressString(str) {
       return { ok: false, error: 'Backup is damaged or incomplete.' };
     }
     return { ok: true, state: payload.p };
-  } catch (_) {
-    return { ok: false, error: 'Could not decrypt this file — it may be corrupted or edited.' };
+  } catch {
+    return { ok: false, error: 'Could not decrypt this file, it may be corrupted or edited.' };
   }
 }

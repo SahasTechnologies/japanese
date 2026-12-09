@@ -1,0 +1,76 @@
+{
+  "UNITS": [
+    {
+      "id": 1,
+      "title": "Unit 1",
+      "subtitle": "ゆきさんのカラオケパーティー · Telling the time (何・時・分・半)",
+      "hasContent": true
+    },
+    {
+      "id": 2,
+      "title": "Unit 2",
+      "subtitle": "ひっこし · Rooms, furniture & where things are",
+      "hasContent": true
+    },
+    {
+      "id": 3,
+      "title": "Unit 3",
+      "subtitle": "わたしの学校 · School life, subjects & comparisons",
+      "hasContent": true
+    },
+    {
+      "id": 4,
+      "title": "Unit 4",
+      "subtitle": "きせつ · Seasons, seasonal activities & weather",
+      "hasContent": true
+    },
+    {
+      "id": 5,
+      "title": "Unit 5",
+      "subtitle": "かいもの · Shopping, large numbers & requests",
+      "hasContent": true
+    },
+    {
+      "id": 6,
+      "title": "Unit 6",
+      "subtitle": "いただきます · Ordering food, counters & the て form",
+      "hasContent": true
+    },
+    {
+      "id": 7,
+      "title": "Unit 7",
+      "subtitle": "どんな人 · Describing people: appearance, personality & clothing",
+      "hasContent": true
+    },
+    {
+      "id": 8,
+      "title": "Unit 8",
+      "subtitle": "ホームステイ · Homestay: permission, prohibition & reasons",
+      "hasContent": true
+    },
+    {
+      "id": 9,
+      "title": "Unit 9",
+      "subtitle": "まっすぐ 行きます · Directions: going straight, turning, crossing & compass points",
+      "hasContent": true
+    },
+    {
+      "id": 10,
+      "title": "Unit 10",
+      "subtitle": "スポーツヒーロー · Sports hero: the dictionary form, 〜ことが 好き／上手／できます",
+      "hasContent": true
+    },
+    {
+      "id": 11,
+      "title": "Unit 11",
+      "subtitle": "アルバイト · Part-time jobs: 〜たり〜たり, purpose and comparisons",
+      "hasContent": true
+    },
+    {
+      "id": 12,
+      "title": "Unit 12",
+      "subtitle": "Coming soon",
+      "hasContent": false
+    }
+  ]
+}

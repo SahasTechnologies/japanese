@@ -1,0 +1,685 @@
+{
+  "id": 8,
+  "title": "Unit 8",
+  "subtitle": "ホームステイ · Homestay: permission, prohibition & reasons",
+  "kanji": [
+    {
+      "glyph": "私",
+      "sentences": [
+        {
+          "kanji": "私の",
+          "kana": "わたしの",
+          "en": "my / mine"
+        },
+        {
+          "kanji": "私たち",
+          "kana": "わたしたち",
+          "en": "we"
+        },
+        {
+          "kanji": "私立学校",
+          "kana": "しりつがっこう",
+          "en": "private school"
+        },
+        {
+          "kanji": "私の 家は 駅の 近くです。",
+          "kana": "わたしの いえは えきの ちかくです。",
+          "en": "My house is near the station."
+        },
+        {
+          "kanji": "私も 一緒に 行きたいです。",
+          "kana": "わたしも いっしょに いきたいです。",
+          "en": "I want to go too."
+        }
+      ]
+    },
+    {
+      "glyph": "男",
+      "sentences": [
+        {
+          "kanji": "男の人",
+          "kana": "おとこのひと",
+          "en": "man"
+        },
+        {
+          "kanji": "男の子",
+          "kana": "おとこのこ",
+          "en": "boy"
+        },
+        {
+          "kanji": "男の 子が 二人 います。",
+          "kana": "おとこの こが ふたり います。",
+          "en": "There are two boys."
+        },
+        {
+          "kanji": "あの 男の人は 先生です。",
+          "kana": "あの おとこのひとは せんせいです。",
+          "en": "That man is a teacher."
+        }
+      ]
+    },
+    {
+      "glyph": "女",
+      "sentences": [
+        {
+          "kanji": "女の人",
+          "kana": "おんなのひと",
+          "en": "woman"
+        },
+        {
+          "kanji": "女の子",
+          "kana": "おんなのこ",
+          "en": "girl"
+        },
+        {
+          "kanji": "女の 子は 静かです。",
+          "kana": "おんなの こは しずかです。",
+          "en": "The girl is quiet."
+        },
+        {
+          "kanji": "女の 友達と 映画を 見ました。",
+          "kana": "おんなの ともだちと えいがを みました。",
+          "en": "I watched a movie with my female friend."
+        }
+      ]
+    },
+    {
+      "glyph": "書",
+      "sentences": [
+        {
+          "kanji": "手がみを 書きます。",
+          "kana": "てがみを かきます。",
+          "en": "I (will) write a letter."
+        },
+        {
+          "kanji": "書いて います。",
+          "kana": "かいて います。",
+          "en": "I am writing."
+        },
+        {
+          "kanji": "書道",
+          "kana": "しょどう",
+          "en": "calligraphy"
+        },
+        {
+          "kanji": "漢字を 書くのが 好きです。",
+          "kana": "かんじを かくのが すきです。",
+          "en": "I like writing kanji."
+        },
+        {
+          "kanji": "名前を ここに 書いて ください。",
+          "kana": "なまえを ここに かいて ください。",
+          "en": "Please write your name here."
+        }
+      ]
+    },
+    {
+      "glyph": "見",
+      "sentences": [
+        {
+          "kanji": "テレビを 見ます。",
+          "kana": "テレビを みます。",
+          "en": "I (will) watch TV."
+        },
+        {
+          "kanji": "見えます。",
+          "kana": "みえます。",
+          "en": "It is visible."
+        },
+        {
+          "kanji": "見せます。",
+          "kana": "みせます。",
+          "en": "I will show (it)."
+        },
+        {
+          "kanji": "映画を 見に 行きます。",
+          "kana": "えいがを みに いきます。",
+          "en": "I'm going to see a movie."
+        },
+        {
+          "kanji": "ちょっと 見て ください。",
+          "kana": "ちょっと みて ください。",
+          "en": "Please take a look."
+        }
+      ]
+    },
+    {
+      "glyph": "聞",
+      "sentences": [
+        {
+          "kanji": "CDを 聞きます。",
+          "kana": "CDを ききます。",
+          "en": "I (will) listen to a CD."
+        },
+        {
+          "kanji": "聞こえます。",
+          "kana": "きこえます。",
+          "en": "It is audible."
+        },
+        {
+          "kanji": "聞いて います。",
+          "kana": "きいて います。",
+          "en": "I am listening."
+        },
+        {
+          "kanji": "音楽を 聞きます。",
+          "kana": "おんがくを ききます。",
+          "en": "I listen to music."
+        },
+        {
+          "kanji": "先生に 聞いて ください。",
+          "kana": "せんせいに きいて ください。",
+          "en": "Please ask the teacher."
+        }
+      ]
+    },
+    {
+      "glyph": "父",
+      "sentences": [
+        {
+          "kanji": "お父さん",
+          "kana": "おとうさん",
+          "en": "father/dad (polite)"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "en": "my father (humble)"
+        },
+        {
+          "kanji": "父は 会社員です。",
+          "kana": "ちちは かいしゃいんです。",
+          "en": "My father is an office worker."
+        },
+        {
+          "kanji": "父と 散歩します。",
+          "kana": "ちちと さんぽします。",
+          "en": "I take walks with my father."
+        }
+      ]
+    },
+    {
+      "glyph": "母",
+      "sentences": [
+        {
+          "kanji": "お母さん",
+          "kana": "おかあさん",
+          "en": "mother/mum (polite)"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "en": "my mother (humble)"
+        },
+        {
+          "kanji": "母は 料理が 上手です。",
+          "kana": "ははは りょうりが じょうずです。",
+          "en": "My mother is a good cook."
+        },
+        {
+          "kanji": "母に プレゼントを 送ります。",
+          "kana": "ははに プレゼントを おくります。",
+          "en": "I'll send my mother a present."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [
+    {
+      "title": "Before and after",
+      "groups": [
+        {
+          "label": "前に (まえに), before",
+          "items": [
+            {
+              "jp": "あさごはんの 前に",
+              "kana": "あさごはんの まえに",
+              "en": "before breakfast"
+            }
+          ]
+        },
+        {
+          "label": "あとで, after",
+          "items": [
+            {
+              "jp": "ばんごはんの あとで",
+              "kana": "ばんごはんの あとで",
+              "en": "after dinner"
+            },
+            {
+              "jp": "ほうかご",
+              "kana": "ほうかご",
+              "en": "after school (special word, no need for 学校のあとで)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabSections": [
+    {
+      "title": "Places & rules",
+      "words": [
+        [
+          "きょうしつ",
+          "きょうしつ",
+          "classroom"
+        ],
+        [
+          "げんかん",
+          "げんかん",
+          "entrance"
+        ],
+        [
+          "校てい",
+          "こうてい",
+          "schoolyard"
+        ],
+        [
+          "たたみの へや",
+          "たたみの へや",
+          "tatami room"
+        ],
+        [
+          "じゅぎょう",
+          "じゅぎょう",
+          "lessons"
+        ],
+        [
+          "じゅぎょう中",
+          "じゅぎょうちゅう",
+          "during lessons / in class"
+        ],
+        [
+          "きそく",
+          "きそく",
+          "rules"
+        ],
+        [
+          "こうそく",
+          "こうそく",
+          "school rules"
+        ],
+        [
+          "けいたいでんわ",
+          "けいたいでんわ",
+          "mobile phone"
+        ],
+        [
+          "けしょう",
+          "けしょう",
+          "make-up"
+        ],
+        [
+          "げたばこ／くつばこ",
+          "げたばこ／くつばこ",
+          "shoe box"
+        ],
+        [
+          "せいふく",
+          "せいふく",
+          "uniform"
+        ],
+        [
+          "マニキュア",
+          "マニキュア",
+          "nail polish"
+        ]
+      ]
+    },
+    {
+      "title": "Family (polite / humble)",
+      "words": [
+        [
+          "お父さん",
+          "おとうさん",
+          "father/dad (polite)"
+        ],
+        [
+          "父",
+          "ちち",
+          "my father (humble)"
+        ],
+        [
+          "お母さん",
+          "おかあさん",
+          "mother/mum (polite)"
+        ],
+        [
+          "母",
+          "はは",
+          "my mother (humble)"
+        ]
+      ]
+    },
+    {
+      "title": "Verbs",
+      "words": [
+        [
+          "洗います",
+          "あらいます",
+          "to wash"
+        ],
+        [
+          "いれます",
+          "いれます",
+          "to put in"
+        ],
+        [
+          "おきます",
+          "おきます",
+          "to get up"
+        ],
+        [
+          "おふろに はいります",
+          "おふろに はいります",
+          "to have a bath"
+        ],
+        [
+          "おしえます",
+          "おしえます",
+          "to teach"
+        ],
+        [
+          "しゃべります",
+          "しゃべります",
+          "to chat"
+        ],
+        [
+          "そうじ（を）します",
+          "そうじ（を）します",
+          "to clean"
+        ],
+        [
+          "ちこく（を）します",
+          "ちこく（を）します",
+          "to be late"
+        ],
+        [
+          "つかいます",
+          "つかいます",
+          "to use"
+        ],
+        [
+          "ドキドキします",
+          "ドキドキします",
+          "to be nervous/excited"
+        ],
+        [
+          "はいります",
+          "はいります",
+          "to enter"
+        ],
+        [
+          "シャワーを あびます",
+          "シャワーを あびます",
+          "to have a shower"
+        ],
+        [
+          "つかれます",
+          "つかれます",
+          "to be tired"
+        ],
+        [
+          "かみます",
+          "かみます",
+          "to chew"
+        ],
+        [
+          "きを つけます",
+          "きを つけます",
+          "to be aware of / be careful"
+        ],
+        [
+          "ねます",
+          "ねます",
+          "to sleep"
+        ],
+        [
+          "かえます",
+          "かえます",
+          "to change"
+        ]
+      ]
+    },
+    {
+      "title": "Everyday expressions",
+      "words": [
+        [
+          "いってきます",
+          "いってきます",
+          "I'm leaving / off"
+        ],
+        [
+          "いってらっしゃい",
+          "いってらっしゃい",
+          "see you later / take care (said to the person leaving)"
+        ],
+        [
+          "ただいま",
+          "ただいま",
+          "I'm home"
+        ],
+        [
+          "おかえりなさい",
+          "おかえりなさい",
+          "welcome home/back"
+        ],
+        [
+          "ごめんなさい",
+          "ごめんなさい",
+          "I am sorry"
+        ],
+        [
+          "すみません",
+          "すみません",
+          "I am sorry / excuse me / thank you"
+        ],
+        [
+          "しつれいします",
+          "しつれいします",
+          "excuse me / goodbye"
+        ],
+        [
+          "もちろん",
+          "もちろん",
+          "of course"
+        ],
+        [
+          "あぶない",
+          "あぶない",
+          "dangerous"
+        ],
+        [
+          "うれしい",
+          "うれしい",
+          "happy/glad"
+        ],
+        [
+          "きたない",
+          "きたない",
+          "dirty"
+        ],
+        [
+          "しんせつ（な）",
+          "しんせつ（な）",
+          "kind"
+        ],
+        [
+          "わかい",
+          "わかい",
+          "young"
+        ],
+        [
+          "すばらしい",
+          "すばらしい",
+          "amazing"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "れんしゅう 1, Asking for permission and responding",
+      "note": "て form + も いいですか asks permission. Responses range from a plain いいです to どうぞ (go ahead) or だめです (must not).",
+      "example": {
+        "q": {
+          "jp": "ばんごはんの あとで、 ジョギングに 行っても いいですか。",
+          "en": "May I go jogging after dinner?",
+          "bold": [
+            "行っても いいですか"
+          ]
+        },
+        "a": {
+          "jp": "はい、 いいです。／はい、 行っても いいです。／はい、 どうぞ。／いいえ、 だめです。",
+          "en": "Yes, you may. / Yes, you may go. / Yes, go ahead. / No, you must not."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "Verb て も",
+            "いいですか。"
+          ],
+          [
+            "A",
+            "はい、 (Verb て も) いい／どうぞ。 いいえ、 だめです。",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 2, Prohibiting someone from doing something",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "この にわに はいっては だめです。",
+          "en": "You must not enter this garden.",
+          "bold": [
+            "はいっては だめです"
+          ]
+        },
+        "a": {
+          "jp": "じゅぎょう中に、 けいたいでんわを つかっては だめです。",
+          "en": "You must not use a mobile phone during lessons.",
+          "bold": [
+            "つかっては だめです"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Verb て は",
+            "だめです。"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 3, Asking and giving a reason for an action",
+      "note": "から attaches to the reason clause (which stays in plain/polite past or present form).",
+      "example": {
+        "q": {
+          "jp": "どうして しゅうまつに キャンプに 行きませんでしたか。",
+          "en": "Why did you not go camping on the weekend?",
+          "bold": [
+            "どうして"
+          ]
+        },
+        "a": {
+          "jp": "あめでしたから、 キャンプに 行きませんでした。",
+          "en": "Because it was raining, we did not go camping.",
+          "bold": [
+            "から"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "どうして、",
+            "[consequence]",
+            "か。"
+          ],
+          [
+            "A",
+            "[Reason]",
+            "から、",
+            "[consequence]。"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Ways to use the て form",
+      "paragraphs": [
+        "By this unit you've met several endings that attach to the て form, each one changes the meaning while the verb form itself stays the same."
+      ],
+      "examples": [
+        {
+          "jp": "食べて、…",
+          "en": "I eat, and then… (do something else)"
+        },
+        {
+          "jp": "食べて います。",
+          "en": "I am eating."
+        },
+        {
+          "jp": "食べても いいです。",
+          "en": "You are allowed to eat."
+        },
+        {
+          "jp": "食べては だめです。",
+          "en": "You are not allowed to eat."
+        },
+        {
+          "jp": "食べて ください。",
+          "en": "Please eat."
+        }
+      ]
+    },
+    {
+      "title": "も〜も〜, both...and / neither...nor",
+      "paragraphs": [
+        "〜も〜も means 'both ... and ...' or '... as well as ...'. With a negative verb it means 'neither ... nor ...'."
+      ],
+      "examples": [
+        {
+          "jp": "男の子も 女の子も います。",
+          "en": "There are both boys and girls."
+        },
+        {
+          "jp": "男の子も 女の子も いません。",
+          "en": "There are neither boys nor girls."
+        }
+      ]
+    },
+    {
+      "title": "Polite vs humble family terms",
+      "paragraphs": [
+        "Japanese uses different words for your own family versus someone else's, or when addressing/referring to your own family politely. お父さん／お母さん are the polite forms (used for other people's parents, or when talking TO your own parents); 父／母 are the humble forms used when talking ABOUT your own parents to someone outside the family."
+      ],
+      "examples": [
+        {
+          "jp": "お父さんは 元気ですか。",
+          "en": "How is your father? (asking someone else)"
+        },
+        {
+          "jp": "父は 元気です。",
+          "en": "My father is well. (talking about your own father)"
+        }
+      ]
+    }
+  ]
+}

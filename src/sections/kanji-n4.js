@@ -1,16 +1,19 @@
 import kanjiData from '../data/kanji-n4.json' with { type: 'json' };
-const { KANJI, KANJI_GROUPS, RADICALS } = kanjiData;
+// the JSON's inferred type is (string | string[][])[]; see src/types/data.d.ts
+const KANJI = /** @type {import('../types/data').KanjiRow[]} */ (/** @type {unknown} */ (kanjiData.KANJI));
+const { KANJI_GROUPS, RADICALS } = kanjiData;
 import { shuffle } from '../utils/helpers.js';
 import { updateBest, getState, toggleKanjiFlag, setVocabKanjiMode, setShowFurigana } from '../state.js';
 import { runFullQuiz } from '../utils/fullQuiz.js';
 import { speakWithBtn } from '../utils/tts.js';
 import { srsCounts, srsQueue } from '../utils/srs.js';
 import { mountSrsReview } from '../utils/srsReview.js';
-// KanjiVG stroke data — pre-fetched at build time
+// KanjiVG stroke data, pre-fetched at build time
 import STROKES from '../data/kanjivg-strokes.json' with { type: 'json' };
 
 let selKanji = null;
-let strokeMode = 'watch'; // 'watch' | 'trace'
+/** @type {'watch' | 'trace' | 'write'} */
+let strokeMode = 'watch';
 
 
 /** Build meaning quiz questions from kanji pool (or learned-only) */
@@ -108,7 +111,7 @@ function renderKanjiList4() {
   if (kSrsBtn) {
     kSrsBtn.innerHTML = `<ion-icon name="layers-outline"></ion-icon> SRS review <b class="mono">${kSc.due + kSc.fresh}</b>`;
     kSrsBtn.onclick = () => mountSrsReview({
-      title: 'Kanji — spaced repetition',
+      title: 'Kanji, spaced repetition',
       cards: kSrsCards,
       queue: srsQueue(kSrsIds),
       onExit: renderKanjiList4,
@@ -126,7 +129,7 @@ function renderKanjiList4() {
     btn.onclick = () => { setVocabKanjiMode(btn.dataset.mode); renderKanjiList4(); };
   });
   const kf = document.getElementById('kfuri-toggle');
-  if (kf) kf.onchange = e => { setShowFurigana(e.target.checked); renderKanjiList4(); };
+  if (kf) kf.onchange = e => { setShowFurigana(/** @type {HTMLInputElement} */ (e.target).checked); renderKanjiList4(); };
 
   const klq = document.getElementById('klqbtn');
   if (klq && !klq.disabled) {
@@ -145,7 +148,7 @@ function renderKanjiList4() {
 function renderKanjiDetail4() {
   const k = selKanji;
   const P = getState();
-  const rad = RADICALS[k[4]] || ['—', ''];
+  const rad = RADICALS[k[4]] || ['-', ''];
   const main = document.getElementById('main');
 
   main.innerHTML = `
@@ -225,7 +228,7 @@ function renderKanjiDetail4() {
 }
 
 /* ============================================================
-   Reusable kanji stroke/trace widget — mounts into ANY container,
+   Reusable kanji stroke/trace widget, mounts into ANY container,
    fully self-contained (scoped queries, no global IDs), so several
    instances can exist on the page at once (e.g. one per Coursework
    kanji card).
@@ -251,13 +254,13 @@ const GLYPH_INFO = {};
 KANJI.forEach(k => {
   GLYPH_INFO[k[0]] = {
     meaning: k[3],
-    reading: (k[2] || k[1] || '').split(/[・\/、,;]|;\s*/)[0].trim(),
+    reading: (k[2] || k[1] || '').split(/[・/、,;]|;\s*/)[0].trim(),
   };
 });
 
 /**
  * Mount the stroke-order/trace/dictation widget into `root`.
- * @param {HTMLElement} root - empty container to render into
+ * @param {Element} root - empty container to render into
  * @param {string} glyph - the kanji (or kana) character
  * @param {{mode?: 'watch'|'trace'|'write', showTabs?: boolean, onModeChange?: (mode:string)=>void,
  *          label?: string, sub?: string}} opts
@@ -326,7 +329,7 @@ function loadKanjiStrokes(root, ch, mode, opts = {}) {
   ds.forEach(d => {
     ghostG.appendChild(svgEl('path', { d, class: 'ghost' }));
     const sp = svgEl('path', { d, class: 'stroke' });
-    // Hidden until its animation starts — a fully dash-offset path with round
+    // Hidden until its animation starts, a fully dash-offset path with round
     // caps can still render a stray dot at the start point in some browsers.
     sp.style.visibility = 'hidden';
     strokeG.appendChild(sp);
@@ -355,9 +358,9 @@ function loadKanjiStrokes(root, ch, mode, opts = {}) {
       g.appendChild(tx);
       numG.appendChild(g);
     });
-    setupWatch(root, paths, ctl, msg);
+    setupWatch(root, paths, ctl);
   } else if (mode === 'write') {
-    // Dictation: no outline, no guide — draw from the meaning/reading prompt
+    // Dictation: no outline, no guide, draw from the meaning/reading prompt
     strokeG.style.display = 'none';
     ghostG.style.display = 'none';
     const info = GLYPH_INFO[ch] || {};
@@ -374,7 +377,7 @@ function loadKanjiStrokes(root, ch, mode, opts = {}) {
 }
 
 /* ---- Watch mode ---- */
-function setupWatch(root, paths, ctl, msg) {
+function setupWatch(root, paths, ctl) {
   ctl.innerHTML = `
     <div class="btnrow" style="margin-top:12px">
       <button class="btn primary" data-role="play-btn"><ion-icon name="play-outline"></ion-icon> Replay</button>
@@ -443,7 +446,7 @@ function setupWatch(root, paths, ctl, msg) {
 /* ---- Trace mode ---- */
 const SAMPLES = 22;
 
-/* Small arrow polygon pointing along +X, centered on (0,0) — rotated into
+/* Small arrow polygon pointing along +X, centered on (0,0), rotated into
    place for both the start button and the end-of-stroke arrowhead. */
 const ARROW_PTS = '-1.5,-2.1 2.3,0 -1.5,2.1';
 
@@ -581,10 +584,10 @@ function setupTrace(root, paths, svg, cw, ctl, msg) {
       msg.className = 'tp-msg ok';
       root.querySelector('[data-role="stamp"]')?.classList.add('show');
     } else if (showGuide) {
-      msg.textContent = `Stroke ${cur + 1} of ${paths.length} — start at the arrow`;
+      msg.textContent = `Stroke ${cur + 1} of ${paths.length}, start at the arrow`;
       msg.className = 'tp-msg';
     } else {
-      msg.textContent = `Stroke ${cur + 1} of ${paths.length} — freehand (no guide)`;
+      msg.textContent = `Stroke ${cur + 1} of ${paths.length}, freehand (no guide)`;
       msg.className = 'tp-msg';
     }
   }
@@ -603,7 +606,7 @@ function setupTrace(root, paths, svg, cw, ctl, msg) {
     let uL = 0;
     for (let i = 1; i < pts.length; i++)
       uL += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
-    if (uL < s.len * 0.3) return { ok: false, msg: 'Too short — follow the whole stroke.' };
+    if (uL < s.len * 0.3) return { ok: false, msg: 'Too short, follow the whole stroke.' };
     const fwd = distStats(u, s.pts);
     const rev = distStats([...u].reverse(), s.pts);
     if (rev.mean < fwd.mean * 0.8) return { ok: false, msg: 'Wrong direction.' };
@@ -612,7 +615,7 @@ function setupTrace(root, paths, svg, cw, ctl, msg) {
       if (sd > 15) return { ok: false, msg: 'Start closer to the arrow.' };
     }
     if (fwd.mean > (showGuide ? 8.6 : 12) || fwd.max > (showGuide ? 19 : 28)) {
-      return { ok: false, msg: 'Off the stroke — try again.' };
+      return { ok: false, msg: 'Off the stroke, try again.' };
     }
     return { ok: true };
   }
@@ -643,7 +646,7 @@ function setupTrace(root, paths, svg, cw, ctl, msg) {
   svg.onpointerdown = ev => {
     if (busy || cur >= paths.length) return;
     ev.preventDefault();
-    try { svg.setPointerCapture(ev.pointerId); } catch (_) {}
+    try { svg.setPointerCapture(ev.pointerId); } catch {}
     drawing = true;
     pts = [getXY(ev)];
     curLine = svgEl('polyline', { class: 'trace-user', points: `${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}` });
@@ -728,7 +731,6 @@ function setupTrace(root, paths, svg, cw, ctl, msg) {
    dashed guide for that stroke appears as a hint. */
 function setupDictation(root, paths, svg, cw, ctl, msg, ghostG, prompt) {
   cw.classList.add('trace');
-  const gridGroup = svg.querySelector('.grid-group');
 
   const promptEl = root.querySelector('[data-role="prompt"]');
   if (promptEl) {
@@ -813,12 +815,12 @@ function setupDictation(root, paths, svg, cw, ctl, msg, ghostG, prompt) {
     let uL = 0;
     for (let i = 1; i < pts.length; i++)
       uL += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
-    if (uL < s.len * 0.35) return { ok: false, msg: 'Too short — draw the whole stroke.' };
+    if (uL < s.len * 0.35) return { ok: false, msg: 'Too short, draw the whole stroke.' };
     // direction-agnostic: a stroke drawn backwards still counts
     const fwd = distStats(u, s.pts);
     const rev = distStats([...u].reverse(), s.pts);
     const d = fwd.mean < rev.mean ? fwd : rev;
-    if (d.mean > 12 || d.max > 30) return { ok: false, msg: 'Not this stroke — check its shape and position.' };
+    if (d.mean > 12 || d.max > 30) return { ok: false, msg: 'Not this stroke, check its shape and position.' };
     return { ok: true };
   }
 
@@ -839,7 +841,7 @@ function setupDictation(root, paths, svg, cw, ctl, msg, ghostG, prompt) {
     shakeCanvas();
     if (misses >= 2 && cur < paths.length) {
       showHintGuide(true);
-      msg.textContent = `Hint: stroke ${cur + 1} — follow the dashed line.`;
+      msg.textContent = `Hint: stroke ${cur + 1}, follow the dashed line.`;
     }
   }
 
@@ -854,7 +856,7 @@ function setupDictation(root, paths, svg, cw, ctl, msg, ghostG, prompt) {
   svg.onpointerdown = ev => {
     if (busy || cur >= paths.length) return;
     ev.preventDefault();
-    try { svg.setPointerCapture(ev.pointerId); } catch (_) {}
+    try { svg.setPointerCapture(ev.pointerId); } catch {}
     drawing = true;
     pts = [getXY(ev)];
     curLine = svgEl('polyline', { class: 'trace-user', points: `${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}` });

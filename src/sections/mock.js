@@ -1,25 +1,24 @@
 /**
  * Full multimodal mock test modelled on the official JLPT N5 structure:
  *
- *  Section 1 — Vocabulary: kanji reading, orthography (kana → kanji),
+ *  Section 1, Vocabulary: kanji reading, orthography (kana → kanji),
  *              contextually-defined expressions, paraphrases
- *  Section 2 — Grammar: sentence grammar (particles), sentence composition
+ *  Section 2, Grammar: sentence grammar (particles), sentence composition
  *              (★ ordering), text grammar (blanks inside a passage)
- *  Section 3 — Reading: short passages, medium passages, information retrieval
- *  Section 4 — Listening: task comprehension (dialogues), point comprehension,
+ *  Section 3, Reading: short passages, medium passages, information retrieval
+ *  Section 4, Listening: task comprehension (dialogues), point comprehension,
  *              quick responses
  */
 import VOCAB from '../data/vocab.json' with { type: 'json' };
-import kanjiData from '../data/kanji.json' with { type: 'json' };
 import READING from '../data/reading.json' with { type: 'json' };
 import grammar from '../data/grammar.json' with { type: 'json' };
 import QUICK_RESPONSES from '../data/quickResponses.json' with { type: 'json' };
 import LISTENING_SCRIPTS from '../data/listening.json' with { type: 'json' };
 const ALLVOCAB = Object.values(VOCAB).flat();
-const { KANJI } = kanjiData;
 const { PARTICLE_QUIZ } = grammar;
 import { runFullQuiz } from '../utils/fullQuiz.js';
-import { shuffle, masuStem } from '../utils/helpers.js';
+import { shuffle } from '../utils/helpers.js';
+import { masuStems } from '../utils/verbs.js';
 import { HAS_TTS } from '../utils/tts.js';
 import { furigana, rubyWord } from '../utils/furigana.js';
 import { tokenize } from '../utils/sentenceBuilder.js';
@@ -39,7 +38,8 @@ function exampleFor(w) {
   const m = (meaning || '').toLowerCase();
   if (/^to\s/.test(m)) {
     // verbs: rough masu-form so the sentence reads naturally
-    return `${masuStem(expr)}ます。`;
+    const stem = masuStems(expr, reading)?.kanji;
+    if (stem) return `${stem}ます。`;
   }
   if (/place|school|station|home|store/.test(m)) return `${expr}へ 行きます。`;
   if (/food|drink|water|tea|rice|bread/.test(m)) return `${expr}を 食べます。`;
@@ -50,7 +50,7 @@ function exampleFor(w) {
 
 /* ---- Section 1: Vocabulary ---- */
 
-// ① Kanji reading — underlined kanji word in a sentence → its reading
+// ① Kanji reading, underlined kanji word in a sentence → its reading
 function kanjiReadingQs(n) {
   const pool = shuffle(ALLVOCAB.filter(w => w[0] !== w[1] && /[\u4e00-\u9faf]/.test(w[0]))).slice(0, n * 2);
   const qs = [];
@@ -72,7 +72,7 @@ function kanjiReadingQs(n) {
   return qs;
 }
 
-// ② Orthography — underlined kana word → its kanji writing
+// ② Orthography, underlined kana word → its kanji writing
 function orthographyQs(n) {
   const pool = shuffle(ALLVOCAB.filter(w => w[0] !== w[1] && /[\u4e00-\u9faf]/.test(w[0]))).slice(0, n * 2);
   const qs = [];
@@ -97,7 +97,7 @@ function orthographyQs(n) {
   return qs;
 }
 
-// ③ Contextually-defined — sentence with a blank → the word that fits
+// ③ Contextually-defined, sentence with a blank → the word that fits
 function contextQs(n) {
   const pool = shuffle(ALLVOCAB.filter(w => /[\u4e00-\u9faf]/.test(w[0]))).slice(0, n * 2);
   const qs = [];
@@ -119,7 +119,7 @@ function contextQs(n) {
   return qs;
 }
 
-// ④ Paraphrase — which meaning is closest
+// ④ Paraphrase, which meaning is closest
 function paraphraseQs(n) {
   const pool = shuffle(ALLVOCAB).slice(0, n);
   return pool.map(w => {
@@ -136,7 +136,7 @@ function paraphraseQs(n) {
 
 /* ---- Section 2: Grammar ---- */
 
-// ⑤ Sentence grammar — particles / forms
+// ⑤ Sentence grammar, particles / forms
 function sentenceGrammarQs(n) {
   return shuffle(PARTICLE_QUIZ).slice(0, n).map(p => ({
     q: `${label('文法 · Sentence grammar')}<span class="mock-word">${furigana(p.q)}</span>`,
@@ -145,7 +145,7 @@ function sentenceGrammarQs(n) {
   }));
 }
 
-// ⑥ Sentence composition (★) — which piece goes in the starred slot
+// ⑥ Sentence composition (★), which piece goes in the starred slot
 function compositionQs(n) {
   const bank = [];
   READING.filter(p => !p.retrieval).forEach(p => {
@@ -179,7 +179,7 @@ function compositionQs(n) {
   return qs;
 }
 
-// ⑦ Text grammar — numbered blanks inside a short passage
+// ⑦ Text grammar, numbered blanks inside a short passage
 function textGrammarQs(n) {
   const qs = [];
   const particlePool = ['は', 'が', 'を', 'に', 'で', 'と', 'も', 'へ', 'の'];
@@ -220,7 +220,7 @@ function readingQs(nShort, nMedium, nRetrieval) {
     q: `${label(`読解 · ${tag} · ${p.title}`)}
         <div class="passage mock-passage">${furigana(p.text)}</div>
         <div class="qz-q-text">${furigana(q.q || '')}</div>`,
-    options: (q.o || q.options).map(furigana),
+    options: q.o.map(furigana),
     a: q.a,
   });
   shuffle(normal.filter(p => p.qs.length === 1)).slice(0, nShort)
@@ -239,10 +239,10 @@ function listeningTaskQs(n) {
   return shuffle(LISTENING_SCRIPTS.flatMap(s =>
     s.qs.map(q => ({
       q: HAS_TTS
-        ? `${label('聴解 · Task comprehension')}<ion-icon name="volume-high-outline"></ion-icon> ${esc(s.title)} — Listen to the dialogue.`
+        ? `${label('聴解 · Task comprehension')}<ion-icon name="volume-high-outline"></ion-icon> ${esc(s.title)}, Listen to the dialogue.`
         : `${label('聴解 · Task comprehension')}<div class="passage mock-passage">${esc(s.script)}</div>${q.q}`,
       speak: HAS_TTS ? s.script : undefined,
-      options: (q.o || q.options).map(furigana),
+      options: q.o.map(furigana),
       a: q.a,
     }))
   )).slice(0, n);
@@ -256,7 +256,7 @@ function listeningPointQs(n) {
     const options = shuffle([correct, ...distractors]);
     return {
       q: HAS_TTS
-        ? `${label('聴解 · Point comprehension')}<ion-icon name="volume-high-outline"></ion-icon> Listen — what does it mean?`
+        ? `${label('聴解 · Point comprehension')}<ion-icon name="volume-high-outline"></ion-icon> Listen, what does it mean?`
         : `${label('聴解 · Point comprehension (text fallback)')}${rubyWord(w[0], w[1])}`,
       speak: HAS_TTS ? w[0] : undefined,
       options,
@@ -268,7 +268,7 @@ function listeningPointQs(n) {
 function quickResponseQs(n) {
   return shuffle(QUICK_RESPONSES).slice(0, n).map(q => ({
     q: HAS_TTS
-      ? `${label('聴解 · Quick response')}<ion-icon name="volume-high-outline"></ion-icon> Listen — choose the best reply.`
+      ? `${label('聴解 · Quick response')}<ion-icon name="volume-high-outline"></ion-icon> Listen, choose the best reply.`
       : `${label('聴解 · Quick response')}<span class="mock-word">${furigana(q.prompt)}</span>`,
     speak: HAS_TTS ? q.prompt : undefined,
     options: q.o.map(furigana),
@@ -330,10 +330,10 @@ export function renderMock() {
         <div class="mock-stat"><span>80%</span><small>Pass target</small></div>
       </div>
       <p style="margin-top:12px;font-size:13px;color:var(--ink2);line-height:1.5">
-        語彙 — kanji reading · orthography · in context · paraphrase ｜
-        文法 — particles · sentence composition ★ · text grammar ｜
-        読解 — short &amp; medium passages · information retrieval ｜
-        聴解 — task comprehension · point comprehension · quick responses
+        語彙, kanji reading · orthography · in context · paraphrase ｜
+        文法, particles · sentence composition ★ · text grammar ｜
+        読解, short &amp; medium passages · information retrieval ｜
+        聴解, task comprehension · point comprehension · quick responses
       </p>
     </div>
     <div class="btnrow" style="justify-content:flex-start;flex-wrap:wrap">

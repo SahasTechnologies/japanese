@@ -1,0 +1,851 @@
+{
+  "id": 2,
+  "title": "Unit 2",
+  "subtitle": "ひっこし · Rooms, furniture & where things are",
+  "kanji": [
+    {
+      "glyph": "上",
+      "sentences": [
+        {
+          "kanji": "テーブルの 上に",
+          "kana": "テーブルの うえに",
+          "en": "on top of the table"
+        },
+        {
+          "kanji": "はこの 上に",
+          "kana": "はこの うえに",
+          "en": "above the box"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "en": "good at / skilled"
+        },
+        {
+          "kanji": "机の上に 本が あります。",
+          "kana": "つくえのうえに ほんが あります。",
+          "en": "There is a book on the desk."
+        },
+        {
+          "kanji": "上を 見て ください。",
+          "kana": "うえを みて ください。",
+          "en": "Please look up."
+        }
+      ]
+    },
+    {
+      "glyph": "下",
+      "sentences": [
+        {
+          "kanji": "ベッドの 下に",
+          "kana": "ベッドの したに",
+          "en": "below the bed"
+        },
+        {
+          "kanji": "つくえの 下に あります。",
+          "kana": "つくえの したに あります。",
+          "en": "It is under the desk."
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "en": "bad at / not skilled"
+        },
+        {
+          "kanji": "名前を 下に 書いて ください。",
+          "kana": "なまえを したに かいて ください。",
+          "en": "Please write your name below."
+        },
+        {
+          "kanji": "下の 階は 食堂です。",
+          "kana": "したのかいは しょくどうです。",
+          "en": "The floor below is the cafeteria."
+        }
+      ]
+    },
+    {
+      "glyph": "中",
+      "sentences": [
+        {
+          "kanji": "はこの 中に",
+          "kana": "はこの なかに",
+          "en": "inside the box"
+        },
+        {
+          "kanji": "じゅぎょう中に",
+          "kana": "じゅぎょうちゅうに",
+          "en": "during lessons"
+        },
+        {
+          "kanji": "かばんの中に 何が ありますか。",
+          "kana": "かばんのなかに なにが ありますか。",
+          "en": "What is in your bag?"
+        },
+        {
+          "kanji": "学校の 中で 働いて います。",
+          "kana": "がっこうの なかで はたらいて います。",
+          "en": "I work inside the school."
+        }
+      ]
+    },
+    {
+      "glyph": "前",
+      "sentences": [
+        {
+          "kanji": "うちの 前に",
+          "kana": "うちのまえに",
+          "en": "in front of the house"
+        },
+        {
+          "kanji": "あさごはんの 前に",
+          "kana": "あさごはんのまえに",
+          "en": "before breakfast"
+        },
+        {
+          "kanji": "午前",
+          "kana": "ごぜん",
+          "en": "a.m."
+        },
+        {
+          "kanji": "駅の前に 銀行が あります。",
+          "kana": "えきのまえに ぎんこうが あります。",
+          "en": "There is a bank in front of the station."
+        },
+        {
+          "kanji": "授業の前に 朝ごはんを 食べます。",
+          "kana": "じゅぎょうのまえに あさごはんを たべます。",
+          "en": "I eat breakfast before class."
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [
+    {
+      "title": "Position words in context",
+      "groups": [
+        {
+          "label": "上に (うえに), above / on top of",
+          "items": [
+            {
+              "jp": "テーブルの 上に",
+              "kana": "テーブルの うえに",
+              "en": "on top of the table"
+            },
+            {
+              "jp": "はこの 上に",
+              "kana": "はこの うえに",
+              "en": "above the box"
+            }
+          ]
+        },
+        {
+          "label": "下に (したに), below / under",
+          "items": [
+            {
+              "jp": "ベッドの 下に",
+              "kana": "ベッドの したに",
+              "en": "below the bed"
+            },
+            {
+              "jp": "テレビの 下に",
+              "kana": "テレビの したに",
+              "en": "under the TV"
+            },
+            {
+              "jp": "つくえの 下に あります。",
+              "kana": "つくえの したに あります。",
+              "en": "It is under the desk."
+            }
+          ]
+        },
+        {
+          "label": "中に (なかに), in the middle of / inside",
+          "items": [
+            {
+              "jp": "はこの 中に",
+              "kana": "はこの なかに",
+              "en": "inside the box"
+            }
+          ]
+        },
+        {
+          "label": "前に (まえに), in front of / before",
+          "items": [
+            {
+              "jp": "うちの 前に",
+              "kana": "うちの まえに",
+              "en": "in front of the house"
+            },
+            {
+              "jp": "あさごはんの 前に",
+              "kana": "あさごはんの まえに",
+              "en": "before breakfast"
+            },
+            {
+              "jp": "名前",
+              "kana": "なまえ",
+              "en": "name"
+            },
+            {
+              "jp": "午前",
+              "kana": "ごぜん",
+              "en": "a.m."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabSections": [
+    {
+      "title": "Rooms & places in a house",
+      "words": [
+        [
+          "うち",
+          "うち",
+          "house"
+        ],
+        [
+          "アパート",
+          "アパート",
+          "flat / unit / apartment"
+        ],
+        [
+          "いま",
+          "いま",
+          "living room"
+        ],
+        [
+          "だいどころ",
+          "だいどころ",
+          "kitchen"
+        ],
+        [
+          "トイレ",
+          "トイレ",
+          "toilet"
+        ],
+        [
+          "にわ",
+          "にわ",
+          "garden"
+        ],
+        [
+          "げんかん",
+          "げんかん",
+          "entrance area"
+        ],
+        [
+          "へや",
+          "へや",
+          "room"
+        ],
+        [
+          "たたみの へや",
+          "たたみの へや",
+          "tatami room"
+        ],
+        [
+          "ようしつ",
+          "ようしつ",
+          "Western-style room"
+        ],
+        [
+          "わしつ",
+          "わしつ",
+          "Japanese-style room"
+        ],
+        [
+          "しんしつ",
+          "しんしつ",
+          "bedroom"
+        ],
+        [
+          "とこのま",
+          "とこのま",
+          "Japanese alcove"
+        ],
+        [
+          "マンション",
+          "マンション",
+          "apartment / apartment building"
+        ]
+      ]
+    },
+    {
+      "title": "Furniture & items",
+      "words": [
+        [
+          "いす",
+          "いす",
+          "chair"
+        ],
+        [
+          "つくえ",
+          "つくえ",
+          "desk"
+        ],
+        [
+          "ベッド",
+          "ベッド",
+          "bed"
+        ],
+        [
+          "コンピューター",
+          "コンピューター",
+          "computer"
+        ],
+        [
+          "テーブル",
+          "テーブル",
+          "table"
+        ],
+        [
+          "テレビ",
+          "テレビ",
+          "TV"
+        ],
+        [
+          "でんきスタンド",
+          "でんきスタンド",
+          "lamp"
+        ],
+        [
+          "けいたいでんわ",
+          "けいたいでんわ",
+          "mobile phone"
+        ],
+        [
+          "ざっし",
+          "ざっし",
+          "magazine"
+        ],
+        [
+          "ぬいぐるみ",
+          "ぬいぐるみ",
+          "soft toy"
+        ],
+        [
+          "えんぴつ",
+          "えんぴつ",
+          "pencil"
+        ],
+        [
+          "けしゴム",
+          "けしゴム",
+          "eraser"
+        ],
+        [
+          "ものさし",
+          "ものさし",
+          "ruler"
+        ],
+        [
+          "はこ",
+          "はこ",
+          "box"
+        ],
+        [
+          "ふでばこ",
+          "ふでばこ",
+          "pencil case"
+        ],
+        [
+          "ごみばこ",
+          "ごみばこ",
+          "rubbish bin"
+        ],
+        [
+          "本ばこ／本だな",
+          "ほんばこ／ほんだな",
+          "bookcase / bookshelf"
+        ],
+        [
+          "しんぶん",
+          "しんぶん",
+          "newspaper"
+        ],
+        [
+          "とけい",
+          "とけい",
+          "clock"
+        ],
+        [
+          "じしょ",
+          "じしょ",
+          "dictionary"
+        ],
+        [
+          "ふとん",
+          "ふとん",
+          "Japanese bedding"
+        ],
+        [
+          "ざぶとん",
+          "ざぶとん",
+          "Japanese-style cushion"
+        ]
+      ]
+    },
+    {
+      "title": "Position words",
+      "words": [
+        [
+          "上",
+          "うえ",
+          "on top / above"
+        ],
+        [
+          "下",
+          "した",
+          "under / below"
+        ],
+        [
+          "前",
+          "まえ",
+          "in front"
+        ],
+        [
+          "うしろ",
+          "うしろ",
+          "behind"
+        ],
+        [
+          "中",
+          "なか",
+          "inside / in the middle"
+        ],
+        [
+          "そと",
+          "そと",
+          "outside"
+        ],
+        [
+          "よこ",
+          "よこ",
+          "side"
+        ],
+        [
+          "となり",
+          "となり",
+          "next to"
+        ]
+      ]
+    },
+    {
+      "title": "Describing words, どんな (what kind of...?)",
+      "words": [
+        [
+          "あたらしい",
+          "あたらしい",
+          "new"
+        ],
+        [
+          "ふるい",
+          "ふるい",
+          "old"
+        ],
+        [
+          "いい",
+          "いい",
+          "good"
+        ],
+        [
+          "わるい",
+          "わるい",
+          "bad"
+        ],
+        [
+          "ひろい",
+          "ひろい",
+          "spacious"
+        ],
+        [
+          "せまい",
+          "せまい",
+          "narrow"
+        ],
+        [
+          "おおきい",
+          "おおきい",
+          "big"
+        ],
+        [
+          "ちいさい",
+          "ちいさい",
+          "small"
+        ],
+        [
+          "かわいい",
+          "かわいい",
+          "cute"
+        ],
+        [
+          "きたない",
+          "きたない",
+          "dirty"
+        ],
+        [
+          "うるさい",
+          "うるさい",
+          "noisy / annoying"
+        ],
+        [
+          "あかるい",
+          "あかるい",
+          "bright"
+        ],
+        [
+          "くらい",
+          "くらい",
+          "dark"
+        ],
+        [
+          "しずか（な）",
+          "しずか（な）",
+          "quiet"
+        ],
+        [
+          "きれい（な）",
+          "きれい（な）",
+          "pretty / clean"
+        ],
+        [
+          "すてき（な）",
+          "すてき（な）",
+          "wonderful"
+        ],
+        [
+          "すき（な）",
+          "すき（な）",
+          "likeable (favourite)"
+        ],
+        [
+          "きらい（な）",
+          "きらい（な）",
+          "unlikeable"
+        ],
+        [
+          "べんり（な）",
+          "べんり（な）",
+          "convenient"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "ぶんぽう れんしゅう 1",
+      "note": "Saying who or what is there. Living things (people, animals) use います; objects use あります.",
+      "example": {
+        "q": {
+          "jp": "いまに いぬが います。",
+          "en": "There is a dog in the living room."
+        },
+        "a": {
+          "jp": "いまに テレビが あります。",
+          "en": "There is a TV in the living room.",
+          "bold": []
+        },
+        "qTag": "Living",
+        "aTag": "Object"
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Living",
+            "Place",
+            "に",
+            "person/animal",
+            "が",
+            "います。"
+          ],
+          [
+            "Object",
+            "Place",
+            "に",
+            "item",
+            "が",
+            "あります。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "いま",
+          "に",
+          "ねこ",
+          "が",
+          "います。"
+        ],
+        [
+          "へや",
+          "に",
+          "しゃしん",
+          "が",
+          "あります。"
+        ]
+      ]
+    },
+    {
+      "title": "ぶんぽう れんしゅう 2",
+      "note": "Listing the main items in your room, や…など when you're only naming some of the things there.",
+      "example": {
+        "q": {
+          "jp": "へやに つくえや コンピューターなどが あります。",
+          "en": "There is a desk and a computer, among other things, in the room."
+        },
+        "a": {
+          "jp": "へやに ベッドと いすが あります。",
+          "en": "There is a bed and a chair (and nothing else) in the room."
+        },
+        "qTag": "A",
+        "aTag": "B"
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "へや",
+            "に",
+            "item や item など",
+            "が",
+            "あります。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "へや",
+          "に",
+          "ベッドや 本だな など",
+          "が",
+          "あります。"
+        ]
+      ]
+    },
+    {
+      "title": "ぶんぽう れんしゅう 3",
+      "note": "Describing the location of someone or something.",
+      "example": {
+        "q": {
+          "jp": "いすの 下に ねこが います。",
+          "en": "There is a cat under the chair."
+        },
+        "a": {
+          "jp": "いすの 下に ほんが あります。",
+          "en": "There is a book under the chair."
+        },
+        "qTag": "Living",
+        "aTag": "Object"
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Place の location",
+            "に",
+            "item",
+            "が",
+            "います／あります。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "いすの 下",
+          "に",
+          "いぬ",
+          "が",
+          "います。"
+        ],
+        [
+          "つくえの 上",
+          "に",
+          "ふでばこ",
+          "が",
+          "あります。"
+        ]
+      ]
+    },
+    {
+      "title": "ぶんぽう れんしゅう 4",
+      "note": "Asking and saying where something or someone is.",
+      "example": {
+        "q": {
+          "jp": "いぬは どこに いますか。",
+          "en": "Where is the dog?",
+          "bold": [
+            "どこに"
+          ]
+        },
+        "a": {
+          "jp": "いぬは テーブルの 下に います。",
+          "en": "The dog is under the table."
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "えんぴつは どこに ありますか。",
+          "en": "Where are the pencils?",
+          "bold": [
+            "どこに"
+          ]
+        },
+        "a": {
+          "jp": "えんぴつは ふでばこの 中に あります。",
+          "en": "The pencils are in the pencil case."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "Person/animal は",
+            "どこ",
+            "に",
+            "いますか。"
+          ],
+          [
+            "A",
+            "Person/animal は",
+            "place",
+            "に",
+            "います。"
+          ],
+          [
+            "Q",
+            "Item は",
+            "どこ",
+            "に",
+            "ありますか。"
+          ],
+          [
+            "A",
+            "Item は",
+            "place",
+            "に",
+            "あります。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "ねこ",
+          "は",
+          "ベッドの 上",
+          "に",
+          "います。"
+        ],
+        [
+          "ほんだな",
+          "は",
+          "ベッドの うしろ",
+          "に",
+          "あります。"
+        ]
+      ]
+    },
+    {
+      "title": "ぶんぽう れんしゅう 5",
+      "note": "Describing what something is like with どんな, い adjectives, and な adjectives.",
+      "example": {
+        "q": {
+          "jp": "どんな うちですか。",
+          "en": "What kind of house is it?",
+          "bold": [
+            "どんな"
+          ]
+        },
+        "a": {
+          "jp": "あたらしい うちです。",
+          "en": "It's a new house."
+        },
+        "a2": {
+          "jp": "しずかな うちです。",
+          "en": "It's a quiet house."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "どんな",
+            "うちですか。"
+          ],
+          [
+            "A",
+            "い adjective",
+            "うちです。"
+          ],
+          [
+            "A",
+            "な adjective",
+            "うちです。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "おおきい",
+          "うちです。"
+        ],
+        [
+          "すてきな",
+          "うちです。"
+        ]
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "は and が",
+      "paragraphs": [
+        "は and が have no direct English meaning, but they are important grammar tools in Japanese. You can recognise which one to use through English cues.",
+        "There is / there are → use が, in the pattern Place に item が あります／います。",
+        "The item/thing is → use は, in the pattern Item は place に あります／います。"
+      ],
+      "examples": [
+        {
+          "jp": "いまに テレビが あります。",
+          "en": "There is a TV in the living room."
+        },
+        {
+          "jp": "にわに ねこが います。",
+          "en": "There is a cat in the garden."
+        },
+        {
+          "jp": "テレビは いまに あります。",
+          "en": "The TV is in the living room."
+        },
+        {
+          "jp": "ねこは にわに います。",
+          "en": "The cat is in the garden."
+        }
+      ]
+    },
+    {
+      "title": "Particle panic! と vs や",
+      "paragraphs": [
+        "と and や both mean 'and', but the difference is important: と means you have to name all the items, while や means you only have to name some of them.",
+        "など (etc.) is optional after や."
+      ],
+      "examples": [
+        {
+          "jp": "テーブルの 上に ペンと えんぴつと 本と けしごむと ものさしと ふでばこが あります。",
+          "en": "On the table there are pens, pencils, a book, an eraser, a ruler and a pencil case (a complete list)."
+        },
+        {
+          "jp": "テーブルの 上に ペンや けしごむや ものさし などが あります。",
+          "en": "On the table there are pens, an eraser, a ruler, etc. (a partial list)."
+        }
+      ]
+    }
+  ]
+}

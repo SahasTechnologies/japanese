@@ -1,31 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Japanese Study — Coursework & JLPT N5</title>
-<meta name="description" content="Interactive Japanese study app: class coursework units plus JLPT N5 (Kana, Kanji, Vocabulary, Grammar, Reading, Listening), writing practice, and a placement test.">
+<title>Japanese Study · Coursework & JLPT</title>
+<meta name="description" content="Interactive Japanese study app: class coursework units plus JLPT N5 and N4 practice (kana, kanji, vocabulary, grammar, reading, listening), writing practice and spaced repetition.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c73e2e'/%3E%3Ctext x='32' y='46' font-size='34' text-anchor='middle' fill='white' font-family='serif' font-weight='bold'%3E日%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/shippori-mincho@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/shippori-mincho@5/800.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-jp@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-jp@5/500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-jp@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/biz-udpgothic@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/biz-udpgothic@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css">
-<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script type="module" src="/vendor/ionicons/ionicons.esm.js"></script>
 </head>
 <body>
 
 <div class="topbar">
   <header>
-    <button type="button" class="logo" id="logoHome" aria-label="Go to Home">日</button>
-    <div class="hdr-title">
+    <button type="button" class="hdr-title" id="titleHome" aria-label="Go to Home">
       <h1>Japanese Study</h1>
-      <div class="hdr-sub">Coursework & JLPT N5</div>
-    </div>
+      <span class="hdr-sub">Coursework &amp; JLPT</span>
+    </button>
     <div class="hdr-right">
       <div class="search-wrap">
         <ion-icon name="search-outline"></ion-icon>

@@ -1,0 +1,670 @@
+{
+  "id": 5,
+  "title": "Unit 5",
+  "subtitle": "かいもの · Shopping, large numbers & requests",
+  "kanji": [
+    {
+      "glyph": "百",
+      "sentences": [
+        {
+          "kanji": "三百",
+          "kana": "さんびゃく",
+          "en": "300 (sound change)"
+        },
+        {
+          "kanji": "六百",
+          "kana": "ろっぴゃく",
+          "en": "600 (sound change)"
+        },
+        {
+          "kanji": "八百",
+          "kana": "はっぴゃく",
+          "en": "800 (sound change)"
+        },
+        {
+          "kanji": "何百ですか。",
+          "kana": "なんびゃくですか。",
+          "en": "How many hundreds?"
+        }
+      ]
+    },
+    {
+      "glyph": "千",
+      "sentences": [
+        {
+          "kanji": "三千",
+          "kana": "さんぜん",
+          "en": "3000 (sound change)"
+        },
+        {
+          "kanji": "六千",
+          "kana": "ろくせん",
+          "en": "6000"
+        },
+        {
+          "kanji": "八千",
+          "kana": "はっせん",
+          "en": "8000"
+        },
+        {
+          "kanji": "何千ですか。",
+          "kana": "なんぜんですか。",
+          "en": "How many thousands?"
+        }
+      ]
+    },
+    {
+      "glyph": "万",
+      "sentences": [
+        {
+          "kanji": "一万",
+          "kana": "いちまん",
+          "en": "10,000"
+        },
+        {
+          "kanji": "五万",
+          "kana": "ごまん",
+          "en": "50,000"
+        },
+        {
+          "kanji": "百万",
+          "kana": "ひゃくまん",
+          "en": "1,000,000"
+        },
+        {
+          "kanji": "何万ですか。",
+          "kana": "なんまんですか。",
+          "en": "How many tens of thousands?"
+        }
+      ]
+    },
+    {
+      "glyph": "円",
+      "sentences": [
+        {
+          "kanji": "九十円",
+          "kana": "きゅうじゅうえん",
+          "en": "¥90"
+        },
+        {
+          "kanji": "二百十円",
+          "kana": "にひゃくじゅうえん",
+          "en": "¥210"
+        },
+        {
+          "kanji": "千二百円",
+          "kana": "せんにひゃくえん",
+          "en": "¥1,200"
+        },
+        {
+          "kanji": "百万円",
+          "kana": "ひゃくまんえん",
+          "en": "¥1,000,000"
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [],
+  "vocabSections": [
+    {
+      "title": "Large numbers",
+      "words": [
+        [
+          "百",
+          "ひゃく",
+          "100"
+        ],
+        [
+          "三百",
+          "さんびゃく",
+          "300 (sound changes)"
+        ],
+        [
+          "四百",
+          "よんひゃく",
+          "400"
+        ],
+        [
+          "六百",
+          "ろっぴゃく",
+          "600 (sound changes)"
+        ],
+        [
+          "八百",
+          "はっぴゃく",
+          "800 (sound changes)"
+        ],
+        [
+          "何百ですか",
+          "なんびゃくですか",
+          "how many hundreds?"
+        ],
+        [
+          "千",
+          "せん",
+          "1000"
+        ],
+        [
+          "三千",
+          "さんぜん",
+          "3000 (sound changes)"
+        ],
+        [
+          "六千",
+          "ろくせん",
+          "6000"
+        ],
+        [
+          "八千",
+          "はっせん",
+          "8000"
+        ],
+        [
+          "何千ですか",
+          "なんぜんですか",
+          "how many thousands?"
+        ],
+        [
+          "一万",
+          "いちまん",
+          "10 000"
+        ],
+        [
+          "五万",
+          "ごまん",
+          "50 000"
+        ],
+        [
+          "百万",
+          "ひゃくまん",
+          "1 000 000"
+        ],
+        [
+          "何万ですか",
+          "なんまんですか",
+          "how many tens of thousands?"
+        ],
+        [
+          "九十円",
+          "きゅうじゅうえん",
+          "¥90"
+        ],
+        [
+          "二百十円",
+          "にひゃくじゅうえん",
+          "¥210"
+        ],
+        [
+          "千二百円",
+          "せんにひゃくえん",
+          "¥1200"
+        ],
+        [
+          "百万円",
+          "ひゃくまんえん",
+          "¥1 000 000"
+        ]
+      ]
+    },
+    {
+      "title": "Shop expressions",
+      "words": [
+        [
+          "いらっしゃいませ",
+          "いらっしゃいませ",
+          "welcome, may I help you?"
+        ],
+        [
+          "ありがとうございました",
+          "ありがとうございました",
+          "thank you very much"
+        ],
+        [
+          "いくらですか",
+          "いくらですか",
+          "how much is it?"
+        ],
+        [
+          "〜を ください",
+          "〜を ください",
+          "may I take ~? / please give me ~"
+        ],
+        [
+          "ぜんぶ",
+          "ぜんぶ",
+          "all"
+        ],
+        [
+          "ぜんぶで",
+          "ぜんぶで",
+          "in total"
+        ],
+        [
+          "おみやげ",
+          "おみやげ",
+          "souvenir"
+        ],
+        [
+          "おつり",
+          "おつり",
+          "change"
+        ]
+      ]
+    },
+    {
+      "title": "こそあど, demonstratives",
+      "words": [
+        [
+          "これ",
+          "これ",
+          "this one"
+        ],
+        [
+          "それ",
+          "それ",
+          "that one"
+        ],
+        [
+          "あれ",
+          "あれ",
+          "that one over there"
+        ],
+        [
+          "どれ",
+          "どれ",
+          "which one?"
+        ],
+        [
+          "この",
+          "この",
+          "this (+ noun)"
+        ],
+        [
+          "その",
+          "その",
+          "that (+ noun)"
+        ],
+        [
+          "あの",
+          "あの",
+          "that over there (+ noun)"
+        ],
+        [
+          "どの",
+          "どの",
+          "which? (+ noun)"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "Large number counting system",
+      "note": "In Japanese, the comma moves one digit to the left compared to English, a large number is grouped in 万 (10,000s), not 1,000s.",
+      "table": {
+        "headers": [
+          "Number",
+          "万 grouping",
+          "Japanese"
+        ],
+        "rows": [
+          [
+            "420,000",
+            "42 ten-thousand",
+            "42万 （よんじゅうにまん）"
+          ],
+          [
+            "1,000,000",
+            "100 ten-thousand",
+            "100万 （ひゃくまん）"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 1, Asking and saying how much something is",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "ざっしは いくらですか。",
+          "en": "How much is the magazine?",
+          "bold": [
+            "いくら"
+          ]
+        },
+        "a": {
+          "jp": "ざっしは 十二ドルです。",
+          "en": "The magazine is $12.00."
+        }
+      },
+      "table": {
+        "headers": [
+          "Item",
+          "Price"
+        ],
+        "rows": [
+          [
+            "ざっし",
+            "二十二ドル ($22.00)"
+          ],
+          [
+            "おべんとう",
+            "二百九十八円 (¥298)"
+          ],
+          [
+            "けいたいでんわ",
+            "九万円 (¥90,000)"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 2, Asking for and pointing to an item",
+      "note": "これ/それ/あれ/どれ are used by themselves (stand-alone pronouns).",
+      "example": {
+        "q": {
+          "jp": "どれですか。",
+          "en": "Which one is it?",
+          "bold": [
+            "どれ"
+          ]
+        },
+        "a": {
+          "jp": "これです。",
+          "en": "It is this one."
+        }
+      },
+      "practice": {
+        "title": "Image practice, point and answer",
+        "note": "For each numbered picture, say どれ／これ／それ／あれ です as appropriate.",
+        "items": [
+          {
+            "prompt": "それ (pointing to an object near the listener)",
+            "answer": "それです。",
+            "en": "It is that one."
+          },
+          {
+            "prompt": "これ (pointing to an object near the speaker)",
+            "answer": "これです。",
+            "en": "It is this one."
+          },
+          {
+            "prompt": "これ と それ (pointing to both objects)",
+            "answer": "これと それです。",
+            "en": "It is this one and that one."
+          }
+        ]
+      }
+    },
+    {
+      "title": "れんしゅう 3, Asking and saying which one",
+      "note": "この/その/あの/どの need a noun straight after them (noun modifiers).",
+      "example": {
+        "q": {
+          "jp": "どの ざっしが おもしろいですか。",
+          "en": "Which magazine is interesting?",
+          "bold": [
+            "どの"
+          ]
+        },
+        "a": {
+          "jp": "その ざっしが おもしろいです。",
+          "en": "That magazine is interesting."
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "どの ぬいぐるみを かいましたか。",
+          "en": "Which soft toy did you buy?",
+          "bold": [
+            "どの"
+          ]
+        },
+        "a": {
+          "jp": "あの ぬいぐるみを かいました。",
+          "en": "I bought that soft toy over there."
+        }
+      },
+      "table": {
+        "headers": [
+          "Type",
+          "Pattern"
+        ],
+        "rows": [
+          [
+            "Describing an item",
+            "Q: どの＋item＋が＋adjective＋ですか。 A: こ／そ／あ＋の＋item＋が＋adjective＋です。"
+          ],
+          [
+            "Doing an action to an item",
+            "Q: どの＋item＋を＋verb＋ますか。 A: こ／そ／あ＋の＋item＋を＋verb＋ます。"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Asking someone to do something (て form + ください)",
+      "note": "",
+      "example": {
+        "q": {
+          "jp": "その しゃしんを みせて ください。",
+          "en": "Please show (me) that photo.",
+          "bold": [
+            "みせて ください"
+          ]
+        },
+        "a": {
+          "jp": "はい、どうぞ。",
+          "en": "Sure, here you go."
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Item を",
+            "verb て",
+            "ください。"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Group 1 / Godan verbs, て form",
+      "note": "い, ち, り → って ／ び, み, に → んで ／ き → いて ／ ぎ → いで ／ everything else → て. Exception: いきます → いって.",
+      "table": {
+        "headers": [
+          "ます form",
+          "て form",
+          "English"
+        ],
+        "rows": [
+          [
+            "あそびます",
+            "あそんで",
+            "to play/muck around"
+          ],
+          [
+            "いいます",
+            "いって",
+            "to say/tell"
+          ],
+          [
+            "いきます",
+            "いって",
+            "to go"
+          ],
+          [
+            "およぎます",
+            "およいで",
+            "to swim"
+          ],
+          [
+            "かきます",
+            "かいて",
+            "to write"
+          ],
+          [
+            "かいます",
+            "かって",
+            "to buy"
+          ],
+          [
+            "かします",
+            "かして",
+            "to lend"
+          ],
+          [
+            "ききます",
+            "きいて",
+            "to listen"
+          ],
+          [
+            "すわります",
+            "すわって",
+            "to sit down"
+          ],
+          [
+            "たちます",
+            "たって",
+            "to stand up"
+          ],
+          [
+            "つかいます",
+            "つかって",
+            "to use"
+          ],
+          [
+            "つくります",
+            "つくって",
+            "to make"
+          ],
+          [
+            "のみます",
+            "のんで",
+            "to drink"
+          ],
+          [
+            "はいります",
+            "はいって",
+            "to enter"
+          ],
+          [
+            "はなします",
+            "はなして",
+            "to talk"
+          ],
+          [
+            "まちます",
+            "まって",
+            "to wait"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Group 2 / Ichidan verbs, て form",
+      "note": "Remove ます and add て.",
+      "table": {
+        "headers": [
+          "ます form",
+          "て form",
+          "English"
+        ],
+        "rows": [
+          [
+            "あけます",
+            "あけて",
+            "to open"
+          ],
+          [
+            "いれます",
+            "いれて",
+            "to put in"
+          ],
+          [
+            "しめます",
+            "しめて",
+            "to close/shut"
+          ],
+          [
+            "たべます",
+            "たべて",
+            "to eat"
+          ],
+          [
+            "みせます",
+            "みせて",
+            "to show"
+          ],
+          [
+            "みます",
+            "みて",
+            "to look/see/watch"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Group 3 / Irregular verbs, て form",
+      "note": "",
+      "table": {
+        "headers": [
+          "ます form",
+          "て form",
+          "English"
+        ],
+        "rows": [
+          [
+            "きます",
+            "きて",
+            "to come"
+          ],
+          [
+            "します",
+            "して",
+            "to do/play"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "こそあど",
+      "paragraphs": [
+        "こ = near the speaker, そ = near the listener, あ = far from both, ど = question.",
+        "こ/そ/あ/ど + れ stand alone. こ/そ/あ/ど + の need a noun straight after, e.g. この本 (this book)."
+      ],
+      "examples": [
+        {
+          "jp": "これ／この本",
+          "en": "this one / this book"
+        },
+        {
+          "jp": "それ／その本",
+          "en": "that one / that book"
+        },
+        {
+          "jp": "あれ／あの本",
+          "en": "that one over there / that book over there"
+        },
+        {
+          "jp": "どれ／どの本",
+          "en": "which one? / which book?"
+        }
+      ]
+    },
+    {
+      "title": "Verb groups overview",
+      "paragraphs": [
+        "All Japanese verbs have an i-sound or e-sound right before ます (のみます = i-sound, たべます = e-sound).",
+        "There are three verb groups: Group 1 / Godan (most verbs), Group 2 / Ichidan (e-sound + ます, or a single hiragana + ます, with exceptions), and Group 3 / Irregular (します, きます).",
+        "て form is used for many expressions, this unit introduces 〜て ください, meaning 'please do'."
+      ],
+      "examples": []
+    }
+  ]
+}

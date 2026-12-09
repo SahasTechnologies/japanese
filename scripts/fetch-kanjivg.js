@@ -54,7 +54,7 @@ function extractPaths(svgText) {
   const pathRegex = /<path[^>]+\bd="([^"]+)"/g;
   let m;
   while ((m = pathRegex.exec(svgText)) !== null) {
-    if (/^[Mm][\d\s,.\-]+/.test(m[1])) paths.push(m[1]);
+    if (/^[Mm][\d\s,.-]+/.test(m[1])) paths.push(m[1]);
   }
   return paths;
 }
@@ -70,7 +70,7 @@ async function fetchKanji(ch) {
       if (!text.includes('<svg')) continue;
       const paths = extractPaths(text);
       if (paths.length > 0) return paths;
-    } catch (_) {}
+    } catch {}
   }
   console.warn(`  Could not fetch strokes for: ${ch} (U+${codepoint(ch)})`);
   return [];
@@ -108,7 +108,7 @@ async function main() {
   // keep previously fetched strokes for any character that failed this time,
   // so a flaky network can't wipe out good data
   let previous = {};
-  try { previous = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {}; } catch (_) {}
+  try { previous = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {}; } catch {}
   for (const ch of LIST) {
     if (!result[ch]?.length && previous[ch]?.length) result[ch] = previous[ch];
   }

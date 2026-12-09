@@ -22,7 +22,7 @@ export function renderReading4() {
     p.qs.map(q => ({
       ...q,
       q: `<div style="font-size:12px;color:var(--ink2);margin-bottom:6px">${p.title}</div>${furigana(q.q)}`,
-      options: (q.o || q.options).map(furigana),
+      options: q.o.map(furigana),
     }))
   );
 
@@ -57,7 +57,7 @@ export function renderReading4() {
       passage.qs.map(q => ({
         ...q,
         q: furigana(q.q),
-        options: (q.o || q.options).map(furigana),
+        options: q.o.map(furigana),
       })),
       { onDone: (s, t) => updateBest('reading4', s, t) }
     );

@@ -1,0 +1,1235 @@
+{
+  "id": 10,
+  "title": "Unit 10",
+  "subtitle": "スポーツヒーロー · Sports hero: the dictionary form, 〜ことが 好き／上手／できます",
+  "kanji": [
+    {
+      "glyph": "毎",
+      "sentences": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "en": "every day"
+        },
+        {
+          "kanji": "毎月",
+          "kana": "まいつき",
+          "en": "every month"
+        },
+        {
+          "kanji": "毎年",
+          "kana": "まいとし",
+          "en": "every year"
+        },
+        {
+          "kanji": "毎日 新聞を よみます。",
+          "kana": "まいにち しんぶんを よみます。",
+          "en": "I read the newspaper every day."
+        }
+      ]
+    },
+    {
+      "glyph": "今",
+      "sentences": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "en": "now"
+        },
+        {
+          "kanji": "今から",
+          "kana": "いまから",
+          "en": "from now"
+        },
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "en": "today"
+        },
+        {
+          "kanji": "今月",
+          "kana": "こんげつ",
+          "en": "this month"
+        },
+        {
+          "kanji": "今年",
+          "kana": "ことし",
+          "en": "this year"
+        }
+      ]
+    },
+    {
+      "glyph": "週",
+      "sentences": [
+        {
+          "kanji": "今週",
+          "kana": "こんしゅう",
+          "en": "this week"
+        },
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "en": "every week"
+        },
+        {
+          "kanji": "週まつ",
+          "kana": "しゅうまつ",
+          "en": "weekend"
+        },
+        {
+          "kanji": "週に 一かい",
+          "kana": "しゅうに いっかい",
+          "en": "once a week"
+        }
+      ]
+    },
+    {
+      "glyph": "先",
+      "sentences": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "en": "teacher"
+        },
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "en": "last week"
+        },
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "en": "last month"
+        },
+        {
+          "kanji": "先日",
+          "kana": "せんじつ",
+          "en": "the other day"
+        }
+      ]
+    },
+    {
+      "glyph": "来",
+      "sentences": [
+        {
+          "kanji": "来て ください。",
+          "kana": "きて ください。",
+          "en": "Please come."
+        },
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "en": "next week"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "en": "next month"
+        },
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "en": "next year"
+        }
+      ]
+    },
+    {
+      "glyph": "名",
+      "sentences": [
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "en": "name"
+        },
+        {
+          "kanji": "名古屋",
+          "kana": "なごや",
+          "en": "Nagoya (name of a Japanese city)"
+        },
+        {
+          "kanji": "有名な 人",
+          "kana": "ゆうめいな ひと",
+          "en": "famous person"
+        },
+        {
+          "kanji": "名人",
+          "kana": "めいじん",
+          "en": "expert/master"
+        }
+      ]
+    }
+  ],
+  "qaSections": [],
+  "phraseChevrons": [
+    {
+      "title": "Language patterns",
+      "groups": [
+        {
+          "label": "Saying that you like or dislike doing something",
+          "items": [
+            {
+              "jp": "およぐことが 好きです。",
+              "kana": "およぐことが すきです。",
+              "en": "I like swimming."
+            },
+            {
+              "jp": "ダンスを することが きらいです。",
+              "kana": "ダンスを することが きらいです。",
+              "en": "I don't like dancing."
+            }
+          ]
+        },
+        {
+          "label": "Saying that someone is good or bad at doing something",
+          "items": [
+            {
+              "jp": "先生は えを かくことが 上手です。",
+              "kana": "せんせいは えを かくことが じょうずです。",
+              "en": "The teacher is good at drawing pictures."
+            },
+            {
+              "jp": "おとうとは えいごを はなすことが 下手です。",
+              "kana": "おとうとは えいごを はなすことが へたです。",
+              "en": "My little brother is bad at speaking English."
+            }
+          ]
+        },
+        {
+          "label": "Saying that you can, cannot, could or could not do something",
+          "items": [
+            {
+              "jp": "いとこは りょうりを つくることが できます。",
+              "kana": "いとこは りょうりを つくることが できます。",
+              "en": "My cousin can cook."
+            },
+            {
+              "jp": "いもうとは おはしを つかうことが できません。",
+              "kana": "いもうとは おはしを つかうことが できません。",
+              "en": "My little sister cannot use chopsticks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Extra kanji examples, 住 (to live) & 好 (to like)",
+      "groups": [
+        {
+          "label": "住 (す／ジュウ), to live",
+          "items": [
+            {
+              "jp": "住んで います。",
+              "kana": "すんで います。",
+              "en": "I live."
+            },
+            {
+              "jp": "住んで いました。",
+              "kana": "すんで いました。",
+              "en": "I lived."
+            },
+            {
+              "jp": "京都に 住んで います。",
+              "kana": "きょうとに すんで います。",
+              "en": "I live in Kyoto."
+            },
+            {
+              "jp": "住所",
+              "kana": "じゅうしょ",
+              "en": "address"
+            }
+          ]
+        },
+        {
+          "label": "好 (す／コウ), to like",
+          "items": [
+            {
+              "jp": "好きな 食べもの",
+              "kana": "すきな たべもの",
+              "en": "the food I like"
+            },
+            {
+              "jp": "ケーキが 好きです。",
+              "kana": "ケーキが すきです。",
+              "en": "I like cake."
+            },
+            {
+              "jp": "ゴルフが 好きでした。",
+              "kana": "ゴルフが すきでした。",
+              "en": "I used to like golf."
+            },
+            {
+              "jp": "好きな 人",
+              "kana": "すきな ひと",
+              "en": "the person I like"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabSections": [
+    {
+      "title": "Names of sports, CORE",
+      "words": [
+        [
+          "あいきどう",
+          "あいきどう",
+          "aikido (Japanese self-defence)"
+        ],
+        [
+          "きゅうどう",
+          "きゅうどう",
+          "kyudo (Japanese archery)"
+        ],
+        [
+          "クリケット",
+          "クリケット",
+          "cricket"
+        ],
+        [
+          "じゅうどう",
+          "じゅうどう",
+          "judo"
+        ],
+        [
+          "たいそう",
+          "たいそう",
+          "gymnastics"
+        ],
+        [
+          "とびこみ",
+          "とびこみ",
+          "diving"
+        ],
+        [
+          "バドミントン",
+          "バドミントン",
+          "badminton"
+        ],
+        [
+          "フットボール",
+          "フットボール",
+          "football"
+        ],
+        [
+          "りくじょう",
+          "りくじょう",
+          "athletics"
+        ]
+      ]
+    },
+    {
+      "title": "Names of sports, MORE",
+      "words": [
+        [
+          "からて",
+          "からて",
+          "karate"
+        ],
+        [
+          "けんどう",
+          "けんどう",
+          "kendo (Japanese fencing)"
+        ],
+        [
+          "ゴルフ",
+          "ゴルフ",
+          "golf"
+        ],
+        [
+          "サッカー",
+          "サッカー",
+          "soccer/football"
+        ],
+        [
+          "じょうば",
+          "じょうば",
+          "horse riding"
+        ],
+        [
+          "水えい",
+          "すいえい",
+          "swimming"
+        ],
+        [
+          "スケート",
+          "スケート",
+          "skating"
+        ],
+        [
+          "テニス",
+          "テニス",
+          "tennis"
+        ],
+        [
+          "ネットボール",
+          "ネットボール",
+          "netball"
+        ],
+        [
+          "マラソン",
+          "マラソン",
+          "marathon"
+        ],
+        [
+          "やきゅう",
+          "やきゅう",
+          "baseball"
+        ],
+        [
+          "ラグビー",
+          "ラグビー",
+          "rugby"
+        ]
+      ]
+    },
+    {
+      "title": "Nouns, CORE",
+      "words": [
+        [
+          "位",
+          "い",
+          "place (一位 いちい 1st place, 二位 にい 2nd place)"
+        ],
+        [
+          "オリンピック",
+          "オリンピック",
+          "the Olympics"
+        ],
+        [
+          "キャプテン",
+          "キャプテン",
+          "captain"
+        ],
+        [
+          "金メダル",
+          "きんメダル",
+          "gold medal"
+        ],
+        [
+          "銀メダル",
+          "ぎんメダル",
+          "silver medal"
+        ],
+        [
+          "銅メダル",
+          "どうメダル",
+          "bronze medal"
+        ],
+        [
+          "こくせき",
+          "こくせき",
+          "nationality"
+        ],
+        [
+          "しあい",
+          "しあい",
+          "competition/game/tournament/match"
+        ],
+        [
+          "チーム",
+          "チーム",
+          "team"
+        ],
+        [
+          "チャンピオン",
+          "チャンピオン",
+          "champion"
+        ],
+        [
+          "てん",
+          "てん",
+          "point/score (一てん いってん, 二てん にてん)"
+        ],
+        [
+          "たいじゅう",
+          "たいじゅう",
+          "body weight"
+        ]
+      ]
+    },
+    {
+      "title": "Nouns, MORE",
+      "words": [
+        [
+          "きょうぎ",
+          "きょうぎ",
+          "sporting discipline"
+        ],
+        [
+          "じゅんびたいそう",
+          "じゅんびたいそう",
+          "warm-up exercise"
+        ],
+        [
+          "しんちょう",
+          "しんちょう",
+          "height"
+        ],
+        [
+          "大会",
+          "たいかい",
+          "competition/tournament/convention"
+        ],
+        [
+          "キロ",
+          "キロ",
+          "kilogram (kg)"
+        ],
+        [
+          "センチ",
+          "センチ",
+          "centimetre (cm)"
+        ]
+      ]
+    },
+    {
+      "title": "Verbs, Group 1 (Godan): ます form → dictionary form",
+      "words": [
+        [
+          "およぎます",
+          "およぎます",
+          "to swim (dictionary form およぐ)"
+        ],
+        [
+          "おわります",
+          "おわります",
+          "to finish (dictionary form おわる)"
+        ],
+        [
+          "かちます",
+          "かちます",
+          "to win (dictionary form かつ)"
+        ],
+        [
+          "がんばります",
+          "がんばります",
+          "to try hard (dictionary form がんばる)"
+        ],
+        [
+          "けります",
+          "けります",
+          "to kick (dictionary form ける)"
+        ],
+        [
+          "たちます",
+          "たちます",
+          "to stand up (dictionary form たつ)"
+        ],
+        [
+          "つかいます",
+          "つかいます",
+          "to use (dictionary form つかう)"
+        ],
+        [
+          "のります",
+          "のります",
+          "to ride (dictionary form のる)"
+        ],
+        [
+          "はしります",
+          "はしります",
+          "to run (dictionary form はしる)"
+        ],
+        [
+          "入ります",
+          "はいります",
+          "to enter (dictionary form 入る はいる)"
+        ],
+        [
+          "行きます",
+          "いきます",
+          "to go (dictionary form 行く いく)"
+        ]
+      ]
+    },
+    {
+      "title": "Verbs, Group 2 (Ichidan): ます form → dictionary form",
+      "words": [
+        [
+          "うけます",
+          "うけます",
+          "to catch/receive (dictionary form うける)"
+        ],
+        [
+          "おきます",
+          "おきます",
+          "to get up/wake up (dictionary form おきる)"
+        ],
+        [
+          "おしえます",
+          "おしえます",
+          "to teach (dictionary form おしえる)"
+        ],
+        [
+          "おぼえます",
+          "おぼえます",
+          "to remember (dictionary form おぼえる)"
+        ],
+        [
+          "つづけます",
+          "つづけます",
+          "to continue (dictionary form つづける)"
+        ],
+        [
+          "出ます",
+          "でます",
+          "to leave/attend/participate (dictionary form 出る でる)"
+        ],
+        [
+          "なげます",
+          "なげます",
+          "to throw (dictionary form なげる)"
+        ],
+        [
+          "まけます",
+          "まけます",
+          "to lose (dictionary form まける)"
+        ],
+        [
+          "見つけます",
+          "みつけます",
+          "to find (dictionary form 見つける みつける)"
+        ],
+        [
+          "見ます",
+          "みます",
+          "to see/watch/look at (dictionary form 見る みる)"
+        ],
+        [
+          "やめます",
+          "やめます",
+          "to quit (dictionary form やめる)"
+        ]
+      ]
+    },
+    {
+      "title": "Verbs, Group 3 (Irregular): ます form → dictionary form",
+      "words": [
+        [
+          "来ます",
+          "きます",
+          "to come (dictionary form 来る くる)"
+        ],
+        [
+          "うんてんします",
+          "うんてんします",
+          "to drive (dictionary form うんてんする)"
+        ],
+        [
+          "さんかします",
+          "さんかします",
+          "to participate (dictionary form さんかする)"
+        ],
+        [
+          "じゅんびします",
+          "じゅんびします",
+          "to prepare (dictionary form じゅんびする)"
+        ],
+        [
+          "ジョギングします",
+          "ジョギングします",
+          "to jog (dictionary form ジョギングする)"
+        ],
+        [
+          "そうじします",
+          "そうじします",
+          "to clean (dictionary form そうじする)"
+        ],
+        [
+          "ゆうしょうします",
+          "ゆうしょうします",
+          "to win the championship (dictionary form ゆうしょうする)"
+        ],
+        [
+          "リラックスします",
+          "リラックスします",
+          "to relax (dictionary form リラックスする)"
+        ],
+        [
+          "れんしゅうします",
+          "れんしゅうします",
+          "to practise (dictionary form れんしゅうする)"
+        ]
+      ]
+    }
+  ],
+  "grammarPractice": [
+    {
+      "title": "ぶんぽう ポイント 1, Saying that you like or dislike doing something (workbook 215)",
+      "note": "Put the verb in its dictionary form, add ことが, then 好きです (like) or きらいです (dislike). The activity you like or dislike takes が.",
+      "example": {
+        "q": {
+          "jp": "バスケットボールを することが 好きです。",
+          "en": "I like playing basketball.",
+          "bold": [
+            "することが 好きです"
+          ]
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "バスケットボールを 見ることが きらいです。",
+          "en": "I don't like / I dislike watching basketball.",
+          "bold": [
+            "見ることが きらいです"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Pattern",
+            "Verb (dictionary form)",
+            "ことが 好きです。"
+          ],
+          [
+            "Pattern",
+            "Verb (dictionary form)",
+            "ことが きらいです。"
+          ],
+          [
+            "Noun",
+            "Sports noun",
+            "を する ことが 好きです。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "およぐ",
+          "ことが",
+          "好きです。"
+        ],
+        [
+          "ダンスを する",
+          "ことが",
+          "きらいです。"
+        ]
+      ],
+      "practice": {
+        "title": "Say it in Japanese",
+        "note": "Use the dictionary form of the verb in brackets + ことが 好きです／きらいです。",
+        "items": [
+          {
+            "prompt": "I like swimming. (およぎます)",
+            "answer": "およぐ ことが 好きです。",
+            "en": "およぐ ことが すきです。"
+          },
+          {
+            "prompt": "I don't like dancing. (ダンスを します)",
+            "answer": "ダンスを する ことが きらいです。",
+            "en": "ダンスを する ことが きらいです。"
+          },
+          {
+            "prompt": "I like watching basketball. (見ます)",
+            "answer": "バスケットボールを 見る ことが 好きです。",
+            "en": "バスケットボールを みる ことが すきです。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント 2, Saying that someone is good or bad at doing something (workbook 217)",
+      "note": "上手 (じょうず) = good at, 下手 (へた) = bad at. The person takes は and the activity takes が; the verb stays in the dictionary form + ことが.",
+      "example": {
+        "q": {
+          "jp": "たかはしさんは 人の 前で はなす ことが 上手です。",
+          "en": "Takahashi-san is good at speaking in front of people.",
+          "bold": [
+            "はなす ことが 上手です"
+          ]
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "いもうとは かんじを 書く ことが 下手です。",
+          "en": "My little sister is bad at writing kanji.",
+          "bold": [
+            "書く ことが 下手です"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Pattern",
+            "Person は",
+            "Verb (dictionary form) ことが",
+            "上手です。"
+          ],
+          [
+            "Pattern",
+            "Person は",
+            "Verb (dictionary form) ことが",
+            "下手です。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "先生は",
+          "えを かく ことが",
+          "上手です。"
+        ],
+        [
+          "おとうとは",
+          "えいごを はなす ことが",
+          "下手です。"
+        ]
+      ],
+      "practice": {
+        "title": "Say it in Japanese",
+        "note": "Use 上手です or 下手です with the dictionary form + ことが.",
+        "items": [
+          {
+            "prompt": "The teacher is good at drawing pictures. (かきます)",
+            "answer": "先生は えを かく ことが 上手です。",
+            "en": "せんせいは えを かく ことが じょうずです。"
+          },
+          {
+            "prompt": "My little brother is bad at speaking English. (はなします)",
+            "answer": "おとうとは えいごを はなす ことが 下手です。",
+            "en": "おとうとは えいごを はなす ことが へたです。"
+          },
+          {
+            "prompt": "I am bad at writing kanji. (書きます)",
+            "answer": "私は かんじを 書く ことが 下手です。",
+            "en": "わたしは かんじを かく ことが へたです。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "ぶんぽう ポイント 3, Saying that you can, cannot, could or could not do something (workbook 219)",
+      "note": "できます = can do, できません = cannot do. For the past, use できました (could) and できませんでした (could not).",
+      "example": {
+        "q": {
+          "jp": "日本ごの しんぶんを よむ ことが できますか。",
+          "en": "Can you read a Japanese newspaper?",
+          "bold": [
+            "よむ ことが できますか"
+          ]
+        }
+      },
+      "example2": {
+        "q": {
+          "jp": "ひできさんは しあいに かつ ことが できませんでした。",
+          "en": "Hideki could not win the competition.",
+          "bold": [
+            "かつ ことが できませんでした"
+          ]
+        }
+      },
+      "pattern": {
+        "headers": [],
+        "rows": [
+          [
+            "Q",
+            "Verb (dictionary form) ことが",
+            "できますか。"
+          ],
+          [
+            "A",
+            "はい、できます。",
+            "いいえ、できません。"
+          ],
+          [
+            "Past",
+            "できました。",
+            "できませんでした。"
+          ]
+        ]
+      },
+      "drills": [
+        [
+          "いとこは",
+          "りょうりを つくる ことが",
+          "できます。"
+        ],
+        [
+          "いもうとは",
+          "おはしを つかう ことが",
+          "できません。"
+        ]
+      ],
+      "practice": {
+        "title": "Say it in Japanese",
+        "note": "Use the dictionary form + ことが できます／できません.",
+        "items": [
+          {
+            "prompt": "My cousin can cook. (つくります)",
+            "answer": "いとこは りょうりを つくる ことが できます。",
+            "en": "いとこは りょうりを つくる ことが できます。"
+          },
+          {
+            "prompt": "My little sister cannot use chopsticks. (つかいます)",
+            "answer": "いもうとは おはしを つかう ことが できません。",
+            "en": "いもうとは おはしを つかう ことが できません。"
+          },
+          {
+            "prompt": "Could you read a Japanese newspaper? (よみます)",
+            "answer": "日本ごの しんぶんを よむ ことが できましたか。",
+            "en": "にほんごの しんぶんを よむ ことが できましたか。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "The dictionary form, Group 1 (Godan) verbs",
+      "note": "Delete ます and change the stem sound from i to u. So およぎます → およぐ and かちます → かつ.",
+      "table": {
+        "headers": [
+          "ます form",
+          "Dictionary form",
+          "English"
+        ],
+        "rows": [
+          [
+            "およぎます",
+            "およぐ",
+            "to swim"
+          ],
+          [
+            "おわります",
+            "おわる",
+            "to finish"
+          ],
+          [
+            "かちます",
+            "かつ",
+            "to win"
+          ],
+          [
+            "がんばります",
+            "がんばる",
+            "to try hard"
+          ],
+          [
+            "けります",
+            "ける",
+            "to kick"
+          ],
+          [
+            "たちます",
+            "たつ",
+            "to stand up"
+          ],
+          [
+            "つかいます",
+            "つかう",
+            "to use"
+          ],
+          [
+            "のります",
+            "のる",
+            "to ride"
+          ],
+          [
+            "はしります",
+            "はしる",
+            "to run"
+          ],
+          [
+            "入ります",
+            "入る",
+            "to enter"
+          ],
+          [
+            "行きます",
+            "行く",
+            "to go"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "The dictionary form, Group 2 (Ichidan) verbs",
+      "note": "Delete ます and add る. The kana before ます is usually an ‘e’ sound, but おきます and 見ます are also Group 2 even though they use an ‘i’ sound.",
+      "table": {
+        "headers": [
+          "ます form",
+          "Dictionary form",
+          "English"
+        ],
+        "rows": [
+          [
+            "うけます",
+            "うける",
+            "to catch/receive"
+          ],
+          [
+            "おきます",
+            "おきる",
+            "to get up/wake up"
+          ],
+          [
+            "おしえます",
+            "おしえる",
+            "to teach"
+          ],
+          [
+            "おぼえます",
+            "おぼえる",
+            "to remember"
+          ],
+          [
+            "つづけます",
+            "つづける",
+            "to continue"
+          ],
+          [
+            "出ます",
+            "出る",
+            "to leave/attend/participate"
+          ],
+          [
+            "なげます",
+            "なげる",
+            "to throw"
+          ],
+          [
+            "まけます",
+            "まける",
+            "to lose"
+          ],
+          [
+            "見つけます",
+            "見つける",
+            "to find"
+          ],
+          [
+            "見ます",
+            "見る",
+            "to see/watch/look at"
+          ],
+          [
+            "やめます",
+            "やめる",
+            "to quit"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "The dictionary form, Group 3 (Irregular) verbs",
+      "note": "There is no rule for these, learn them one by one. 来ます → 来る and します → する are the two irregulars; every 〜します compound becomes 〜する.",
+      "table": {
+        "headers": [
+          "ます form",
+          "Dictionary form",
+          "English"
+        ],
+        "rows": [
+          [
+            "来ます",
+            "来る",
+            "to come"
+          ],
+          [
+            "うんてんします",
+            "うんてんする",
+            "to drive"
+          ],
+          [
+            "さんかします",
+            "さんかする",
+            "to participate"
+          ],
+          [
+            "じゅんびします",
+            "じゅんびする",
+            "to prepare"
+          ],
+          [
+            "ジョギングします",
+            "ジョギングする",
+            "to jog"
+          ],
+          [
+            "そうじします",
+            "そうじする",
+            "to clean"
+          ],
+          [
+            "ゆうしょうします",
+            "ゆうしょうする",
+            "to win the championship"
+          ],
+          [
+            "リラックスします",
+            "リラックスする",
+            "to relax"
+          ],
+          [
+            "れんしゅうします",
+            "れんしゅうする",
+            "to practise"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Group 1 and the hiragana chart",
+      "note": "Changing a Group 1 verb is easier if you remember the hiragana chart: a = plain negative forms, i = ます form, u = plain present positive / dictionary form, e = potential form, o = volitional form. If the hiragana before ます is い, the negative before ない／なかった becomes わ instead of あ (買います → 買わない, 買わなかった).",
+      "table": {
+        "headers": [
+          "Form",
+          "Sound",
+          "よみます (to read)",
+          "およぎます (to swim)",
+          "かいます (to buy)"
+        ],
+        "rows": [
+          [
+            "Plain present and past negative",
+            "a",
+            "よまない／よまなかった",
+            "およがない／およがなかった",
+            "買わない／買わなかった"
+          ],
+          [
+            "ます form",
+            "i",
+            "よみます",
+            "およぎます",
+            "買います"
+          ],
+          [
+            "Plain present positive / dictionary form",
+            "u",
+            "よむ",
+            "およぐ",
+            "買う"
+          ],
+          [
+            "Potential form",
+            "e",
+            "よめる",
+            "およげる",
+            "買える"
+          ],
+          [
+            "Volitional form",
+            "o",
+            "よもう",
+            "およごう",
+            "買おう"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Quizlet Sup Unit 10, revision levels",
+      "note": "The deck splits Unit 10 revision into three Quizlet levels, in order of difficulty.",
+      "table": {
+        "headers": [
+          "Level",
+          "Quizlet deck",
+          "Covers"
+        ],
+        "rows": [
+          [
+            "Level 1",
+            "Quizlet U10 - Level 1",
+            "Verbs & Kanji"
+          ],
+          [
+            "Level 2",
+            "Quizlet U10 - Level 2",
+            "Nouns & sentences"
+          ],
+          [
+            "Level 3",
+            "Quizlet U10 - Level 3",
+            "ALL"
+          ]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Telling Group 1 from Group 2, the sound before ます",
+      "paragraphs": [
+        "If the kana before ます is an ‘e’ sound (え, け, せ, て, ね, へ, め, れ, げ, ぜ, で, べ), the verb is Group 2 (Ichidan): たべます, おしえます, なげます, まけます.",
+        "If it is an ‘i’ sound, the verb is usually Group 1: かちます, たちます, のります, はしります. Watch the short ones: verbs with a single kana before ます, 見ます (みます), 出ます (でます), are Group 2, and おきます (おきる) is the exception among the ‘i’ sound verbs starred in the deck."
+      ],
+      "examples": [
+        {
+          "jp": "おしえます → おしえる",
+          "en": "‘e’ sound, Group 2"
+        },
+        {
+          "jp": "かちます → かつ",
+          "en": "‘i’ sound, Group 1"
+        },
+        {
+          "jp": "おきます → おきる",
+          "en": "‘i’ sound, but Group 2 (exception)"
+        },
+        {
+          "jp": "見ます → 見る",
+          "en": "one kana before ます, Group 2"
+        }
+      ]
+    },
+    {
+      "title": "こと and の, more than one way to say it",
+      "paragraphs": [
+        "The patterns in this unit also work with の instead of こと. こと and の are often interchangeable, but の is used less often in formal written Japanese.",
+        "So うたうことが 好きです。= うたうのが 好きです。, and まんがを かくことが 上手です。= まんがを かくのが 上手です。"
+      ],
+      "examples": [
+        {
+          "jp": "うたうことが 好きです。 ＝ うたうのが 好きです。",
+          "en": "I like singing."
+        },
+        {
+          "jp": "まんがを かくことが 上手です。 ＝ まんがを かくのが 上手です。",
+          "en": "(Someone) is good at drawing manga."
+        },
+        {
+          "jp": "私は えを かくのが 下手でした。",
+          "en": "I was bad at drawing pictures."
+        }
+      ]
+    },
+    {
+      "title": "テスト！ はやく いいましょう！, how the deck tests this unit",
+      "paragraphs": [
+        "The Unit 10 summary finishes with two quick test slides over the same ます form / dictionary form table. The first hides the ます form column, so you read the dictionary form and the English and produce the ます form. The second hides the English column, so you say what each Japanese verb means.",
+        "The aim is speed, はやく いいましょう！ (say them quickly!). Cover a column and run down the list in this order: Group 1, Group 2, Group 3."
+      ],
+      "examples": [
+        {
+          "jp": "およぐ → およぎます",
+          "en": "to swim, ます form"
+        },
+        {
+          "jp": "ゆうしょうする → ゆうしょうします",
+          "en": "to win the championship, ます form"
+        }
+      ]
+    },
+    {
+      "title": "住 and 好, the other two kanji in this unit",
+      "paragraphs": [
+        "住 (す／ジュウ) means ‘to live’ and 好 (す／コウ) means ‘to like’. They are introduced on the deck’s kanji pages with the same chevron rows as the rest of Unit 10, and they appear in the Key phrases section above rather than as tracing cards.",
+        "住: 住んで います。/ 住んで いました。/ 京都に 住んで います。/ 住所 (じゅうしょ). 好: 好きな 食べもの / ケーキが 好きです。/ ゴルフが 好きでした。/ 好きな 人."
+      ],
+      "examples": [
+        {
+          "jp": "京都に 住んで います。",
+          "en": "I live in Kyoto."
+        },
+        {
+          "jp": "ケーキが 好きです。",
+          "en": "I like cake."
+        }
+      ]
+    }
+  ]
+}

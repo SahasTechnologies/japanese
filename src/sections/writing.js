@@ -1,7 +1,8 @@
-import VOCAB from '../data/vocab.json' with { type: 'json' };
+import VOCAB_JSON from '../data/vocab.json' with { type: 'json' };
 import kanjiData from '../data/kanji.json' with { type: 'json' };
+const VOCAB = /** @type {Record<string, import('../types/data').VocabRow[]>} */ (/** @type {unknown} */ (VOCAB_JSON));
 const ALLVOCAB = Object.values(VOCAB).flat();
-const { KANJI } = kanjiData;
+const KANJI = /** @type {import('../types/data').KanjiRow[]} */ (/** @type {unknown} */ (kanjiData.KANJI));
 import { writingPractice } from '../utils/writing.js';
 import { updateBest, getState } from '../state.js';
 
@@ -13,12 +14,12 @@ export function renderWriting() {
 
   main.innerHTML = `
     <div class="sec-title">Writing Practice</div>
-    <div class="sec-sub">Type the rōmaji for each prompt — it converts to kana live, like a Japanese IME.
+    <div class="sec-sub">Type the rōmaji for each prompt, it converts to kana live, like a Japanese IME.
       Kanji answers are accepted too if your keyboard/IME produces them.</div>
 
     <div class="btnrow" style="justify-content:flex-start;margin-bottom:14px;flex-wrap:wrap">
-      <button class="btn primary" id="wp-vocab-cat">Vocabulary — ${cat}</button>
-      <button class="btn" id="wp-vocab-all">Vocabulary — all</button>
+      <button class="btn primary" id="wp-vocab-cat">Vocabulary, ${cat}</button>
+      <button class="btn" id="wp-vocab-all">Vocabulary, all</button>
       <button class="btn" id="wp-kanji">Kanji readings</button>
       <button class="btn" id="wp-learned" ${P.vocabLearned.length < 5 ? 'disabled title="Mark at least 5 words as learned"' : ''}>
         Learned words (${P.vocabLearned.length})
@@ -45,10 +46,11 @@ export function renderWriting() {
   document.getElementById('wp-vocab-all').onclick = () =>
     writingPractice(area, ALLVOCAB, { onDone });
   document.getElementById('wp-kanji').onclick = () => {
+    /** @type {Array<[string, string, string]>} */
     const items = KANJI.map(k => {
       const raw = (k[2] || k[1] || '').split('、')[0];
       const reading = raw.replace(/[()]/g, '');
-      return [k[0], reading, k[3]];
+      return /** @type {[string, string, string]} */ ([k[0], reading, k[3]]);
     }).filter(x => x[1]);
     writingPractice(area, items, { onDone });
   };

@@ -1,11 +1,11 @@
 /**
  * A blank square the person can draw in freehand (canvas-based, no stroke
- * grading — this is for self-testing recall, not the guided KanjiVG tracer).
+ * grading, this is for self-testing recall, not the guided KanjiVG tracer).
  * Includes Clear and a Reveal button; the answer is shown in its own area
  * next to the canvas (not overlaid), so a drawing made at any size/scale can
  * be compared side by side with the real glyph.
  *
- * @param {HTMLElement} root - container to mount into
+ * @param {Element} root - container to mount into
  * @param {string} answer - the kanji/word to reveal for self-checking
  */
 export function mountFreehandBox(root, answer) {
@@ -23,7 +23,7 @@ export function mountFreehandBox(root, answer) {
       </div>
     </div>`;
 
-  const canvas = root.querySelector('.fhb-canvas');
+  const canvas = /** @type {HTMLCanvasElement} */ (root.querySelector('.fhb-canvas'));
   const ctx = canvas.getContext('2d');
   ctx.lineWidth = 6;
   ctx.lineCap = 'round';
@@ -41,7 +41,7 @@ export function mountFreehandBox(root, answer) {
 
   canvas.onpointerdown = ev => {
     ev.preventDefault();
-    try { canvas.setPointerCapture(ev.pointerId); } catch (_) {}
+    try { canvas.setPointerCapture(ev.pointerId); } catch {}
     drawing = true;
     const [x, y] = pos(ev);
     ctx.beginPath();

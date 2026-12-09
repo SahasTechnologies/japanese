@@ -7,7 +7,7 @@ import { quiz } from './quiz.js';
  *
  * @param {Array} questions
  * @param {{
- *   onExit: () => void,
+ *   onExit?: () => void,
  *   onDone?: (score:number, total:number) => void,
  *   time?: number, rate?: number, backLabel?: string
  * }} opts

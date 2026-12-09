@@ -52,6 +52,8 @@ An interactive Japanese study app with three halves:
 - **Settings** — Header gear opens a centred panel (dimmed backdrop) for light / dark / custom theme (colour pickers for background, cards, text, accent, buttons), Japanese + interface font dropdowns, and a progress reset
 - **Speech** — Word of the Day plays JapanesePod101's own mp3 from the widget. All other listen buttons use one on-demand voice (`/api/tts`, cached) with the browser's Japanese voice as fallback. Clips are not generated at build time.
 - **Progress** — Best scores, kanji read/write flags, vocab/coursework learned lists, and flashcard piles stored in `localStorage`
+- **Offline** — the production build registers a service worker (Workbox) that precaches the app shell, the vendored Ionicons and the fonts, so the app opens and keeps working with no network. Nothing is fetched from a CDN at runtime.
+- **Small first load** — the entry chunk holds only the shell and the home screen; every section, the KanjiVG stroke data (~200 KB) and the search tables are separate chunks, fetched the first time they're opened. `npm run bundle` prints exactly what the home route downloads and proves the stroke data is off that path.
 
 ## Quick start
 
@@ -63,11 +65,15 @@ npm run dev
 Then open the URL shown in the terminal (usually `http://localhost:5173`).
 
 ```bash
+npm run check    # ESLint + tsc over src/, functions/, scripts/ and tests/
+npm run test     # Vitest unit tests
+npm run verify   # check + test (build runs `check` first, so a bad build can't ship)
 npm run build    # production build → dist/
+npm run bundle   # what the home route downloads (walks the built chunks)
 npm run preview  # preview the production build
 ```
 
-Study content lives as JSON under `src/data/` (`vocab.json`, `kanji.json`, `reading.json`, `grammar.json`, `coursework.json`, etc.) and is imported directly in components (Vite supports JSON imports natively).
+Study content lives as JSON under `src/data/` (`vocab.json`, `kanji.json`, `reading.json`, `grammar.json`, etc.). Coursework has a compact `coursework-index.json` for navigation and one lazily loaded JSON file per unit under `src/data/coursework/`.
 
 Kanji stroke paths are **not** hand-maintained: `scripts/fetch-kanjivg.js` downloads them from [KanjiVG](https://kanjivg.tagaini.net/) on **every** `npm run dev` and `npm run build`, writing `src/data/kanjivg-strokes.json`.
 
@@ -91,7 +97,7 @@ Other listen buttons (kana, vocab, quizzes, …) go through `/api/tts` (one conv
 
 ### Adding a coursework unit
 
-Each entry in `src/data/coursework.json` → `UNITS` can include any combination of:
+Each `src/data/coursework/unit-N.json` file contains one unit and can include any combination of:
 
 - `kanji` — full-width cards with embedded stroke tracing; each glyph must already exist in `src/data/kanji.json` (for its readings/radical/stroke data), plus a list of `sentences`
 - `phraseChevrons` — grouped example phrases rendered as chevron/arrow rows
@@ -102,7 +108,7 @@ Each entry in `src/data/coursework.json` → `UNITS` can include any combination
 
 Each unit also gets a **Quiz**, **Flashcards**, **Writing practice**, and — once it has 8+ vocab/kanji items — a **Unit mock test** (a 20-row fill-in table plus 3 translation questions), all built automatically from that unit's own content; nothing extra to wire up.
 
-Units with no content yet are left as empty placeholders (`"kanji": [], "qaSections": [], ...`) and show a "not filled in yet" card.
+The compact index in `src/data/coursework-index.json` lists each unit's id, title, subtitle, and `hasContent` flag for navigation and home tiles. Units with no content have empty placeholder files (`"kanji": [], "qaSections": [], ...`) and show a "not filled in yet" card. Run `npm run coursework:report` after a build to list the per-unit lazy chunk sizes.
 
 ## Tech
 
@@ -111,7 +117,8 @@ Units with no content yet are left as empty placeholders (`"kanji": [], "qaSecti
 - [wanakana](https://github.com/WaniKani/WanaKana) for rōmaji ⇄ kana conversion in Writing practice and the Unit mock test
 - A [Cloudflare Pages Function](https://developers.cloudflare.com/pages/functions/) (`functions/api/wotd.js`) for the Word of the Day fetch, and `functions/api/tts.js` for on-demand spoken audio
 - Web Speech API for Japanese TTS
-- [Ionicons](https://ionic.io/ionicons/) for UI icons
+- [Ionicons](https://ionic.io/ionicons/) for UI icons — **vendored at build time** into `public/vendor/ionicons` by `scripts/vendor-ionicons.js`, which copies the ESM loader chunks plus only the SVGs the app actually names. The loader fetches `svg/<name>.svg` from beside itself at runtime, so those files are generated, gitignored, and precached by the service worker; `tests/icons.test.js` fails if an icon name is misspelled or stops being vendored.
+- [vite-plugin-pwa](https://vite-pwa-org.netlify.app/) (Workbox `generateSW`) for offline precaching and runtime caching of fonts and the Word of the Day
 - Kanji stroke paths from KanjiVG
 
 ## License

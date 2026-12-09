@@ -1,142 +1,133 @@
-import { ring, jpNum } from '../utils/helpers.js';
-import { getState } from '../state.js';
+import { jpNum } from '../utils/helpers.js';
 import { fetchWordOfTheDay } from '../utils/wotd.js';
 import { speakWithBtn } from '../utils/tts.js';
-import courseworkData from '../data/coursework.json' with { type: 'json' };
-import { openUnit } from './coursework.js';
-import { unitHasContent } from '../utils/courseworkPool.js';
-import kanjiData from '../data/kanji.json' with { type: 'json' };
-import grammarData from '../data/grammar.json' with { type: 'json' };
-const { UNITS } = courseworkData;
-const N5_KANJI = kanjiData.KANJI.length;
-const N5_GRAMMAR = grammarData.GRAMMAR.length;
+import courseworkIndex from '../data/coursework-index.json' with { type: 'json' };
+const { UNITS } = courseworkIndex;
 const escHtml = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const JLPT_ITEMS = [
-  { id: 'kana',      icon: 'あ', label: 'Kana',       desc: 'Hiragana & Katakana — charts + drills',   color: 'var(--red)' },
-  { id: 'kanji',     icon: '漢', label: 'Kanji',      desc: `${N5_KANJI} kanji · stroke order · tracing · dictation`,     color: 'var(--blue)' },
-  { id: 'vocab',     icon: '語', label: 'Vocabulary', desc: '700+ words · kana-only mode · learned tracking', color: 'var(--green)' },
-  { id: 'grammar',   icon: '文', label: 'Grammar',    desc: `${N5_GRAMMAR} patterns + particle drills`,          color: 'var(--gold)' },
-  { id: 'writing',   icon: '書', label: 'Writing',    desc: 'Type rōmaji, watch it become kana',       color: 'var(--green)' },
-  { id: 'reading',   icon: '読', label: 'Reading',    desc: 'Short passages & comprehension',         color: 'var(--red-deep)' },
-  { id: 'listening', icon: '聴', label: 'Listening',  desc: 'Ear training via text-to-speech',        color: 'var(--blue)' },
-  { id: 'flash',     icon: '札', label: 'Flashcards', desc: 'Flip cards · Know / Don\'t know piles',  color: 'var(--gold)' },
-  { id: 'mock',      icon: '試', label: 'Mock Test',  desc: 'Full multimodal mock (60+ q)',           color: 'var(--red)' },
-  { id: 'placement', icon: '検', label: 'Placement Test', desc: 'Optional diagnostic to mark what you know', color: 'var(--gold)' },
-  { id: 'ref',       icon: '本', label: 'Reference',  desc: 'Numbers, counters, expressions, verbs',  color: 'var(--ink2)' },
-];
+const N5_LEVEL = {
+  id: 'n5',
+  label: 'JLPT N5',
+  desc: 'Kana, 108 kanji, vocabulary, grammar, reading, listening, mock test and placement.',
+};
+const N4_LEVEL = {
+  id: 'n4',
+  label: 'JLPT N4',
+  desc: '139 kanji, vocabulary, grammar, reading and listening practice.',
+};
 
-const JLPT4_ITEMS = [
-  { id: 'kanji4',     icon: '漢', label: 'Kanji',      desc: '139 more kanji · stroke order · tracing',   color: 'var(--blue)' },
-  { id: 'vocab4',     icon: '語', label: 'Vocabulary', desc: '450+ words · kana-only mode · learned tracking', color: 'var(--green)' },
-  { id: 'grammar4',   icon: '文', label: 'Grammar',    desc: '40 patterns — passive, causative, conditionals…', color: 'var(--gold)' },
-  { id: 'reading4',   icon: '読', label: 'Reading',    desc: 'Short passages & comprehension',         color: 'var(--red-deep)' },
-  { id: 'listening4', icon: '聴', label: 'Listening',  desc: 'Ear training via text-to-speech',        color: 'var(--blue)' },
-  { id: 'flash',      icon: '札', label: 'Flashcards', desc: 'N4 vocab & kanji decks included',          color: 'var(--gold)' },
-  { id: 'ref',        icon: '本', label: 'Reference',  desc: 'Shared with N5 — numbers, counters, verbs', color: 'var(--ink2)' },
-];
+let navigateHome = null;
 
-function tileHtml({ id, icon, label, desc, color, pct }) {
-  return `
-    <div class="card dash-card">
-      <div class="dash-top">
-        ${ring(pct, color)}
-        <div>
-          <div class="dash-name"><span class="dash-ic">${icon}</span> ${label}</div>
-          <div class="dash-desc">${desc}</div>
-        </div>
-      </div>
-      <button class="btn primary dash-cta" data-id="${id}">Start studying →</button>
-    </div>`;
+function studyChipHtml(u) {
+  return `<button type="button" class="unit-chip" data-unit="${u.id}" aria-pressed="false">
+    <span class="unit-chip-num">${jpNum(u.id)}</span>
+    <span class="unit-chip-title">${escHtml(u.title)}</span>
+    <span class="unit-chip-sub">${escHtml(u.subtitle)}</span>
+  </button>`;
+}
+
+/** Quiz across every unit the learner ticked on the landing screen. */
+async function quizUnits(ids, statusEl) {
+  statusEl.textContent = 'Loading the units you picked…';
+  const [{ loadCourseworkUnit }, { unitVocabPool }, { runFullQuiz }, { shuffle }, state] = await Promise.all([
+    import('../data/courseworkData.js'),
+    import('../utils/courseworkPool.js'),
+    import('../utils/fullQuiz.js'),
+    import('../utils/helpers.js'),
+    import('../state.js'),
+  ]);
+  const units = await Promise.all(ids.map(id => loadCourseworkUnit(id)));
+  const pool = units.flatMap(u => unitVocabPool(u));
+  if (pool.length < 4) throw new Error('those units do not have enough vocabulary yet');
+  const picks = shuffle(pool).slice(0, Math.min(20, pool.length));
+  const questions = picks.map(w => {
+    const correct = w[2];
+    const options = shuffle([correct, ...shuffle(pool.filter(x => x[2] !== correct)).slice(0, 3).map(x => x[2])]);
+    return {
+      q: `<span class="big-kana">${escHtml(w[0])}</span><div class="qz-kana">${escHtml(w[1])}</div>`,
+      options,
+      a: options.indexOf(correct),
+    };
+  });
+  statusEl.textContent = '';
+  runFullQuiz(questions, {
+    backLabel: '← Study',
+    onExit: () => renderHome(navigateHome),
+    onDone: (score, total) => state.updateBest('coursework-study', score, total),
+  });
 }
 
 export function renderHome(navigate) {
-  const P = getState();
+  navigateHome = navigate;
   const main = document.getElementById('main');
-  const isFresh = Object.keys(P.best).length === 0 && P.vocabLearned.length === 0 && (P.kanjiCanRead || []).length === 0;
-
+  const units = UNITS.filter(u => u.hasContent);
   main.innerHTML = `
-    <div class="sec-title">Japanese Study Dashboard</div>
-    <div class="sec-sub">Class coursework first, then the JLPT N5 syllabus. Aim for 80%+ on every module — N5 pass needs ≥80/180 overall and ≥19 in each section.</div>
+    <div class="landing-head">
+      <h1 class="landing-title">Japanese Study</h1>
+      <p class="landing-sub">Everything from class, plus the JLPT N5 and N4 syllabus.</p>
+    </div>
+
+    <section class="card study-block">
+      <div class="study-head">
+        <h2>Study</h2>
+        <p>Pick any coursework units and quiz yourself across all of them.</p>
+      </div>
+      <div class="study-chips" id="study-chips">${units.map(studyChipHtml).join('')}</div>
+      <div class="study-actions">
+        <button class="btn" type="button" id="study-all">Select all</button>
+        <button class="btn primary" type="button" id="study-quiz" disabled>Quiz selected</button>
+      </div>
+      <div class="study-status" id="study-status"></div>
+    </section>
 
     <div id="wotd-mount"></div>
 
-    ${isFresh ? `
-      <div class="card" style="margin-bottom:20px;border-color:var(--red)">
-        <div style="display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap">
-          <div style="font-size:26px">検</div>
-          <div style="flex:1;min-width:200px">
-            <div style="font:700 16px var(--sans);margin-bottom:4px">New here? Take the placement test</div>
-            <div style="font-size:13.5px;color:var(--ink2)">If you already know some Japanese, a quick diagnostic will mark words and kanji you know so you're not starting from zero.</div>
-          </div>
-          <button class="btn primary" id="pt-cta">Take placement test →</button>
-        </div>
-      </div>` : ''}
+    <section class="level-row">
+      ${[N5_LEVEL, N4_LEVEL].map(l => `
+        <button class="level-btn" type="button" data-level="${l.id}">
+          <span class="level-btn-label">${l.label}</span>
+          <span class="level-btn-desc">${l.desc}</span>
+          <span class="level-btn-cta">Open ${l.label} →</span>
+        </button>`).join('')}
+    </section>`;
 
-    <details class="collapsible" open>
-      <summary>
-        <span class="collapsible-title"><span class="dash-ic">級</span> Coursework</span>
-        <ion-icon name="chevron-down-outline" class="collapsible-caret"></ion-icon>
-      </summary>
-      <div class="dash" id="dash-coursework"></div>
-    </details>
+  const chips = [...main.querySelectorAll('.unit-chip')];
+  const quizBtn = document.getElementById('study-quiz');
+  const status = document.getElementById('study-status');
+  const selected = () => chips.filter(chip => chip.classList.contains('on')).map(chip => Number(chip.dataset.unit));
 
-    <details class="collapsible" open>
-      <summary>
-        <span class="collapsible-title"><span class="dash-ic">日</span> JLPT N5</span>
-        <ion-icon name="chevron-down-outline" class="collapsible-caret"></ion-icon>
-      </summary>
-      <div class="dash" id="dash-jlpt"></div>
-    </details>
-
-    <details class="collapsible" open>
-      <summary>
-        <span class="collapsible-title"><span class="dash-ic">四</span> JLPT N4</span>
-        <ion-icon name="chevron-down-outline" class="collapsible-caret"></ion-icon>
-      </summary>
-      <div class="dash" id="dash-jlpt4"></div>
-    </details>`;
-
-  const dashJlpt = document.getElementById('dash-jlpt');
-  JLPT_ITEMS.forEach(item => {
-    const el = document.createElement('div');
-    el.innerHTML = tileHtml({ ...item, pct: P.best[item.id] || 0 });
-    const card = el.firstElementChild;
-    card.querySelector('.dash-cta').addEventListener('click', () => navigate(item.id));
-    dashJlpt.appendChild(card);
-  });
-
-  const dashJlpt4 = document.getElementById('dash-jlpt4');
-  JLPT4_ITEMS.forEach(item => {
-    const el = document.createElement('div');
-    el.innerHTML = tileHtml({ ...item, pct: P.best[item.id] || 0 });
-    const card = el.firstElementChild;
-    card.querySelector('.dash-cta').addEventListener('click', () => navigate(item.id));
-    dashJlpt4.appendChild(card);
-  });
-
-  const dashCw = document.getElementById('dash-coursework');
-  const unitsWithContent = UNITS.filter(unitHasContent);
-  if (!unitsWithContent.length) {
-    dashCw.innerHTML = `<p style="color:var(--ink2);font-size:13.5px;grid-column:1/-1">No coursework units have been added yet.</p>`;
+  function sync() {
+    const count = selected().length;
+    quizBtn.disabled = count === 0;
+    quizBtn.textContent = count ? `Quiz ${count} unit${count === 1 ? '' : 's'}` : 'Quiz selected';
   }
-  unitsWithContent.forEach(u => {
-    const el = document.createElement('div');
-    el.innerHTML = tileHtml({
-      id: 'coursework',
-      icon: jpNum(u.id),
-      label: u.title,
-      desc: u.subtitle,
-      color: 'var(--red)',
-      pct: P.best['coursework-' + u.id] || 0,
-    });
-    const card = el.firstElementChild;
-    card.querySelector('.dash-cta').addEventListener('click', () => { openUnit(u.id); navigate('coursework'); });
-    dashCw.appendChild(card);
+
+  function setChip(chip, on) {
+    chip.classList.toggle('on', on);
+    chip.setAttribute('aria-pressed', String(on));
+  }
+
+  chips.forEach(chip => {
+    chip.onclick = () => { setChip(chip, !chip.classList.contains('on')); sync(); };
   });
 
-  const ptCta = document.getElementById('pt-cta');
-  if (ptCta) ptCta.onclick = () => navigate('placement');
+  document.getElementById('study-all').onclick = () => {
+    const allOn = chips.every(chip => chip.classList.contains('on'));
+    chips.forEach(chip => setChip(chip, !allOn));
+    sync();
+  };
+
+  quizBtn.onclick = () => {
+    const ids = selected();
+    if (!ids.length) return;
+    quizUnits(ids, status).catch(err => {
+      status.textContent = `Could not build the quiz: ${err && err.message ? err.message : err}`;
+    });
+  };
+
+  main.querySelectorAll('.level-btn').forEach(btn => {
+    btn.onclick = () => navigate(btn.dataset.level === 'n4' ? 'kanji4' : 'kana');
+  });
 
   mountWordOfTheDay();
 }
@@ -154,7 +145,7 @@ function wotdContentHtml(d) {
     return `
       <div class="card wotd-card" id="wotd-card">
         <div class="wotd-head"><ion-icon name="calendar-outline"></ion-icon> Japanese Word of the Day</div>
-        <div class="wotd-loading">Couldn't reach the word-of-the-day service right now — try again later.</div>
+        <div class="wotd-loading">Couldn't reach the word-of-the-day service right now, try again later.</div>
       </div>`;
   }
   return `

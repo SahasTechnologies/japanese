@@ -836,7 +836,7 @@ main {
   stroke-linejoin: round;
 }
 
-/* Accepted strokes appear instantly — no draw-on animation */
+/* Accepted strokes appear instantly, no draw-on animation */
 .trace-done { stroke: var(--stroke-ink); }
 
 /* "Show order" replay keeps its draw-on animation */
@@ -2032,7 +2032,7 @@ ion-icon {
   margin-top: 3px;
 }
 
-/* Chevron / arrow rows — kanji → kana → english, styled after the reference
+/* Chevron / arrow rows, kanji → kana → english, styled after the reference
    textbook layout (chevron chips flowing into one another). */
 .chev-row {
   display: flex;
@@ -2410,7 +2410,7 @@ ion-icon {
   color: var(--red-deep);
 }
 
-/* Freehand drawing box — answer shows in its own area beside the canvas so
+/* Freehand drawing box, answer shows in its own area beside the canvas so
    a drawing made at any scale can be compared with the real glyph. */
 .fhb-top {
   display: flex;
@@ -3084,7 +3084,7 @@ ion-icon {
 .pitch { max-width: 100%; }
 .pitch svg { max-width: 100%; }
 
-/* Kana pen button: no hover on touch — always show it */
+/* Kana pen button: no hover on touch, always show it */
 @media (hover: none) {
   .kcell-pen { opacity: 1; }
 }
@@ -3260,7 +3260,7 @@ ion-icon {
 }
 
 /* ============================================================
-   Unit Mock Test — English | Hiragana | Kanji cell tables
+   Unit Mock Test, English | Hiragana | Kanji cell tables
    ============================================================ */
 .umt-hira-col, .umt-kanji-col { vertical-align: top; }
 .umt-hira-col { min-width: 150px; }
@@ -3354,3 +3354,324 @@ ion-icon {
 .umt-bunpou-line .umt-answer { font-size: 11px; }
 .umt-bunpou-card .umt-trans-answer { font: 600 17px var(--serif); }
 .umt-bunpou-card .umt-trans-answer ruby rt { font-size: 11px; }
+
+/* ============================================================
+   Type and colour: BIZ UDPGothic for Japanese, Latin for the UI
+   ============================================================ */
+:root {
+  --jp: 'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif;
+  --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'BIZ UDPGothic', sans-serif;
+  --serif: var(--jp);
+  --sans: var(--ui);
+
+  --paper: #101114;
+  --card: #191a1d;
+  --ink: #f2f3f5;
+  --ink2: #a2a7b0;
+  --line: #2b2d32;
+  --line-hover: #41444b;
+  --red: #e05a4a;
+  --red-deep: #ff7a68;
+  --red-soft: #2d1d1b;
+  --blue: #8fb0cc;
+  --green: #63c184;
+  --gold: #d9b15c;
+  --shadow-sm: 0 2px 10px -4px rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 8px 22px -8px rgba(0, 0, 0, 0.7);
+  --header-bg: rgba(16, 17, 20, 0.92);
+  --surface-soft: #1f2024;
+  --canvas-bg: #17181b;
+  --ghost-stroke: #464a52;
+  --guide-stroke: #4a4e57;
+  --guide-mid: #3d4149;
+  --guide-diag: #33363d;
+  --stroke-ink: #f2f3f5;
+  --chip-on-bg: #22303c;
+  --chip-on-border: #35485a;
+  --chip-kun-border: #5a3a34;
+  --dot-bg: rgba(255, 255, 255, 0.035);
+  --btn-primary-bg: #f2f3f5;
+  --btn-primary-fg: #101114;
+  --btn-primary-hover: #ffffff;
+}
+
+[data-theme="dark"] {
+  --paper: #101114;
+  --card: #191a1d;
+  --ink: #f2f3f5;
+  --ink2: #a2a7b0;
+  --line: #2b2d32;
+  --line-hover: #41444b;
+  --red: #e05a4a;
+  --red-deep: #ff7a68;
+  --red-soft: #2d1d1b;
+  --header-bg: rgba(16, 17, 20, 0.92);
+  --surface-soft: #1f2024;
+  --canvas-bg: #17181b;
+  --btn-primary-bg: #f2f3f5;
+  --btn-primary-fg: #101114;
+  --btn-primary-hover: #ffffff;
+}
+
+[data-theme="light"] {
+  --paper: #eceef1;
+  --card: #ffffff;
+  --ink: #1c1e21;
+  --ink2: #5f646c;
+  --line: #d9dce1;
+  --line-hover: #bfc4cc;
+  --red: #b8402f;
+  --red-deep: #8f2c1e;
+  --red-soft: #f8e9e6;
+  --header-bg: rgba(236, 238, 241, 0.94);
+  --surface-soft: #f4f5f7;
+  --canvas-bg: #fbfbfc;
+  --btn-primary-bg: #1c1e21;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-hover: #000000;
+}
+
+/* Interface chrome speaks in the Latin UI face, not a Japanese one. */
+.hdr-title h1,
+.sec-title,
+.collapsible-title,
+.dash-name,
+.qz-big,
+.ref-heading,
+.gcard h4,
+.set-title,
+.set-h,
+.level-btn-label,
+.study-head h2 {
+  font-family: var(--ui);
+}
+
+.hdr-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 0;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hdr-title:hover h1 {
+  color: var(--red);
+}
+
+/* ============================================================
+   Landing screen (home): no top bars, study at the top, levels below
+   ============================================================ */
+body.landing .topbar {
+  display: none;
+}
+
+body.landing main {
+  padding-top: 42px;
+}
+
+.landing-head {
+  margin-bottom: 26px;
+}
+
+.landing-title {
+  font: 700 34px var(--ui);
+  letter-spacing: -0.02em;
+}
+
+.landing-sub {
+  margin-top: 6px;
+  color: var(--ink2);
+  font-size: 14px;
+}
+
+.study-block {
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.study-head h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.study-head p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+
+.study-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.unit-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-soft);
+  transition: border-color 0.15s, background-color 0.15s, transform 0.15s;
+}
+
+.unit-chip:hover {
+  border-color: var(--line-hover);
+  transform: translateY(-1px);
+}
+
+.unit-chip.on {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.unit-chip-num {
+  font: 700 11px var(--ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.unit-chip-title {
+  font: 700 14px var(--ui);
+}
+
+.unit-chip-sub {
+  font-size: 11.5px;
+  color: var(--ink2);
+  line-height: 1.35;
+}
+
+.study-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.study-status {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--ink2);
+  min-height: 18px;
+}
+
+.level-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.level-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  transition: border-color 0.16s, transform 0.16s, box-shadow 0.16s;
+}
+
+.level-btn:hover {
+  border-color: var(--red);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.level-btn-label {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.level-btn-desc {
+  font-size: 12.5px;
+  color: var(--ink2);
+  line-height: 1.4;
+}
+
+.level-btn-cta {
+  margin-top: 6px;
+  font: 600 13px var(--ui);
+  color: var(--red);
+}
+
+/* ============================================================
+   SRS deck picker
+   ============================================================ */
+.srs-decks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.srs-deck {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.srs-deck:hover {
+  border-color: var(--red);
+  transform: translateY(-2px);
+}
+
+.srs-deck-group {
+  font: 700 10.5px var(--ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.srs-deck-name {
+  font: 700 16px var(--ui);
+}
+
+.srs-deck-counts {
+  font-size: 13px;
+  color: var(--ink2);
+}
+
+.srs-deck-counts b {
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.srs-deck-counts span {
+  display: block;
+  font-size: 11.5px;
+  margin-top: 2px;
+}
+
+.srs-card {
+  cursor: pointer;
+}
+
+.srs-jp {
+  font-family: var(--jp);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.srs-jp.big {
+  font-size: 64px;
+}
+
+.qz-kana {
+  font-size: 14px;
+  color: var(--ink2);
+  margin-top: 6px;
+}

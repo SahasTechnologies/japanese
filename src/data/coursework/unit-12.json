@@ -1,9 +1,527 @@
 {
   "id": 12,
   "title": "Unit 12",
-  "subtitle": "Coming soon",
-  "kanji": [],
+  "subtitle": "クール日本 · Cool Japan: 〜てみます, ながら, 〜たことが あります and casual negatives",
+  "kanji": [
+    {
+      "glyph": "新",
+      "sentences": [
+        {
+          "kanji": "新しいテレビ",
+          "kana": "あたらしいテレビ",
+          "en": "new television"
+        },
+        {
+          "kanji": "新聞",
+          "kana": "しんぶん",
+          "en": "newspaper"
+        },
+        {
+          "kanji": "新車",
+          "kana": "しんしゃ",
+          "en": "new car"
+        },
+        {
+          "kanji": "新年",
+          "kana": "しんねん",
+          "en": "the New Year"
+        }
+      ]
+    },
+    {
+      "glyph": "読",
+      "sentences": [
+        {
+          "kanji": "まんがが読みたいです。",
+          "kana": "まんががよみたいです。",
+          "en": "I want to read a comic."
+        },
+        {
+          "kanji": "読み書き",
+          "kana": "よみかき",
+          "en": "reading and writing"
+        },
+        {
+          "kanji": "読み方",
+          "kana": "よみかた",
+          "en": "the way of reading, how to read"
+        },
+        {
+          "kanji": "読書",
+          "kana": "どくしょ",
+          "en": "reading"
+        }
+      ]
+    },
+    {
+      "glyph": "電",
+      "sentences": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "en": "train"
+        },
+        {
+          "kanji": "電話をします。",
+          "kana": "でんわをします。",
+          "en": "I will make a telephone call."
+        },
+        {
+          "kanji": "るすばん電話",
+          "kana": "るすばんでんわ",
+          "en": "answering machine"
+        },
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "en": "light, electricity"
+        }
+      ]
+    },
+    {
+      "glyph": "車",
+      "sentences": [
+        {
+          "kanji": "新しい車",
+          "kana": "あたらしいくるま",
+          "en": "new car"
+        },
+        {
+          "kanji": "好きな車",
+          "kana": "すきなくるま",
+          "en": "the car that I like"
+        },
+        {
+          "kanji": "じてん車",
+          "kana": "じてんしゃ",
+          "en": "bicycle"
+        },
+        {
+          "kanji": "車いす",
+          "kana": "くるまいす",
+          "en": "wheelchair"
+        }
+      ]
+    },
+    {
+      "glyph": "外",
+      "sentences": [
+        {
+          "kanji": "外に行きます。",
+          "kana": "そとにいきます。",
+          "en": "I will go outside."
+        },
+        {
+          "kanji": "外国人",
+          "kana": "がいこくじん",
+          "en": "foreigner"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "en": "overseas"
+        },
+        {
+          "kanji": "外食します。",
+          "kana": "がいしょくします。",
+          "en": "I will eat out."
+        }
+      ]
+    },
+    {
+      "glyph": "国",
+      "sentences": [
+        {
+          "kanji": "大きい国",
+          "kana": "おおきいくに",
+          "en": "big country"
+        },
+        {
+          "kanji": "中国",
+          "kana": "ちゅうごく",
+          "en": "China"
+        },
+        {
+          "kanji": "外国語",
+          "kana": "がいこくご",
+          "en": "foreign language"
+        },
+        {
+          "kanji": "国語",
+          "kana": "こくご",
+          "en": "national language"
+        }
+      ]
+    },
+    {
+      "glyph": "話",
+      "sentences": [
+        {
+          "kanji": "しずかに話します。",
+          "kana": "しずかにはなします。",
+          "en": "I will speak quietly."
+        },
+        {
+          "kanji": "話を聞きました。",
+          "kana": "はなしをききました。",
+          "en": "I heard the story."
+        },
+        {
+          "kanji": "会話",
+          "kana": "かいわ",
+          "en": "conversation"
+        },
+        {
+          "kanji": "手話",
+          "kana": "しゅわ",
+          "en": "sign language"
+        }
+      ]
+    }
+  ],
+  "phraseChevrons": [
+    {
+      "title": "くりかえし記号 々 (kanji repeat sign)",
+      "groups": [
+        {
+          "label": "々",
+          "items": [
+            {
+              "jp": "時々",
+              "kana": "ときどき",
+              "en": "sometimes"
+            },
+            {
+              "jp": "人々",
+              "kana": "ひとびと",
+              "en": "people"
+            },
+            {
+              "jp": "日々",
+              "kana": "ひび",
+              "en": "day by day"
+            },
+            {
+              "jp": "年々",
+              "kana": "ねんねん",
+              "en": "year after year"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabSections": [
+    {
+      "title": "Introducing Japanese culture · MORE",
+      "words": [
+        [
+          "アニメ",
+          "アニメ",
+          "animation, anime"
+        ],
+        [
+          "インターネット",
+          "インターネット",
+          "internet"
+        ],
+        [
+          "オタク",
+          "オタク",
+          "otaku, geek"
+        ],
+        [
+          "ゲーム",
+          "ゲーム",
+          "game"
+        ],
+        [
+          "コスプレ",
+          "コスプレ",
+          "cosplay"
+        ],
+        [
+          "コマーシャル",
+          "コマーシャル",
+          "commercial"
+        ],
+        [
+          "じまく",
+          "じまく",
+          "subtitles"
+        ],
+        [
+          "Jポップ",
+          "Jポップ",
+          "J-pop"
+        ],
+        [
+          "せいゆう",
+          "せいゆう",
+          "voice actor"
+        ],
+        [
+          "テレビばんぐみ",
+          "テレビばんぐみ",
+          "TV programs"
+        ],
+        [
+          "ドラマ",
+          "ドラマ",
+          "drama"
+        ],
+        [
+          "バラエティーショー",
+          "バラエティーショー",
+          "variety show"
+        ],
+        [
+          "ばんぐみ",
+          "ばんぐみ",
+          "TV or radio program"
+        ],
+        [
+          "ファッション",
+          "ファッション",
+          "fashion"
+        ],
+        [
+          "ふきかえ",
+          "ふきかえ",
+          "dubbing"
+        ],
+        [
+          "まんが",
+          "まんが",
+          "manga"
+        ]
+      ]
+    }
+  ],
   "qaSections": [],
-  "vocabSections": [],
-  "grammarPractice": []
+  "grammarPractice": [
+    {
+      "title": "ポイント1 · 〜てみます (saying what someone will try doing)",
+      "note": "workbook 260ページ · pattern 182. 〜てみます = to try doing something to see what it is like. みます is written in hiragana.",
+      "example": {
+        "qTag": "例",
+        "q": {
+          "jp": "食べて みてください。",
+          "en": "Please taste/try it.",
+          "bold": ["食べて", "みてください。"]
+        },
+        "a": {
+          "jp": "食べて みます。",
+          "en": "I will try eating it / I will try it.",
+          "bold": ["食べて", "みます。"]
+        }
+      },
+      "pattern": {
+        "rows": [
+          ["Verb て", "みます。"],
+          ["食べて", "みてください。"]
+        ]
+      }
+    },
+    {
+      "title": "ポイント2 · ながら (two actions at the same time)",
+      "note": "workbook 264ページ · pattern 182. The verb directly followed by ながら is always secondary to the action that follows.",
+      "example": {
+        "qTag": "例",
+        "q": {
+          "jp": "わたしは コーヒーを 飲み ながら、インターネットで チャットを します。",
+          "en": "I chat on the internet while drinking coffee.",
+          "bold": ["飲み ながら"]
+        }
+      },
+      "pattern": {
+        "rows": [
+          ["Verb (secondary action)", "ながら、", "Verb (main action)。"],
+          ["コーヒーを 飲み", "ながら、", "インターネットで チャットを します。"]
+        ]
+      }
+    },
+    {
+      "title": "ポイント3 · 〜たことが あります (have done something before)",
+      "note": "workbook 269ページ. The verb before ことが あります is always in the plain past positive form (Verb た form). The verb at the end of the sentence must be in the present tense: あります or ありません.",
+      "example": {
+        "qTag": "Q",
+        "q": {
+          "jp": "日本の アニメを 見た ことが ありますか。",
+          "en": "Have you ever seen a Japanese animated cartoon?",
+          "bold": ["見た"]
+        },
+        "a": {
+          "jp": "はい、見た ことが あります。",
+          "en": "Yes, I have seen one.",
+          "bold": ["見た"]
+        },
+        "a2": {
+          "jp": "いいえ、見た ことが ありません。",
+          "en": "No, I've never seen one / I haven't seen one.",
+          "bold": ["見た"]
+        }
+      },
+      "pattern": {
+        "rows": [
+          ["Q", "Verb た", "ことが ありますか。"],
+          ["A1", "はい、 verb た", "ことが あります。"],
+          ["A2", "いいえ、 verb た", "ことが ありません。"]
+        ]
+      }
+    },
+    {
+      "title": "ポイント4 · ない form (saying what you won't do, casual)",
+      "note": "workbook 274ページ · pattern 183.",
+      "example": {
+        "qTag": "例",
+        "q": {
+          "jp": "週まつに べんきょうし ない。",
+          "en": "I don't study on the weekends.",
+          "bold": ["べんきょうし ない"]
+        }
+      },
+      "pattern": {
+        "rows": [
+          ["Verb ません。", "→ Verb ない。"]
+        ]
+      }
+    },
+    {
+      "title": "ポイント5 · なかった form (saying what you didn't do, casual)",
+      "note": "workbook 280ページ · pattern 183.",
+      "example": {
+        "qTag": "例",
+        "q": {
+          "jp": "しゅくだいを しなかった から、テストが あまり できなかった。",
+          "en": "I did not do the test well because I did not do my homework.",
+          "bold": ["しなかった"]
+        }
+      },
+      "pattern": {
+        "rows": [
+          ["Verb ませんでした。", "→ Verb なかった。"]
+        ]
+      }
+    },
+    {
+      "title": "Using 〜てみます",
+      "note": "The tense of みます gives the meaning. There are lots of ways to use this pattern because we can change the tense of てみます. In Japanese the verb must be included: 食べて みます (I will try eating it / I will try it).",
+      "table": {
+        "headers": ["Form", "Meaning"],
+        "rows": [
+          ["〜てみました", "I tried ..."],
+          ["〜てみませんでした", "I did not try ..."],
+          ["〜てみてください", "Please try ..."],
+          ["〜てみませんか", "Won't you try ...?"],
+          ["〜てみましょう", "Let's try ..."],
+          ["〜てみてもいいですか", "May I try ...?"],
+          ["〜てみたいです", "I want to try ..."]
+        ]
+      }
+    },
+    {
+      "title": "Using ながら",
+      "note": "This pattern can only be used to talk about the actions of one person. The main action you are doing goes at the end of the sentence. The activities should occur simultaneously. To change the tense of the sentence, change the final verb; this tense then applies to the whole sentence.",
+      "example": {
+        "qTag": "例",
+        "q": {
+          "jp": "おやつを 食べながら、まんがを かきました。",
+          "en": "I drew comics while I was eating a snack.",
+          "bold": ["食べながら"]
+        }
+      }
+    },
+    {
+      "title": "Forming negatives",
+      "note": "Do you want to write something in a more casual style? The dictionary form can be used in an affirmative way, but how do you form negatives? These two steps change the ます form or the dictionary form into the plain negative 〜ない form. Manga often uses the casual form. See page 159 for how to change a verb from the ます form to the dictionary form, and the verb list on page 204."
+    },
+    {
+      "title": "ます form to ない form / Dictionary form to ない form",
+      "note": "Plain negative (〜ない) form.",
+      "table": {
+        "headers": ["Group", "ます form to ない form", "Dictionary form to ない form"],
+        "rows": [
+          [
+            "Group 1: Godan",
+            "Change the i sound of one letter before ます to a and add ない: 飲まない (don't drink)",
+            "Change the u sound to an a sound and add ない: 話す → 話さない, 読む → 読まない, 会う → 会わない"
+          ],
+          [
+            "Group 2: Ichidan",
+            "Remove ます and add ない: 食べない (don't eat)",
+            "Delete る and add ない: 食べる → 食べない, 見る → 見ない"
+          ],
+          [
+            "Group 3: Irregular",
+            "Focus on how the reading changes for 来: しない, 来ない",
+            "する → しない, 来る → 来ない. No special rules for these two words."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Verbs casual · Group 1 Godan",
+      "note": "Change the i sound of one letter before ます to a and add ない. See page 192 for how to change verbs into the ない form.",
+      "table": {
+        "headers": ["ます", "ない", "なかった", "Meaning"],
+        "rows": [
+          ["会います", "会わない", "会わなかった", "to meet"],
+          ["あそびます", "あそばない", "あそばなかった", "to play, to muck around"],
+          ["行きます", "行かない", "行かなかった", "to go"],
+          ["書きます", "書かない", "書かなかった", "to write"],
+          ["飲みます", "飲まない", "飲まなかった", "to drink"],
+          ["のります", "のらない", "のらなかった", "to ride, to get on"],
+          ["話します", "話さない", "話さなかった", "to talk, to speak"],
+          ["まちます", "またない", "またなかった", "to wait"],
+          ["もらいます", "もらわない", "もらわなかった", "to receive"],
+          ["読みます", "読まない", "読まなかった", "to read"]
+        ]
+      }
+    },
+    {
+      "title": "Verbs casual · Group 2 Ichidan and Group 3 Irregular",
+      "note": "Group 2: remove ます and add ない. Group 3: focus on how the reading changes for 来.",
+      "table": {
+        "headers": ["ます", "ない", "なかった", "Meaning"],
+        "rows": [
+          ["おります", "おりない", "おりなかった", "to get off"],
+          ["聞こえます", "聞こえない", "聞こえなかった", "to be audible"],
+          ["食べます", "食べない", "食べなかった", "to eat"],
+          ["できます", "できない", "できなかった", "to be able to"],
+          ["人気が出ます", "人気が出ない", "人気が出なかった", "to become popular"],
+          ["見ます", "見ない", "見なかった", "to watch, to see, to look"],
+          ["来ます", "来ない", "来なかった", "to come"],
+          ["します", "しない", "しなかった", "to do, to play"]
+        ]
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Have you ever ...?",
+      "paragraphs": [
+        "For this pattern, the verb before ことが あります is always in the plain past positive form (Verb た form). The verb at the end of the sentence must be in the present tense (i.e. あります or ありません).",
+        "Always finish with あります or ありません. In this situation, never use this in the past tense."
+      ],
+      "examples": [
+        {
+          "jp": "日本に 行った ことが あります。",
+          "en": "I have been to Japan."
+        },
+        {
+          "jp": "日本に 行きました。",
+          "en": "I went to Japan."
+        }
+      ]
+    },
+    {
+      "title": "Quizlet · Obento Sup Unit 12",
+      "paragraphs": [
+        "Level 1 (Media): quizlet.com/741337254/obento-sup-unit-12-2022-level-1-media-flash-cards/",
+        "Level 2 (Kanji): quizlet.com/741336101/obento-sup-unit-12-2022-level-2-kanji-flash-cards/",
+        "Level 3 (Onomatopoeia): quizlet.com/741334289/obento-sup-unit-12-2022-level-3-onomatopoeia-flash-cards/"
+      ]
+    }
+  ]
 }
